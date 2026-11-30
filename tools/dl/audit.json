@@ -1,9 +1,15 @@
 {
- "date": "2026-11-23",
+ "date": "2026-11-30",
  "errors": 0,
- "warnings": 1,
+ "warnings": 2,
  "info": 128,
  "issues": [
+  {
+   "level": "W",
+   "build": "-",
+   "code": "snapshot-old",
+   "msg": "snapshot do poe.ninja tem 14 dias"
+  },
   {
    "level": "W",
    "build": "aldur",
