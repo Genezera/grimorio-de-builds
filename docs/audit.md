@@ -1,10 +1,10 @@
-# Auditoria das builds — 2026-11-30
+# Auditoria das builds — 2026-12-07
 
 **0 erros · 2 avisos · 128 informações**
 
 ## Avisos
 
-- `-` **snapshot-old** — snapshot do poe.ninja tem 14 dias
+- `-` **snapshot-old** — snapshot do poe.ninja tem 21 dias
 - `aldur` **orphan-folder** — pasta 'aldur' tem index.html mas não está no registro
 
 ## Informações

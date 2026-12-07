@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-07",
  "errors": 0,
  "warnings": 2,
  "info": 128,
@@ -8,7 +8,7 @@
    "level": "W",
    "build": "-",
    "code": "snapshot-old",
-   "msg": "snapshot do poe.ninja tem 14 dias"
+   "msg": "snapshot do poe.ninja tem 21 dias"
   },
   {
    "level": "W",
