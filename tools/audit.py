@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.join(HERE, "kit"))
 import common, ninja  # noqa: E402
 
 REG = os.path.join(HERE, "dl", "registry.json")
+MAX_SNAPSHOT_DAYS = 14                                      # acima disso o ciclo reprova: não se publica como atual um dado velho
 issues = []
 
 
@@ -276,10 +277,12 @@ def check_pages(entry):
 
 def check_registry(reg):
     snap = reg.get("snapshot")
-    if not snap: add("W", "-", "snapshot", "sem snapshot do poe.ninja (rode ninja_meta.py)")
+    if not snap: add("E", "-", "snapshot", "sem snapshot do poe.ninja (rode ninja_meta.py)")
     else:
         age = (time.time() - time.mktime(time.strptime(snap["fetched"], "%Y-%m-%d"))) / 86400
-        if age > 14: add("W", "-", "snapshot-old", f"snapshot do poe.ninja tem {int(age)} dias")
+        if age > MAX_SNAPSHOT_DAYS: add("E", "-", "snapshot-old", f"snapshot do poe.ninja tem {int(age)} dias (limite: {MAX_SNAPSHOT_DAYS}): a coleta está falhando")
+        det = reg.get("detail")
+        if det and det["league"] != snap["league"]: add("W", "-", "detail-old", f"DPS, EHP e uso por skill são de {det['league']} ({det['fetched']}); a liga atual é {snap['league']}")
     for e in reg["builds"]:
         if e["status"] != "ativa": add("W", e["key"], "status", f"status '{e['status']}': ninguém usa mais {e['ninja']['skill'] or e['ninja']['ascN']}? revisar ou aposentar")
         if e["meta"] == "sem dados": add("I", e["key"], "meta", "sem dados do poe.ninja para a skill principal")

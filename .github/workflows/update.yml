@@ -1,7 +1,7 @@
 name: Atualização automática das builds
 
 # Toda segunda às 06:00 UTC (e sob demanda): coleta o poe.ninja, reclassifica, procura candidatas, reconstrói, audita e só então publica.
-# O commit só acontece se a auditoria e os testes passarem; se falharem, abre/atualiza uma issue com o relatório.
+# O commit só acontece se a auditoria e os testes passarem; se falharem (ou se o snapshot tiver mais de 14 dias), atualiza a issue única e a execução termina com erro.
 on:
   schedule:
     - cron: "0 6 * * 1"
@@ -40,16 +40,14 @@ jobs:
             git commit -m "Atualização automática: poe.ninja, rankings, candidatas e auditoria ($(date -u +%F))"
             git push
           fi
-      - name: Abrir/atualizar issue com o relatório
+      - name: Atualizar a issue com o relatório
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           PASSED: ${{ steps.cycle.outcome }}
+        run: python -X utf8 tools/report_issue.py
+      - name: Reprovar a execução se o ciclo falhou
+        if: always() && steps.cycle.outcome != 'success'
         run: |
-          {
-            echo "Ciclo automático de $(date -u +%F): **$PASSED**"; echo
-            echo "### Candidatas a novas builds (fora do meta, fortes, sem guia)"; echo; sed -n '5,20p' docs/candidates.md; echo
-            echo "### Auditoria"; echo; head -40 docs/audit.md
-          } > body.md
-          n=$(gh issue list --label automacao --state open --json number --jq '.[0].number')
-          if [ -n "$n" ]; then gh issue edit "$n" --body-file body.md; else gh issue create --title "Automação: candidatas e auditoria" --label automacao --body-file body.md || gh issue create --title "Automação: candidatas e auditoria" --body-file body.md; fi
+          echo "::error::O ciclo falhou (auditoria, testes ou snapshot com mais de 14 dias). Veja a issue com a etiqueta automacao."
+          exit 1

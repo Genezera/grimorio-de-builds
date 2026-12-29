@@ -1,0 +1,126 @@
+{
+ "leagueBuilds": [
+  {
+   "leagueName": "Conquerors of Wraeclast",
+   "leagueUrl": "conquerorsofwraeclast",
+   "total": 248325,
+   "status": 0,
+   "category": 0,
+   "hardcore": false,
+   "frozen": false,
+   "statistics": [
+    {
+     "class": "Master at Arms",
+     "percentage": 22.78088518952527,
+     "trend": 1
+    },
+    {
+     "class": "Acolyte of Chayula",
+     "percentage": 10.900370875967962,
+     "trend": -1
+    },
+    {
+     "class": "Knight",
+     "percentage": 8.172157322283564,
+     "trend": 1
+    },
+    {
+     "class": "Infiltrator",
+     "percentage": 6.836842762280988,
+     "trend": -1
+    },
+    {
+     "class": "Infernalist",
+     "percentage": 6.232407552822644,
+     "trend": 1
+    },
+    {
+     "class": "Ritualist",
+     "percentage": 5.79589338423314,
+     "trend": 1
+    },
+    {
+     "class": "Assassin",
+     "percentage": 5.399245362036958,
+     "trend": -1
+    },
+    {
+     "class": "Deadeye",
+     "percentage": 5.121390402325928,
+     "trend": -1
+    },
+    {
+     "class": "Gemling Legionnaire",
+     "percentage": 4.2129254905750795,
+     "trend": -1
+    },
+    {
+     "class": "Titan",
+     "percentage": 4.031715734241798,
+     "trend": -1
+    }
+   ]
+  },
+  {
+   "leagueName": "HC Conquerors of Wraeclast",
+   "leagueUrl": "conquerorsofwraeclasthc",
+   "total": 7602,
+   "status": 0,
+   "category": 0,
+   "hardcore": true,
+   "frozen": false,
+   "statistics": [
+    {
+     "class": "Master at Arms",
+     "percentage": 13.375187662071788,
+     "trend": 1
+    },
+    {
+     "class": "Acolyte of Chayula",
+     "percentage": 12.542650470861199,
+     "trend": 1
+    },
+    {
+     "class": "Titan",
+     "percentage": 8.939538692507165,
+     "trend": 1
+    },
+    {
+     "class": "Infernalist",
+     "percentage": 7.0697420499522305,
+     "trend": 1
+    },
+    {
+     "class": "Knight",
+     "percentage": 6.8104271871161455,
+     "trend": 1
+    },
+    {
+     "class": "Lich",
+     "percentage": 5.063463900641462,
+     "trend": 1
+    },
+    {
+     "class": "Smith of Kitava",
+     "percentage": 4.271871161457622,
+     "trend": 1
+    },
+    {
+     "class": "Chronomancer",
+     "percentage": 3.9579636959192035,
+     "trend": 1
+    },
+    {
+     "class": "Infiltrator",
+     "percentage": 3.685000682407534,
+     "trend": 1
+    },
+    {
+     "class": "Spirit Walker",
+     "percentage": 3.5212228743005323,
+     "trend": 1
+    }
+   ]
+  }
+ ]
+}

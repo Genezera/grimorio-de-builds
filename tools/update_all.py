@@ -3,6 +3,7 @@
 
 Cada etapa é independente e o ciclo continua mesmo se uma falhar (o relatório diz qual). Sai com código 1 se a AUDITORIA ou os TESTES reprovarem; nesse caso nada deve ser publicado
 (o workflow .github/workflows/update.yml só faz commit quando o ciclo passa).
+A coleta pode falhar uma vez sem reprovar (o snapshot anterior continua valendo e a issue mostra a falha); com mais de 14 dias de snapshot, a auditoria reprova.
 Uso: python update_all.py [--no-fetch] [--no-build]     (--no-fetch: usa o snapshot já salvo; --no-build: só dados e auditoria)"""
 import json, os, subprocess, sys, time
 
@@ -38,7 +39,7 @@ def main():
     steps.append(run("testes unitários", ["-m", "unittest", "discover", "-s", "tests"], must=True))
     bad = [s for s in steps if not s["ok"] and s["must"]]
     audit = json.load(open(os.path.join(HERE, "dl", "audit.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "dl", "audit.json")) else {}
-    out = dict(date=time.strftime("%Y-%m-%d %H:%M"), passed=not bad, steps=[{k: v for k, v in s.items() if k != "tail"} for s in steps], audit={k: audit.get(k) for k in ("errors", "warnings", "info")})
+    out = dict(date=time.strftime("%Y-%m-%d %H:%M"), passed=not bad, steps=[s if not s["ok"] else {k: v for k, v in s.items() if k != "tail"} for s in steps], audit={k: audit.get(k) for k in ("errors", "warnings", "info")})
     json.dump(out, open(os.path.join(HERE, "dl", "last_update.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("resultado:", "APROVADO" if not bad else "REPROVADO: " + ", ".join(s["step"] for s in bad))
     sys.exit(1 if bad else 0)
