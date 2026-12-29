@@ -8,15 +8,26 @@ O que roda sozinho, o que decide por número e o que ainda precisa de uma pessoa
 
 | Etapa | Script | O que faz | Automático? |
 |---|---|---|---|
-| Coleta | `ninja_meta.py` | Lê a API de builds do poe.ninja (liga atual detectada sozinha): quantos personagens usam cada ascendência e cada skill, e DPS/EHP dos personagens do topo de cada combinação | Sim |
+| Coleta | `ninja_meta.py` | Lê do poe.ninja a liga atual (detectada sozinha), a versão do snapshot, o total de personagens e a parcela das 10 ascendências mais usadas. Não traz skill, DPS nem EHP (veja abaixo) | Sim |
 | Classificação | `registry.py` | Classe, ascendência, estilo e **rankings**: mais fácil, mais difícil, dano, clear, boss, clear + boss, mais resistente, fora do meta | Sim |
 | Descoberta | `discover.py` | Lista combinações ascendência + skill **fora do meta**, fortes e **sem guia** aqui → `docs/candidates.md` | Sim |
 | Reconstrução | `build_all.py` | Regera todas as páginas | Sim |
 | Auditoria | `audit.py` | Procura o que está perdido, quebrado ou impossível de seguir → `docs/audit.md` | Sim |
 | Testes | `unittest` | Suíte do repositório | Sim |
-| Publicação | workflow | Faz commit **só se auditoria e testes passarem**; se não, abre/atualiza uma issue com o relatório | Sim |
+| Publicação | workflow | Faz commit **só se auditoria e testes passarem**; se não, a execução termina com erro | Sim |
+| Relatório | `report_issue.py` | Atualiza a issue única da etiqueta `automacao` com etapas, auditoria e candidatas (cria a etiqueta e a issue se não existirem) | Sim |
 
 Rodar à mão: `python tools/update_all.py` (`--no-fetch` usa o snapshot salvo; `--no-build` só dados e auditoria).
+
+## Quando a coleta falha
+
+- O snapshot anterior é mantido e a issue mostra a etapa que falhou e o erro.
+- Com mais de **14 dias** sem coleta, a auditoria acusa o erro `snapshot-old`: nada é publicado, a issue é atualizada e a execução termina com erro.
+- Os testes de `tools/tests/test_ninja_meta.py` usam respostas salvas do poe.ninja (`tools/tests/fixtures/ninja`), incluindo a resposta sem `snapshotVersions`.
+
+## De onde vêm DPS, EHP e uso por skill
+
+Desde o 1.0, a busca de builds do poe.ninja fica num endereço protegido que recusa programas (403), e o coletor não tenta contornar isso. O último detalhe coletado (Forbidden Rites, 16/11/2026) está em `tools/dl/meta_detail.json`. Os rankings e as candidatas ainda usam esses números, sempre com a liga e a data ao lado, e a auditoria mantém o aviso `detail-old` enquanto a liga deles não for a atual.
 
 ## Como cada ranking é calculado
 
@@ -39,5 +50,6 @@ Faixas de nível sem lacuna nem sobreposição, gems que entram depois do fim da
 
 1. **Escrever um guia novo.** O ciclo *acha* a candidata e mostra os números; montar as fases nível a nível, itens, árvore e rotação com sentido é trabalho de curadoria (fica na issue "Automação"). Publicar guia gerado sem revisão vai contra o objetivo "dá para seguir sem problema".
 2. **"Divertida" e "fácil de seguir".** Não há número para isso; a facilidade calculada é uma proxy (menos botões e reservas). A escolha final é humana.
-3. **Preços de uniques.** O poe.ninja deixou de responder o endpoint de uniques usado antes; o ciclo atualiza o que a API expõe. Os preços dos uniques nos guias continuam do último snapshot.
-4. **Verificar no jogo.** A auditoria confere coerência interna e dados; nenhum robô joga a build. Alguém precisa jogar o Ato 1 de vez em quando.
+3. **DPS, EHP e uso por skill da liga atual.** Dependem de acesso autorizado pelo poe.ninja.
+4. **Preços de uniques.** O poe.ninja deixou de responder o endpoint de uniques usado antes; o ciclo atualiza o que a API expõe. Os preços dos uniques nos guias continuam do último snapshot.
+5. **Verificar no jogo.** A auditoria confere coerência interna e dados; nenhum robô joga a build. Alguém precisa jogar o Ato 1 de vez em quando.

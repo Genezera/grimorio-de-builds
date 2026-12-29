@@ -90,13 +90,13 @@ When a source only has an endgame tree and the road from the class start is a li
 
 | Step | Script | What it does |
 |---|---|---|
-| Collect | `ninja_meta.py` | Reads poe.ninja's build API for the current league: usage per ascendancy and skill, DPS/EHP of top characters |
+| Collect | `ninja_meta.py` | Reads the current league, snapshot version, character count and the ten most played ascendancies from poe.ninja. Skill usage, DPS and EHP are no longer open to programs: the last collected values are kept in `dl/meta_detail.json` and labelled with their league and date |
 | Classify | `registry.py` | Class, ascendancy, playstyle and the rankings |
 | Discover | `discover.py` | Lists strong, off-meta ascendancy + skill combinations that have no guide → `docs/candidates.md` |
 | Rebuild | `build_all.py` | Regenerates every page |
 | Audit | `audit.py` | Finds anything lost, broken or impossible to follow → `docs/audit.md` |
 | Tests | `unittest` | Repository test suite |
-| Publish | workflow | Commits **only if the audit and the tests pass**; otherwise opens or updates an issue with the report |
+| Publish | workflow | Commits **only if the audit and the tests pass**; otherwise the run fails. Either way the single `automacao` issue is updated with the report. A snapshot older than 14 days fails the cycle |
 
 **What the audit checks:** contract completeness, level ranges without gaps or overlaps, gems that enter after their phase ends, supports without an explanation, uniques defined but never used (or used but undefined), Spirit budget against quest rewards, passive-tree connectivity along the order the page actually shows, jewel sockets, notables named in a phase's tree text that the phase's tree does not contain, tree damage per phase (`tools/deepcheck.py`), sources with URLs, registration in every shared file, page and asset existence, and a fresh poe.ninja snapshot.
 
