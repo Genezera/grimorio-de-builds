@@ -31,6 +31,9 @@ def main():
     steps = []
     if fetch:
         steps.append(run("coleta poe.ninja (ninja_meta)", ["ninja_meta.py"], timeout=2400))
+        steps.append(run("dados do jogo e preços da liga (sync_game)", ["sync_game.py"]))
+        steps.append(run("tabelas de mods (fetch_mods)", ["craft/fetch_mods.py"]))
+    steps.append(run("diferenças de patch por guia (patch_diff)", ["patch_diff.py"]))
     steps.append(run("registro e rankings (registry)", ["registry.py"]))
     steps.append(run("candidatas a novas builds (discover)", ["discover.py", "--top", "25"]))
     if build:
