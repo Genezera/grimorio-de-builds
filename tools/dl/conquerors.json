@@ -1,0 +1,1937 @@
+{
+ "source": "https://poe2db.tw/us/Conquerors_of_Wraeclast",
+ "fetched": "2026-12-29",
+ "prices": {
+  "league": "Conquerors of Wraeclast",
+  "date": "2026-12-29",
+  "exalted": 372.8,
+  "divine": {
+   "Bloodvial of Eldra": 0.7072,
+   "Bloodvial of Komaki": 0.8377,
+   "Bloodvial of Sevira": 0.2236,
+   "Auric Gold": 1.77,
+   "Bloodvial of Rithva": 0.06867,
+   "Sanguar Thread": 0.005999,
+   "Eternal Gold": 6.59,
+   "Incurable Hide": 0.3591,
+   "Scarlet Hide": 0.003912,
+   "Undying Hide": 6.63,
+   "Sanguar Resin": 0.02912,
+   "Crimson Iron": 0.00348,
+   "Sanguar Oil": 0.1488,
+   "Raw Bloodstone": 0.5068,
+   "Sanguine Iron": 0.891,
+   "Sovereign Iron": 6.63,
+   "Vermilion Gold": 0.01939
+  }
+ },
+ "troops": [
+  {
+   "name": "Azak Spearfighter",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 7,
+   "life": 611,
+   "damage": 57,
+   "atlas": 175,
+   "bastion": null,
+   "effects": [
+    "Deals 100% more Damage to Gargantuan"
+   ],
+   "art": "t-azak-spearfighter.webp"
+  },
+  {
+   "name": "Azak Throatcutter",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 3,
+   "life": 336,
+   "damage": 27,
+   "atlas": 75,
+   "bastion": null,
+   "effects": [],
+   "art": "t-azak-throatcutter.webp"
+  },
+  {
+   "name": "Azak Mauler",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Gargantuan",
+    "Melee"
+   ],
+   "power": 11,
+   "life": 1360,
+   "damage": 95,
+   "atlas": 275,
+   "bastion": null,
+   "effects": [],
+   "art": "t-azak-mauler.webp"
+  },
+  {
+   "name": "Azak Shaman",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 7,
+   "life": 184,
+   "damage": 21,
+   "atlas": 175,
+   "bastion": null,
+   "effects": [
+    "Empowers Adjacent Melee Troops with Fire Damage"
+   ],
+   "art": "t-azak-shaman.webp"
+  },
+  {
+   "name": "Elephant Tortoise",
+   "faction": "None",
+   "tags": [
+    "Gargantuan",
+    "Melee"
+   ],
+   "power": 32,
+   "life": 3392,
+   "damage": 120,
+   "atlas": 800,
+   "bastion": null,
+   "effects": [
+    "Deals 100% more Damage to Lightweight"
+   ],
+   "art": "t-elephant-tortoise.webp"
+  },
+  {
+   "name": "Quadrilla",
+   "faction": "None",
+   "tags": [
+    "Melee"
+   ],
+   "power": 10,
+   "life": 816,
+   "damage": 87,
+   "atlas": 250,
+   "bastion": null,
+   "effects": [
+    "Adjacent Enemy Troops cannot Block Damage"
+   ],
+   "art": "t-quadrilla.webp"
+  },
+  {
+   "name": "Lost Men Brute",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 6,
+   "life": 789,
+   "damage": 38,
+   "atlas": 150,
+   "bastion": null,
+   "effects": [
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-lost-men-brute.webp"
+  },
+  {
+   "name": "Lost Men Zealot",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 7,
+   "life": 184,
+   "damage": 14,
+   "atlas": 175,
+   "bastion": null,
+   "effects": [
+    "Uses Unholy Magic",
+    "Empowers Adjacent Melee Troops with Lightning Damage",
+    "Deals 100% more Damage to Troops Vulnerable to Lightning. Deals 50% less Damage to Troops Resistant to Lightning"
+   ],
+   "art": "t-lost-men-zealot.webp"
+  },
+  {
+   "name": "Drudge Osseodon",
+   "faction": "None",
+   "tags": [
+    "Gargantuan",
+    "Melee"
+   ],
+   "power": 12,
+   "life": 2368,
+   "damage": 76,
+   "atlas": 300,
+   "bastion": null,
+   "effects": [],
+   "art": "t-drudge-osseodon.webp"
+  },
+  {
+   "name": "Wardrum Kin",
+   "faction": "None",
+   "tags": [
+    "Lightweight",
+    "Melee"
+   ],
+   "power": 9,
+   "life": 144,
+   "damage": 8,
+   "atlas": 225,
+   "bastion": null,
+   "effects": [
+    "Aligned Allied Troops are Inspired"
+   ],
+   "art": "t-wardrum-kin.webp"
+  },
+  {
+   "name": "Shaman Kin",
+   "faction": "None",
+   "tags": [
+    "Lightweight",
+    "Ranged"
+   ],
+   "power": 5,
+   "life": 128,
+   "damage": 13,
+   "atlas": 125,
+   "bastion": null,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Lightning. Deals 50% less Damage to Troops Resistant to Lightning"
+   ],
+   "art": "t-shaman-kin.webp"
+  },
+  {
+   "name": "Feral Kin",
+   "faction": "None",
+   "tags": [
+    "Lightweight",
+    "Melee"
+   ],
+   "power": 2,
+   "life": 288,
+   "damage": 8,
+   "atlas": 50,
+   "bastion": null,
+   "effects": [
+    "Deals Damage twice"
+   ],
+   "art": "t-feral-kin.webp"
+  },
+  {
+   "name": "Subdued Behemoth",
+   "faction": "None",
+   "tags": [
+    "Gargantuan",
+    "Melee"
+   ],
+   "power": 18,
+   "life": 1216,
+   "damage": 37,
+   "atlas": 450,
+   "bastion": null,
+   "effects": [],
+   "art": "t-subdued-behemoth.webp"
+  },
+  {
+   "name": "Gargoyle Demon",
+   "faction": "None",
+   "tags": [
+    "Melee"
+   ],
+   "power": 8,
+   "life": 825,
+   "damage": 42,
+   "atlas": 200,
+   "bastion": null,
+   "effects": [
+    "50% less Physical Damage Taken",
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-gargoyle-demon.webp"
+  },
+  {
+   "name": "Spined Necromancer",
+   "faction": "None",
+   "tags": [
+    "Melee"
+   ],
+   "power": 6,
+   "life": 672,
+   "damage": 54,
+   "atlas": 150,
+   "bastion": 78,
+   "effects": [
+    "Uses Unholy Magic"
+   ],
+   "art": "t-spined-necromancer.webp"
+  },
+  {
+   "name": "Gemling Sniper",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 9,
+   "life": 144,
+   "damage": 18,
+   "atlas": 225,
+   "bastion": null,
+   "effects": [],
+   "art": "t-gemling-sniper.webp"
+  },
+  {
+   "name": "Gemling Shieldbearer",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 11,
+   "life": 2038,
+   "damage": 42,
+   "atlas": 275,
+   "bastion": null,
+   "effects": [
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-gemling-shieldbearer.webp"
+  },
+  {
+   "name": "Faithful Archer",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 9,
+   "life": 144,
+   "damage": 24,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-faithful-archer.webp"
+  },
+  {
+   "name": "Righteous Axewielder",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 9,
+   "life": 672,
+   "damage": 61,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-righteous-axewielder.webp"
+  },
+  {
+   "name": "Twilight Order Priest",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 7,
+   "life": 1168,
+   "damage": 17,
+   "atlas": null,
+   "bastion": null,
+   "effects": [],
+   "art": "t-twilight-order-priest.webp"
+  },
+  {
+   "name": "Twilight Order Officer",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 8,
+   "life": 736,
+   "damage": 52,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Adjacent Allied Troops have Endurance"
+   ],
+   "art": "t-twilight-order-officer.webp"
+  },
+  {
+   "name": "Twilight Order Soldier",
+   "faction": "None",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 6,
+   "life": 533,
+   "damage": 50,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-twilight-order-soldier.webp"
+  },
+  {
+   "name": "Ezomyte Soldier",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 4,
+   "life": 512,
+   "damage": 26,
+   "atlas": 100,
+   "bastion": 38,
+   "effects": [
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-ezomyte-soldier.webp"
+  },
+  {
+   "name": "Ezomyte Champion",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 8,
+   "life": 1024,
+   "damage": 52,
+   "atlas": null,
+   "bastion": 44,
+   "effects": [
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-ezomyte-champion.webp"
+  },
+  {
+   "name": "Ezomyte Sharpshooter",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 4,
+   "life": 160,
+   "damage": 10,
+   "atlas": 100,
+   "bastion": 41,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-ezomyte-sharpshooter.webp"
+  },
+  {
+   "name": "Hedge Knight",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 8,
+   "life": 608,
+   "damage": 54,
+   "atlas": 200,
+   "bastion": 78,
+   "effects": [
+    "Deals 100% more Damage to Undead"
+   ],
+   "art": "t-hedge-knight.webp"
+  },
+  {
+   "name": "Royal Knight",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 12,
+   "life": 912,
+   "damage": 73,
+   "atlas": null,
+   "bastion": 45,
+   "effects": [
+    "Deals 100% more Damage to Undead",
+    "Takes no damage from Unholy Magic"
+   ],
+   "art": "t-royal-knight.webp"
+  },
+  {
+   "name": "Ezomyte Longbowman",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 9,
+   "life": 144,
+   "damage": 12,
+   "atlas": null,
+   "bastion": 50,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire",
+    "Targets distant Enemy Troops"
+   ],
+   "art": "t-ezomyte-longbowman.webp"
+  },
+  {
+   "name": "Cultist Archer",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Lightweight",
+    "Ranged"
+   ],
+   "power": 7,
+   "life": 64,
+   "damage": 19,
+   "atlas": 175,
+   "bastion": 67,
+   "effects": [
+    "Deals 100% more Damage to Beasts"
+   ],
+   "art": "t-cultist-archer.webp"
+  },
+  {
+   "name": "Ezomyte Cleaver",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 6,
+   "life": 736,
+   "damage": 52,
+   "atlas": 150,
+   "bastion": 57,
+   "effects": [],
+   "art": "t-ezomyte-cleaver.webp"
+  },
+  {
+   "name": "Adventurer",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 9,
+   "life": 1208,
+   "damage": 56,
+   "atlas": null,
+   "bastion": 34,
+   "effects": [
+    "Adjacent Allied Troops have Endurance"
+   ],
+   "art": "t-adventurer.webp"
+  },
+  {
+   "name": "Iron Thaumaturgist",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 8,
+   "life": 176,
+   "damage": 21,
+   "atlas": 200,
+   "bastion": 83,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-iron-thaumaturgist.webp"
+  },
+  {
+   "name": "Iron Pyromancer",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 13,
+   "life": 298,
+   "damage": 33,
+   "atlas": null,
+   "bastion": 46,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-iron-pyromancer.webp"
+  },
+  {
+   "name": "Seraph of Blind Devotion",
+   "faction": "Ezomyte",
+   "tags": [
+    "Melee"
+   ],
+   "power": 40,
+   "life": 9000,
+   "damage": 200,
+   "atlas": 1000,
+   "bastion": 389,
+   "effects": [
+    "Adjacent Allied Troops have Endurance"
+   ],
+   "art": "t-seraph-of-blind-devotion.webp"
+  },
+  {
+   "name": "Skeleton Spriggan",
+   "faction": "Ezomyte",
+   "tags": [
+    "Ranged"
+   ],
+   "power": 6,
+   "life": 192,
+   "damage": 23,
+   "atlas": 150,
+   "bastion": 62,
+   "effects": [],
+   "art": "t-skeleton-spriggan.webp"
+  },
+  {
+   "name": "Druidic Spriggan",
+   "faction": "Ezomyte",
+   "tags": [
+    "Ranged"
+   ],
+   "power": 9,
+   "life": 192,
+   "damage": 35,
+   "atlas": null,
+   "bastion": 29,
+   "effects": [],
+   "art": "t-druidic-spriggan.webp"
+  },
+  {
+   "name": "Cultist Witch",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 6,
+   "life": 96,
+   "damage": 24,
+   "atlas": 150,
+   "bastion": 63,
+   "effects": [],
+   "art": "t-cultist-witch.webp"
+  },
+  {
+   "name": "Cultist Soothsayer",
+   "faction": "Ezomyte",
+   "tags": [
+    "Human",
+    "Ranged"
+   ],
+   "power": 10,
+   "life": 128,
+   "damage": 32,
+   "atlas": null,
+   "bastion": 37,
+   "effects": [
+    "Allied Troops in front are Invigorated"
+   ],
+   "art": "t-cultist-soothsayer.webp"
+  },
+  {
+   "name": "Faridun Spearwoman",
+   "faction": "Maraketh",
+   "tags": [
+    "Human",
+    "Lightweight",
+    "Melee"
+   ],
+   "power": 5,
+   "life": 464,
+   "damage": 32,
+   "atlas": 125,
+   "bastion": 49,
+   "effects": [
+    "Deals 100% more Damage to Beasts"
+   ],
+   "art": "t-faridun-spearwoman.webp"
+  },
+  {
+   "name": "Faridun Javelineer",
+   "faction": "Maraketh",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 5,
+   "life": 464,
+   "damage": 24,
+   "atlas": 125,
+   "bastion": 54,
+   "effects": [
+    "Limited range but counts as Melee"
+   ],
+   "art": "t-faridun-javelineer.webp"
+  },
+  {
+   "name": "Faridun Impaler",
+   "faction": "Maraketh",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 11,
+   "life": 752,
+   "damage": 76,
+   "atlas": null,
+   "bastion": 62,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Lightning. Deals 50% less Damage to Troops Resistant to Lightning"
+   ],
+   "art": "t-faridun-impaler.webp"
+  },
+  {
+   "name": "Faridun Heavy Infantry",
+   "faction": "Maraketh",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 7,
+   "life": 1163,
+   "damage": 33,
+   "atlas": null,
+   "bastion": 22,
+   "effects": [
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-faridun-heavy-infantry.webp"
+  },
+  {
+   "name": "Faridun Swordsman",
+   "faction": "Maraketh",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 6,
+   "life": 352,
+   "damage": 32,
+   "atlas": 150,
+   "bastion": 61,
+   "effects": [
+    "Deals Damage twice"
+   ],
+   "art": "t-faridun-swordsman.webp"
+  },
+  {
+   "name": "Faridun Butcher",
+   "faction": "Maraketh",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 13,
+   "life": 400,
+   "damage": 100,
+   "atlas": null,
+   "bastion": 69,
+   "effects": [
+    "Deals 100% more Damage to Humans"
+   ],
+   "art": "t-faridun-butcher.webp"
+  },
+  {
+   "name": "Faridun Corpse Strider",
+   "faction": "Maraketh",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 21,
+   "life": 2448,
+   "damage": 62,
+   "atlas": null,
+   "bastion": 167,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Lightning. Deals 50% less Damage to Troops Resistant to Lightning",
+    "Limited range but counts as Melee"
+   ],
+   "art": "t-faridun-corpse-strider.webp"
+  },
+  {
+   "name": "Faridun Tormentor",
+   "faction": "Maraketh",
+   "tags": [
+    "Undead",
+    "Ranged"
+   ],
+   "power": 7,
+   "life": 80,
+   "damage": 10,
+   "atlas": 175,
+   "bastion": 70,
+   "effects": [
+    "Dazes distant Enemy Troops, preventing them from taking actions",
+    "Uses Unholy Magic"
+   ],
+   "art": "t-faridun-tormentor.webp"
+  },
+  {
+   "name": "Faridun Plaguebringer",
+   "faction": "Maraketh",
+   "tags": [
+    "Undead",
+    "Ranged"
+   ],
+   "power": 11,
+   "life": 144,
+   "damage": 18,
+   "atlas": null,
+   "bastion": 36,
+   "effects": [
+    "Dazes distant Enemy Troops, preventing them from taking actions",
+    "Uses Unholy Magic"
+   ],
+   "art": "t-faridun-plaguebringer.webp"
+  },
+  {
+   "name": "Serpent Clan",
+   "faction": "Maraketh",
+   "tags": [
+    "Melee"
+   ],
+   "power": 6,
+   "life": 704,
+   "damage": 28,
+   "atlas": 150,
+   "bastion": 57,
+   "effects": [
+    "Dazes close Enemy Troops, preventing them from taking actions"
+   ],
+   "art": "t-serpent-clan.webp"
+  },
+  {
+   "name": "Bewitching Serpent",
+   "faction": "Maraketh",
+   "tags": [
+    "Melee"
+   ],
+   "power": 11,
+   "life": 1360,
+   "damage": 70,
+   "atlas": null,
+   "bastion": 53,
+   "effects": [
+    "Dazes close Enemy Troops, preventing them from taking actions"
+   ],
+   "art": "t-bewitching-serpent.webp"
+  },
+  {
+   "name": "Chained Chimera",
+   "faction": "Maraketh",
+   "tags": [
+    "Gargantuan",
+    "Melee"
+   ],
+   "power": 31,
+   "life": 4912,
+   "damage": 78,
+   "atlas": 775,
+   "bastion": 310,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire",
+    "Deals Damage twice"
+   ],
+   "art": "t-chained-chimera.webp"
+  },
+  {
+   "name": "Tasalio Trawler",
+   "faction": "Karui",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 7,
+   "life": 592,
+   "damage": 46,
+   "atlas": 175,
+   "bastion": 69,
+   "effects": [
+    "Deals 100% more Damage to Troops Vulnerable to Cold. Deals 50% less Damage to Troops Resistant to Cold",
+    "Deals 100% more Damage to Beasts"
+   ],
+   "art": "t-tasalio-trawler.webp"
+  },
+  {
+   "name": "Honoured Warmaster",
+   "faction": "Karui",
+   "tags": [
+    "Melee"
+   ],
+   "power": 13,
+   "life": 1568,
+   "damage": 89,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Resistant to Lightning"
+   ],
+   "art": "t-honoured-warmaster.webp"
+  },
+  {
+   "name": "Spearfisher",
+   "faction": "Karui",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 7,
+   "life": 304,
+   "damage": 26,
+   "atlas": 175,
+   "bastion": 71,
+   "effects": [
+    "Deals 100% more Damage to Beasts",
+    "Limited range but counts as Melee"
+   ],
+   "art": "t-spearfisher.webp"
+  },
+  {
+   "name": "Jade Spearwoman",
+   "faction": "Karui",
+   "tags": [
+    "Melee"
+   ],
+   "power": 15,
+   "life": 587,
+   "damage": 80,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Resistant to Lightning",
+    "Limited range but counts as Melee"
+   ],
+   "art": "t-jade-spearwoman.webp"
+  },
+  {
+   "name": "Karui Warrior",
+   "faction": "Karui",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 6,
+   "life": 1376,
+   "damage": 32,
+   "atlas": 150,
+   "bastion": 60,
+   "effects": [],
+   "art": "t-karui-warrior.webp"
+  },
+  {
+   "name": "Jade Warrior",
+   "faction": "Karui",
+   "tags": [
+    "Melee"
+   ],
+   "power": 11,
+   "life": 1995,
+   "damage": 44,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Resistant to Lightning"
+   ],
+   "art": "t-jade-warrior.webp"
+  },
+  {
+   "name": "Ancestral Hornbearer",
+   "faction": "Karui",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 7,
+   "life": 720,
+   "damage": 40,
+   "atlas": 175,
+   "bastion": 72,
+   "effects": [
+    "Aligned Allied Troops are Inspired"
+   ],
+   "art": "t-ancestral-hornbearer.webp"
+  },
+  {
+   "name": "Ancestral Warrior",
+   "faction": "Karui",
+   "tags": [
+    "Human",
+    "Melee"
+   ],
+   "power": 9,
+   "life": 1760,
+   "damage": 45,
+   "atlas": 225,
+   "bastion": 91,
+   "effects": [
+    "Adjacent Enemy Troops cannot Block Damage"
+   ],
+   "art": "t-ancestral-warrior.webp"
+  },
+  {
+   "name": "Blackbark Demolisher",
+   "faction": "Karui",
+   "tags": [
+    "Melee"
+   ],
+   "power": 16,
+   "life": 2928,
+   "damage": 64,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Adjacent Enemy Troops cannot Block Damage",
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-blackbark-demolisher.webp"
+  },
+  {
+   "name": "Ancestral Channeler",
+   "faction": "Karui",
+   "tags": [
+    "Ranged"
+   ],
+   "power": 8,
+   "life": 224,
+   "damage": 31,
+   "atlas": 200,
+   "bastion": 82,
+   "effects": [
+    "90% less Physical Damage Taken",
+    "Deals 100% more Damage to Troops Vulnerable to Cold. Deals 50% less Damage to Troops Resistant to Cold"
+   ],
+   "art": "t-ancestral-channeler.webp"
+  },
+  {
+   "name": "Ancestral Guide",
+   "faction": "Karui",
+   "tags": [
+    "Ranged"
+   ],
+   "power": 14,
+   "life": 480,
+   "damage": 45,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "90% less Physical Damage Taken",
+    "Deals 100% more Damage to Troops Vulnerable to Cold. Deals 50% less Damage to Troops Resistant to Cold",
+    "Allied Troops in front are Intangible"
+   ],
+   "art": "t-ancestral-guide.webp"
+  },
+  {
+   "name": "Primal Spirit",
+   "faction": "Karui",
+   "tags": [
+    "Melee"
+   ],
+   "power": 10,
+   "life": 1560,
+   "damage": 70,
+   "atlas": 250,
+   "bastion": 99,
+   "effects": [
+    "Cannot be Dazed"
+   ],
+   "art": "t-primal-spirit.webp"
+  },
+  {
+   "name": "Ngamahu Ravager",
+   "faction": "Karui",
+   "tags": [
+    "Melee"
+   ],
+   "power": 16,
+   "life": 1880,
+   "damage": 90,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Cannot be Dazed",
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-ngamahu-ravager.webp"
+  },
+  {
+   "name": "Ngamahu Devastator",
+   "faction": "Karui",
+   "tags": [
+    "Melee"
+   ],
+   "power": 26,
+   "life": 1936,
+   "damage": 152,
+   "atlas": null,
+   "bastion": null,
+   "effects": [
+    "Cannot be Dazed",
+    "Deals 100% more Damage to Troops Vulnerable to Fire. Deals 50% less Damage to Troops Resistant to Fire"
+   ],
+   "art": "t-ngamahu-devastator.webp"
+  },
+  {
+   "name": "Skulking Ghoul",
+   "faction": "None",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 1,
+   "life": 144,
+   "damage": 8,
+   "atlas": 25,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement"
+   ],
+   "art": "t-skulking-ghoul.webp"
+  },
+  {
+   "name": "Winged Horror",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Ranged"
+   ],
+   "power": 4,
+   "life": 64,
+   "damage": 16,
+   "atlas": 100,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "Deals 100% more Damage to Troops Vulnerable to Lightning. Deals 50% less Damage to Troops Resistant to Lightning"
+   ],
+   "art": "t-winged-horror.webp"
+  },
+  {
+   "name": "Blood Horde",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 7,
+   "life": 1392,
+   "damage": 44,
+   "atlas": 175,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement"
+   ],
+   "art": "t-blood-horde.webp"
+  },
+  {
+   "name": "Blood Army",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 14,
+   "life": 2304,
+   "damage": 103,
+   "atlas": 350,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement"
+   ],
+   "art": "t-blood-army.webp"
+  },
+  {
+   "name": "Sanguar Chimera",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 36,
+   "life": 3600,
+   "damage": 125,
+   "atlas": 900,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "100% more Damage and Life if there are no Adjacent Allied Troops"
+   ],
+   "art": "t-sanguar-chimera.webp"
+  },
+  {
+   "name": "Bloodbound Archer",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Ranged"
+   ],
+   "power": 13,
+   "life": 160,
+   "damage": 40,
+   "atlas": 325,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "Aligned Enemy Troops are Siphoned"
+   ],
+   "art": "t-bloodbound-archer.webp"
+  },
+  {
+   "name": "Execratus Poleaxe",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 7,
+   "life": 328,
+   "damage": 21,
+   "atlas": 175,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "Not removed from army on death"
+   ],
+   "art": "t-execratus-poleaxe.webp"
+  },
+  {
+   "name": "Bloodbound Axewielder",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 13,
+   "life": 1616,
+   "damage": 280,
+   "atlas": 325,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "Dies at the end of battle"
+   ],
+   "art": "t-bloodbound-axewielder.webp"
+  },
+  {
+   "name": "Bloodbound Priest",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Ranged"
+   ],
+   "power": 15,
+   "life": 2160,
+   "damage": 40,
+   "atlas": 375,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement"
+   ],
+   "art": "t-bloodbound-priest.webp"
+  },
+  {
+   "name": "Bloodbound Officer",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 10,
+   "life": 1664,
+   "damage": 48,
+   "atlas": 250,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "Adjacent Allied Troops have Endurance"
+   ],
+   "art": "t-bloodbound-officer.webp"
+  },
+  {
+   "name": "Bloodbound Retinue",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 15,
+   "life": 2800,
+   "damage": 100,
+   "atlas": 375,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "Adjacent Allied Troops have Endurance"
+   ],
+   "art": "t-bloodbound-retinue.webp"
+  },
+  {
+   "name": "Bloodbound Soldier",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 6,
+   "life": 918,
+   "damage": 32,
+   "atlas": 150,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "75% less Damage taken from Enemy Ranged Damage"
+   ],
+   "art": "t-bloodbound-soldier.webp"
+  },
+  {
+   "name": "Wyvern Bat",
+   "faction": "Sanguar",
+   "tags": [
+    "Undead",
+    "Melee"
+   ],
+   "power": 25,
+   "life": 2816,
+   "damage": 87,
+   "atlas": 625,
+   "bastion": null,
+   "effects": [
+    "20% more Damage and Life for each other Vampiric army placement",
+    "Dazes close Enemy Troops, preventing them from taking actions"
+   ],
+   "art": "t-wyvern-bat.webp"
+  }
+ ],
+ "buildings": [
+  {
+   "name": "Barracks I",
+   "faction": "Ezomyte",
+   "cost": 0,
+   "troop": "Ezomyte Soldier +15",
+   "what": "Basic quarters for infantry. Allows the recruitment of Ezomyte Soldiers."
+  },
+  {
+   "name": "Barracks II",
+   "faction": "Ezomyte",
+   "cost": 5200,
+   "troop": "Ezomyte Soldier +15",
+   "what": "Increases the production rate of Ezomyte Soldier."
+  },
+  {
+   "name": "Barracks III",
+   "faction": "Ezomyte",
+   "cost": 10800,
+   "troop": "Ezomyte Champion",
+   "what": "Allows Ezomyte Soldiers to be trained into Ezomyte Champions."
+  },
+  {
+   "name": "Iron Hall I",
+   "faction": "Ezomyte",
+   "cost": 5500,
+   "troop": "Hedge Knight +15",
+   "what": "Worthy blades are forged in this hall. Allows the recruitment of Hedge Knights."
+  },
+  {
+   "name": "Iron Hall II",
+   "faction": "Ezomyte",
+   "cost": 15400,
+   "troop": "Royal Knight",
+   "what": "Allows Hedge Knights to be trained into Royal Knights."
+  },
+  {
+   "name": "Archery Range I",
+   "faction": "Ezomyte",
+   "cost": 2000,
+   "troop": "Ezomyte Sharpshooter +10",
+   "what": "Strike your foes from afar. Allows the recruitment of Ezomyte Sharpshooters."
+  },
+  {
+   "name": "Archery Range II",
+   "faction": "Ezomyte",
+   "cost": 6000,
+   "troop": "Ezomyte Sharpshooter +15",
+   "what": "Increases the production rate of Ezomyte Sharpshooters."
+  },
+  {
+   "name": "Archery Range III",
+   "faction": "Ezomyte",
+   "cost": 17200,
+   "troop": "Ezomyte Longbowman",
+   "what": "Allows Ezomyte Sharpshooters to be trained into Ezomyte Longbowmen."
+  },
+  {
+   "name": "Tavern I",
+   "faction": "Ezomyte",
+   "cost": 3000,
+   "troop": "Ezomyte Cleaver +10",
+   "what": "Axe in one hand, ale in the other. Allows the recruitment of Ezomyte Cleavers."
+  },
+  {
+   "name": "Tavern II",
+   "faction": "Ezomyte",
+   "cost": 5500,
+   "troop": "Ezomyte Cleaver +10",
+   "what": "Increases the production rate of Ezomyte Cleavers."
+  },
+  {
+   "name": "Adventurer's Guild",
+   "faction": "Ezomyte",
+   "cost": 12200,
+   "troop": "Adventurer",
+   "what": "Those who seek glory gather here. Allows Ezomyte Cleavers to be trained into Adventurers."
+  },
+  {
+   "name": "Mage Academy I",
+   "faction": "Ezomyte",
+   "cost": 2800,
+   "troop": "Iron Thaumaturgist +5",
+   "what": "Unbridled magicks, utilised with training. Allows the recruitment of Iron Thaumaturgists."
+  },
+  {
+   "name": "Mage Academy II",
+   "faction": "Ezomyte",
+   "cost": 7900,
+   "troop": "Iron Thaumaturgist +10",
+   "what": "Increases the production rate of Iron Thaumaturgists."
+  },
+  {
+   "name": "Thaumaturgic Wing",
+   "faction": "Ezomyte",
+   "cost": 20400,
+   "troop": "Iron Pyromancer",
+   "what": "Harness darker forces for your cause. Allows Iron Thaumaturgists to be trained into Iron Pyromancers."
+  },
+  {
+   "name": "Cathedral",
+   "faction": "Ezomyte",
+   "cost": 41503,
+   "troop": "Seraph of Blind Devotion +5",
+   "what": "Faith calls them to serve. Allows the recruitment of Seraphs."
+  },
+  {
+   "name": "Draiocht Grove I",
+   "faction": "Ezomyte",
+   "cost": 4500,
+   "troop": "Skeleton Spriggan +15",
+   "what": "Strange beings are drawn to the grove. Allows the recruitment of Skeleton Spriggans."
+  },
+  {
+   "name": "Draiocht Grove II",
+   "faction": "Ezomyte",
+   "cost": 13600,
+   "troop": "Druidic Spriggan",
+   "what": "Allows Druids to lead your Skeleton Spriggans."
+  },
+  {
+   "name": "Clanless Thicket",
+   "faction": "Ezomyte",
+   "cost": 7800,
+   "troop": "Cultist Archer +10",
+   "what": "Reminiscent of the home they lost. Allows the recruitment of Cultist Archers."
+  },
+  {
+   "name": "Witchdoctor's Hut",
+   "faction": "Ezomyte",
+   "cost": 9100,
+   "troop": "Cultist Witch +10",
+   "what": "A place of whispers and woes. Allows the recruitment of Cultist Witches."
+  },
+  {
+   "name": "Occult Altar",
+   "faction": "Ezomyte",
+   "cost": 14800,
+   "troop": "Cultist Soothsayer",
+   "what": "Entreat with the Nameless. Allows Cultist Witches to be trained into Cultist Soothsayers."
+  },
+  {
+   "name": "Ritual Site I",
+   "faction": "Ezomyte",
+   "cost": 3996,
+   "troop": "",
+   "what": "As if Freythorn were remade. Increases the production rate of Cultist Witches and Cultist Archers."
+  },
+  {
+   "name": "Ritual Site II",
+   "faction": "Ezomyte",
+   "cost": 7992,
+   "troop": "",
+   "what": "Increases the production rate of Cultist Witches and Cultist Archers."
+  },
+  {
+   "name": "Ritual Site III",
+   "faction": "Ezomyte",
+   "cost": 15984,
+   "troop": "",
+   "what": "Increases the production rate of Cultist Witches and Cultist Archers."
+  },
+  {
+   "name": "Trading Post I",
+   "faction": "Maraketh",
+   "cost": 4800,
+   "troop": "",
+   "what": "Open your markets, increasing how often you produce Troops."
+  },
+  {
+   "name": "Trading Post II",
+   "faction": "Maraketh",
+   "cost": 10800,
+   "troop": "",
+   "what": "Word of your trade spreads, increasing how often you produce Troops."
+  },
+  {
+   "name": "Trading Post III",
+   "faction": "Maraketh",
+   "cost": 18000,
+   "troop": "",
+   "what": "More stops on your trading route brings more soldiers to join you, increasing how often you produce Troops."
+  },
+  {
+   "name": "Trading Post IV",
+   "faction": "Maraketh",
+   "cost": 27200,
+   "troop": "",
+   "what": "Trading in new markets means meeting new faces, increasing how often you produce Troops."
+  },
+  {
+   "name": "Trading Post V",
+   "faction": "Maraketh",
+   "cost": 36800,
+   "troop": "",
+   "what": "Warriors flock from the all lands to your cause, increasing how often you produce Troops."
+  },
+  {
+   "name": "Red Guard Barracks I",
+   "faction": "Maraketh",
+   "cost": 2800,
+   "troop": "Faridun Heavy Infantry",
+   "what": "Allows Faridun Spearwomen to be trained into Faridun Heavy Infantry."
+  },
+  {
+   "name": "Red Guard Barracks II",
+   "faction": "Maraketh",
+   "cost": 9600,
+   "troop": "",
+   "what": "Reduces the cost of training Faridun Heavy Infantry."
+  },
+  {
+   "name": "Crimson Blade Hall I",
+   "faction": "Maraketh",
+   "cost": 2400,
+   "troop": "Faridun Swordsman +10",
+   "what": "Allows the recruitment of Faridun Swordsmen."
+  },
+  {
+   "name": "Crimson Blade Hall II",
+   "faction": "Maraketh",
+   "cost": 6800,
+   "troop": "Faridun Swordsman +10",
+   "what": "Increases the production rate of Faridun Swordsmen."
+  },
+  {
+   "name": "Sekhema's Keep",
+   "faction": "Maraketh",
+   "cost": 10400,
+   "troop": "Faridun Butcher",
+   "what": "Allows Faridun Swordsmen to be trained into Faridun Butchers."
+  },
+  {
+   "name": "Javelin Range I",
+   "faction": "Maraketh",
+   "cost": 0,
+   "troop": "Faridun Javelineer +10",
+   "what": "Allows the recruitment of Faridun Javelineers."
+  },
+  {
+   "name": "Javelin Range II",
+   "faction": "Maraketh",
+   "cost": 4400,
+   "troop": "Faridun Javelineer +10",
+   "what": "Increases the production rate of Faridun Javelineers."
+  },
+  {
+   "name": "Spearfighter Garrison I",
+   "faction": "Maraketh",
+   "cost": 1600,
+   "troop": "Faridun Spearwoman +10",
+   "what": "Allows the recruitment of Faridun Spearwomen."
+  },
+  {
+   "name": "Spearfighter Garrison II",
+   "faction": "Maraketh",
+   "cost": 3600,
+   "troop": "",
+   "what": "Increases the production rate of Faridun Spearwomen."
+  },
+  {
+   "name": "Dekharas Arsenal",
+   "faction": "Maraketh",
+   "cost": 8800,
+   "troop": "Faridun Impaler",
+   "what": "Allows Faridun Spearwomen to be trained into Faridun Impalers."
+  },
+  {
+   "name": "Lost Men Haven I",
+   "faction": "Maraketh",
+   "cost": 7600,
+   "troop": "Faridun Tormentor +5",
+   "what": "Allows the recruitment of Faridun Tormentors."
+  },
+  {
+   "name": "Lost Men Haven II",
+   "faction": "Maraketh",
+   "cost": 12400,
+   "troop": "Faridun Tormentor +5",
+   "what": "Increases the production rate of Faridun Tormentors."
+  },
+  {
+   "name": "Mescaline Den",
+   "faction": "Maraketh",
+   "cost": 16800,
+   "troop": "Faridun Plaguebringer",
+   "what": "Allows Faridun Tormentors to be trained into Faridun Plaguebringers."
+  },
+  {
+   "name": "Blasphemous Spire",
+   "faction": "Maraketh",
+   "cost": 18800,
+   "troop": "Faridun Corpse Strider",
+   "what": "Allows Faridun Javelineers to be trained into Faridun Corpse Striders."
+  },
+  {
+   "name": "Chimera Rookery",
+   "faction": "Maraketh",
+   "cost": 37800,
+   "troop": "Chained Chimera +5",
+   "what": "Allows the recruitment of Chained Chimeras."
+  },
+  {
+   "name": "Kabala Clan Hatchery I",
+   "faction": "Maraketh",
+   "cost": 2600,
+   "troop": "Serpent Clan +10",
+   "what": "Allows the recruitment of Serpent Clan."
+  },
+  {
+   "name": "Kabala Clan Hatchery II",
+   "faction": "Maraketh",
+   "cost": 5400,
+   "troop": "Serpent Clan +10",
+   "what": "Increases the production rate of Serpent Clan."
+  },
+  {
+   "name": "Kabala Spirit Lodge",
+   "faction": "Maraketh",
+   "cost": 8000,
+   "troop": "Bewitching Serpent",
+   "what": "Allows Serpent Clan to be trained into Bewitching Serpents."
+  },
+  {
+   "name": "Jade Quarry I",
+   "faction": "Karui",
+   "cost": 2000,
+   "troop": "",
+   "what": "Builds a Jade Quarry which generates Jade."
+  },
+  {
+   "name": "Jade Quarry II",
+   "faction": "Karui",
+   "cost": 11200,
+   "troop": "",
+   "what": "Descend deeper into the earth, increasing how much Jade your quarry generates."
+  },
+  {
+   "name": "Jade Quarry III",
+   "faction": "Karui",
+   "cost": 22400,
+   "troop": "",
+   "what": "You have harnessed the might of the volcanos, increasing how much Jade your quarry generates."
+  },
+  {
+   "name": "Jade Carver",
+   "faction": "Karui",
+   "cost": 16600,
+   "troop": "",
+   "what": "The Jade you generate is blessed by the ancestors, reducing how much is needed to upgrade Troops."
+  },
+  {
+   "name": "Naval Outpost I",
+   "faction": "Karui",
+   "cost": 1600,
+   "troop": "Tasalio Trawler +15",
+   "what": "Allows the recruitment of Tasalio Trawlers."
+  },
+  {
+   "name": "Naval Outpost II",
+   "faction": "Karui",
+   "cost": 7200,
+   "troop": "Honoured Warmaster",
+   "what": "Allows Tasalio Trawlers to be imbued with Jade, upgrading them to Honoured Warmasters."
+  },
+  {
+   "name": "Naval Outpost III",
+   "faction": "Karui",
+   "cost": 11000,
+   "troop": "Tasalio Trawler +20",
+   "what": "Increases the production rate of Tasalio Trawlers."
+  },
+  {
+   "name": "Fishing Village I",
+   "faction": "Karui",
+   "cost": 0,
+   "troop": "Spearfisher +10",
+   "what": "Allows the recruitment of Spearfishers."
+  },
+  {
+   "name": "Fishing Village II",
+   "faction": "Karui",
+   "cost": 5000,
+   "troop": "Spearfisher +15",
+   "what": "Increases the production rate of Spearfishers."
+  },
+  {
+   "name": "Fishing Village III",
+   "faction": "Karui",
+   "cost": 11800,
+   "troop": "Jade Spearwoman",
+   "what": "Allows Spearfishers to be imbued with Jade, upgrading them to Jade Spearwomen."
+  },
+  {
+   "name": "Pā Bulwark I",
+   "faction": "Karui",
+   "cost": 3600,
+   "troop": "Ancestral Warrior +5",
+   "what": "Allows the recruitment of Ancestral Warriors."
+  },
+  {
+   "name": "Pā Bulwark II",
+   "faction": "Karui",
+   "cost": 6800,
+   "troop": "Ancestral Warrior +5",
+   "what": "Increases the production rate of Ancestral Warriors."
+  },
+  {
+   "name": "Pā Bulwark III",
+   "faction": "Karui",
+   "cost": 16000,
+   "troop": "",
+   "what": "Increases the production rate of Ancestral Warriors, Karui Warriors and Ancestral Hornbearers."
+  },
+  {
+   "name": "Pā Stronghold I",
+   "faction": "Karui",
+   "cost": 2000,
+   "troop": "Karui Warrior +15",
+   "what": "Allows the recruitment of Karui Warriors."
+  },
+  {
+   "name": "Pā Stronghold II",
+   "faction": "Karui",
+   "cost": 4000,
+   "troop": "Ancestral Hornbearer +10",
+   "what": "Allows the recruitment of Ancestral Hornbearers."
+  },
+  {
+   "name": "Pā Stronghold III",
+   "faction": "Karui",
+   "cost": 13200,
+   "troop": "Jade Warrior",
+   "what": "Allows Karui Warriors to be imbued with Jade, upgrading them to Jade Warriors."
+  },
+  {
+   "name": "Forest of Tawhoa",
+   "faction": "Karui",
+   "cost": 10000,
+   "troop": "Primal Spirit +5",
+   "what": "Allows the recruitment of Primal Spirits."
+  },
+  {
+   "name": "Volcano I",
+   "faction": "Karui",
+   "cost": 21600,
+   "troop": "Ngamahu Ravager",
+   "what": "Allows Primal Spirits to be imbued with Jade, upgrading them to Ngamahu Ravagers."
+  },
+  {
+   "name": "Volcano II",
+   "faction": "Karui",
+   "cost": 31600,
+   "troop": "Ngamahu Devastator",
+   "what": "Allows Ngamahu Ravagers to be imbued with Jade, upgrading them to Ngamahu Devastators."
+  },
+  {
+   "name": "Temple of Ngamahu",
+   "faction": "Karui",
+   "cost": 16800,
+   "troop": "Blackbark Demolisher",
+   "what": "Allows Ancestral Warriors to be imbued with Jade, upgrading them to Blackbark Demolishers."
+  },
+  {
+   "name": "Ancestral Shrine I",
+   "faction": "Karui",
+   "cost": 5600,
+   "troop": "Ancestral Channeler +5",
+   "what": "Allows the recruitment of Ancestral Channelers."
+  },
+  {
+   "name": "Ancestral Shrine II",
+   "faction": "Karui",
+   "cost": 21200,
+   "troop": "Ancestral Channeler +10",
+   "what": "Increases the production rate of Ancestral Channelers."
+  },
+  {
+   "name": "Sanctum of Hinekora",
+   "faction": "Karui",
+   "cost": 16800,
+   "troop": "Ancestral Guide",
+   "what": "Allows Ancestral Channelers to be imbued with Jade, upgrading them to Ancestral Guides."
+  }
+ ],
+ "materials": [
+  {
+   "name": "Essence of the Sanguar",
+   "art": "m-essence-of-the-sanguar.webp",
+   "text": "Removes a random modifier and augments a Rare Caster Weapon with a new guaranteed modifier Staff or Wand : Empowered Spells inflict Corrupted Blood on Hit equal to (20 — 30) % of Damage Dealt",
+   "stats": "Essence of the Sanguar Stack Size: 1 / 10 Removes a random modifier and augments a Rare Caster Weapon with a new guaranteed modifier Staff or Wand : Empowered Spells inflict Corrupted Blood on Hit equal to (20 — 30) % of Damage Dealt"
+  },
+  {
+   "name": "Bloodbound Essence",
+   "art": "m-bloodbound-essence.webp",
+   "text": "Removes a random modifier and augments a Rare Martial Weapon with a new guaranteed modifier Martial Weapon : Critical Hits with this weapon inflicts Corrupted Blood on Hit equal to (21 — 27) % of Damage Dealt",
+   "stats": "Bloodbound Essence Stack Size: 1 / 10 Removes a random modifier and augments a Rare Martial Weapon with a new guaranteed modifier Martial Weapon : Critical Hits with this weapon inflicts Corrupted Blood on Hit equal to (21 — 27) % of Damage Dealt"
+  },
+  {
+   "name": "Sanguar Resin",
+   "art": "m-sanguar-resin.webp",
+   "text": "Apply an Upgrading Forgemark to a modifier of your choice on a Weapon or Quiver , allowing you to upgrade the tier of the modifier at the Reforging Bench",
+   "stats": "Sanguar Resin Stack Size: 1 / 20 Maximum Item Level : 35 Apply an Upgrading Forgemark to a modifier of your choice on a Weapon or Quiver , allowing you to upgrade the tier of the modifier at the Reforging Bench"
+  },
+  {
+   "name": "Crimson Iron",
+   "art": "m-crimson-iron.webp",
+   "text": "Applies a Forgemark in place of a modifier of your choice on a Weapon or Quiver",
+   "stats": "Crimson Iron Stack Size: 1 / 20 Maximum Item Level : 64 Applies a Forgemark in place of a modifier of your choice on a Weapon or Quiver"
+  },
+  {
+   "name": "Sanguine Iron",
+   "art": "m-sanguine-iron.webp",
+   "text": "Applies a Greater Forgemark in place of a modifier of your choice on a Weapon or Quiver",
+   "stats": "Sanguine Iron Stack Size: 1 / 20 Minimum Modifier Level : 35 Applies a Greater Forgemark in place of a modifier of your choice on a Weapon or Quiver"
+  },
+  {
+   "name": "Sovereign Iron",
+   "art": "m-sovereign-iron.webp",
+   "text": "Applies a Perfect Forgemark in place of a modifier of your choice on a Weapon or Quiver",
+   "stats": "Sovereign Iron Stack Size: 1 / 20 Minimum Modifier Level : 50 Applies a Perfect Forgemark in place of a modifier of your choice on a Weapon or Quiver"
+  },
+  {
+   "name": "Sanguar Thread",
+   "art": "m-sanguar-thread.webp",
+   "text": "Apply an Upgrading Forgemark to a modifier of your choice on an Armour or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+   "stats": "Sanguar Thread Stack Size: 1 / 20 Maximum Item Level : 35 Apply an Upgrading Forgemark to a modifier of your choice on an Armour or Belt, allowing you to upgrade the tier of the modifier at the Reforging Bench"
+  },
+  {
+   "name": "Scarlet Hide",
+   "art": "m-scarlet-hide.webp",
+   "text": "Applies a Forgemark in place of a modifier of your choice on an Armour or Belt",
+   "stats": "Scarlet Hide Stack Size: 1 / 20 Maximum Item Level : 64 Applies a Forgemark in place of a modifier of your choice on an Armour or Belt"
+  },
+  {
+   "name": "Incurable Hide",
+   "art": "m-incurable-hide.webp",
+   "text": "Applies a Greater Forgemark in place of a modifier of your choice on an Armour or Belt",
+   "stats": "Incurable Hide Stack Size: 1 / 20 Minimum Modifier Level : 35 Applies a Greater Forgemark in place of a modifier of your choice on an Armour or Belt"
+  },
+  {
+   "name": "Undying Hide",
+   "art": "m-undying-hide.webp",
+   "text": "Applies a Perfect Forgemark in place of a modifier of your choice on an Armour or Belt",
+   "stats": "Undying Hide Stack Size: 1 / 20 Minimum Modifier Level : 50 Applies a Perfect Forgemark in place of a modifier of your choice on an Armour or Belt"
+  },
+  {
+   "name": "Sanguar Oil",
+   "art": "m-sanguar-oil.webp",
+   "text": "Apply an Upgrading Forgemark to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench",
+   "stats": "Sanguar Oil Stack Size: 1 / 20 Maximum Item Level : 35 Apply an Upgrading Forgemark to a modifier of your choice on an Amulet or Ring, allowing you to upgrade the tier of the modifier at the Reforging Bench"
+  },
+  {
+   "name": "Vermilion Gold",
+   "art": "m-vermilion-gold.webp",
+   "text": "Applies a Forgemark in place of a modifier of your choice on an Amulet or Ring",
+   "stats": "Vermilion Gold Stack Size: 1 / 20 Maximum Item Level : 64 Applies a Forgemark in place of a modifier of your choice on an Amulet or Ring"
+  },
+  {
+   "name": "Auric Gold",
+   "art": "m-auric-gold.webp",
+   "text": "Applies a Greater Forgemark in place of a modifier of your choice on an Amulet or Ring",
+   "stats": "Auric Gold Stack Size: 1 / 20 Minimum Modifier Level : 35 Applies a Greater Forgemark in place of a modifier of your choice on an Amulet or Ring"
+  },
+  {
+   "name": "Eternal Gold",
+   "art": "m-eternal-gold.webp",
+   "text": "Applies a Perfect Forgemark in place of a modifier of your choice on an Amulet or Ring",
+   "stats": "Eternal Gold Stack Size: 1 / 20 Minimum Modifier Level : 50 Applies a Perfect Forgemark in place of a modifier of your choice on an Amulet or Ring"
+  },
+  {
+   "name": "Bloodvial of Eldra",
+   "art": "m-bloodvial-of-eldra.webp",
+   "text": "Applies a Bloodmark in place of a suffix modifier of your choice on an Armour Item",
+   "stats": "Bloodvial of Eldra Stack Size: 1 / 20 Minimum Modifier Level : 65 Applies a Bloodmark in place of a suffix modifier of your choice on an Armour Item"
+  },
+  {
+   "name": "Bloodvial of Rithva",
+   "art": "m-bloodvial-of-rithva.webp",
+   "text": "Applies a Bloodmark in place of a suffix modifier of your choice on an Amulet or Ring",
+   "stats": "Bloodvial of Rithva Stack Size: 1 / 20 Minimum Modifier Level : 65 Applies a Bloodmark in place of a suffix modifier of your choice on an Amulet or Ring"
+  },
+  {
+   "name": "Bloodvial of Komaki",
+   "art": "m-bloodvial-of-komaki.webp",
+   "text": "Applies a Bloodmark in place of a suffix modifier of your choice on a Weapon",
+   "stats": "Bloodvial of Komaki Stack Size: 1 / 20 Minimum Modifier Level : 65 Applies a Bloodmark in place of a suffix modifier of your choice on a Weapon"
+  },
+  {
+   "name": "Bloodvial of Sevira",
+   "art": "m-bloodvial-of-sevira.webp",
+   "text": "Applies a Bloodmark in place of a suffix modifier of your choice on an Amulet or Belt",
+   "stats": "Bloodvial of Sevira Stack Size: 1 / 20 Minimum Modifier Level : 65 Applies a Bloodmark in place of a suffix modifier of your choice on an Amulet or Belt"
+  },
+  {
+   "name": "Raw Bloodstone",
+   "art": "m-raw-bloodstone.webp",
+   "text": "Applies a Forgemark in place of a modifier of your choice on a Jewel",
+   "stats": "Raw Bloodstone Stack Size: 1 / 20 Applies a Forgemark in place of a modifier of your choice on a Jewel"
+  },
+  {
+   "name": "Mark of Silas",
+   "art": "m-mark-of-silas.webp",
+   "text": "Mark of Silas Apply a Bloodmoon to a Castle, draining the garrison power over time",
+   "stats": "Mark of Silas Apply a Bloodmoon to a Castle, draining the garrison power over time"
+  }
+ ]
+}

@@ -33,6 +33,7 @@ def main():
         steps.append(run("coleta poe.ninja (ninja_meta)", ["ninja_meta.py"], timeout=2400))
         steps.append(run("dados do jogo e preços da liga (sync_game)", ["sync_game.py"]))
         steps.append(run("tabelas de mods (fetch_mods)", ["craft/fetch_mods.py"]))
+        steps.append(run("preços dos materiais da liga (sync_conquerors)", ["sync_conquerors.py", "--prices"]))
     steps.append(run("diferenças de patch por guia (patch_diff)", ["patch_diff.py"]))
     steps.append(run("registro e rankings (registry)", ["registry.py"]))
     steps.append(run("arquivos da API (export_api)", ["export_api.py"]))
