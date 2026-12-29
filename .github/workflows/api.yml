@@ -1,0 +1,41 @@
+name: API
+
+on:
+  push:
+    paths: ["api/**", ".github/workflows/api.yml"]
+  pull_request:
+    paths: ["api/**", ".github/workflows/api.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: api
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start everything with one command
+        run: docker compose up --build --wait
+      - name: The endpoints answer
+        run: |
+          for address in /api /api/builds/twister "/api/items?kind=unique" "/api/passives?type=keystone"; do
+            curl --fail --silent --show-error --output /dev/null "http://127.0.0.1:8080$address"
+          done
+      - name: The second request comes from Redis
+        run: |
+          curl -s -o /dev/null "http://127.0.0.1:8080/api/items?q=ring"
+          curl -s -D - -o /dev/null "http://127.0.0.1:8080/api/items?q=ring" | grep -i "x-cache: hit"
+      - name: The API still answers without Redis
+        run: |
+          docker compose stop redis
+          curl --fail --silent --show-error --output /dev/null "http://127.0.0.1:8080/api/items?q=belt"
+          docker compose start redis
+      - name: Tests on MySQL and static analysis
+        run: docker compose run --rm test
+      - name: Logs
+        if: failure()
+        run: docker compose logs
