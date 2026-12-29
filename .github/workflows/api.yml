@@ -17,9 +17,10 @@ jobs:
       run:
         working-directory: api
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Start everything with one command
-        run: docker compose up --build --wait
+        shell: bash
+        run: docker compose up --build --wait 2>&1 | tee up.log
       - name: The endpoints answer
         run: |
           for address in /api /api/builds/twister "/api/items?kind=unique" "/api/passives?type=keystone"; do
@@ -35,7 +36,11 @@ jobs:
           curl --fail --silent --show-error --output /dev/null "http://127.0.0.1:8080/api/items?q=belt"
           docker compose start redis
       - name: Tests on MySQL and static analysis
-        run: docker compose run --rm test
-      - name: Logs
+        run: docker compose run --rm --build test
+      - name: Say why it failed
         if: failure()
-        run: docker compose logs
+        run: |
+          { tail -n 25 up.log; docker compose ps -a; docker compose logs --tail 25 php nginx; } > why.log 2>&1 || true
+          cat why.log
+          # As an annotation the reason is readable on the run page without signing in.
+          echo "::error title=API::$(tail -c 3500 why.log | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"

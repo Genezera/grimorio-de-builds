@@ -1,5 +1,6 @@
 # Everything the API needs. Start it with: docker compose up
-# The passwords below only protect a database on your own computer that no port exposes. Set DB_PASSWORD to change them.
+# The passwords below only protect a database on your own computer that no port exposes. To use another one, set DB_PASSWORD
+# (letters and digits only) before the first start.
 name: grimoire-api
 
 x-app: &app
@@ -56,7 +57,7 @@ services:
       interval: 3s
       retries: 20
 
-  # Not started by "up". Run it with: docker compose run --rm test
+  # Not started by "up". Run it with: docker compose run --rm --build test
   test:
     <<: *app
     build: { context: ., dockerfile: docker/Dockerfile, target: test }

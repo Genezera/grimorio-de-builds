@@ -15,7 +15,7 @@ cd api
 docker compose up
 ```
 
-Na primeira vez ele monta a imagem, cria as tabelas e importa os dados. Quando terminar, abra <http://localhost:8080/api>. Se a porta 8080 estiver ocupada, use `PORT=8090 docker compose up`.
+Na primeira vez ele monta a imagem, cria as tabelas e importa os dados. Quando terminar, abra <http://localhost:8080/api>. Se a porta 8080 estiver ocupada, escreva `PORT=8090` num arquivo chamado `api/.env` e inicie de novo. Depois de mudar código ou dados, ou de um `git pull`, use `docker compose up --build`.
 
 ## Endpoints
 
@@ -26,7 +26,7 @@ Na primeira vez ele monta a imagem, cria as tabelas e importa os dados. Quando t
 | `/api/items`, `/api/items/{slug}` | `q` `kind` `class` `min_level` `max_level` `build` | `name` `level` `price` |
 | `/api/passives`, `/api/passives/{id}` | `q` `type` `ascendancy` `build` | `name` `id` |
 
-As listas também aceitam `order` (`asc`, `desc`), `page` e `per_page` (até 100). Descrição completa: [docs/openapi.json](docs/openapi.json).
+As listas também aceitam `order` (`asc`, `desc`), `page` e `per_page` (até 100). `sort=price` lista só os itens que têm preço. Descrição completa: [docs/openapi.json](docs/openapi.json).
 
 ## Como funciona
 
@@ -48,7 +48,7 @@ As listas também aceitam `order` (`asc`, `desc`), `page` e `per_page` (até 100
 ## Testes
 
 ```bash
-docker compose run --rm test
+docker compose run --rm --build test
 ```
 
 Roda o PHPUnit num banco MySQL separado e o PHPStan. Com PHP 8.4 e Composer instalados, `composer install && composer test` roda os mesmos testes em SQLite, sem Docker; só o teste das migrations é pulado.
@@ -57,4 +57,4 @@ Roda o PHPUnit num banco MySQL separado e o PHPStan. Com PHP 8.4 e Composer inst
 
 - Itens e passivas são do patch atual. Um guia feito para um patch antigo mostra o que não existe mais em `removed_items` e `removed_passives`.
 - Os preços são os que o poe.ninja informou no dia indicado em `meta.prices_on`, não ao vivo.
-- Para alguns uniques as fontes só publicam a lista de mods possíveis; neles `mods` vem vazio.
+- Em uniques com mods aleatórios ou variantes, `mods` traz todos os possíveis. Nos poucos que as fontes não descrevem, vem vazio.

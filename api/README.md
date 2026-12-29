@@ -15,7 +15,7 @@ cd api
 docker compose up
 ```
 
-The first start builds the image, creates the tables and imports the data. When it is ready, open <http://localhost:8080/api>. If port 8080 is taken, use `PORT=8090 docker compose up`.
+The first start builds the image, creates the tables and imports the data. When it is ready, open <http://localhost:8080/api>. If port 8080 is taken, write `PORT=8090` in a file named `api/.env` and start again. After changing code or data, or after a `git pull`, use `docker compose up --build`.
 
 ## Endpoints
 
@@ -26,7 +26,7 @@ The first start builds the image, creates the tables and imports the data. When 
 | `/api/items`, `/api/items/{slug}` | `q` `kind` `class` `min_level` `max_level` `build` | `name` `level` `price` |
 | `/api/passives`, `/api/passives/{id}` | `q` `type` `ascendancy` `build` | `name` `id` |
 
-Lists also take `order` (`asc`, `desc`), `page` and `per_page` (up to 100). Full description: [docs/openapi.json](docs/openapi.json).
+Lists also take `order` (`asc`, `desc`), `page` and `per_page` (up to 100). `sort=price` lists only the items that have a price. Full description: [docs/openapi.json](docs/openapi.json).
 
 ```bash
 curl "http://localhost:8080/api/builds?tag=crit&sort=ease&order=desc"
@@ -76,23 +76,28 @@ build ──< build_item >── item
 ## Tests
 
 ```bash
-docker compose run --rm test
+docker compose run --rm --build test
 ```
 
 It runs PHPUnit on a separate MySQL database and PHPStan. With PHP 8.4 and Composer installed, `composer install && composer test` runs the same tests on SQLite in memory, without Docker; only the migration test is skipped.
 
-[`.github/workflows/api.yml`](../.github/workflows/api.yml) starts the whole stack on every change, calls the endpoints, checks that the second answer comes from Redis and that the API survives without it.
+[`.github/workflows/api.yml`](../.github/workflows/api.yml) starts the whole stack whenever someone changes the API, calls the endpoints, checks that the second answer comes from Redis and that the API survives without it.
 
 ## Everyday tasks
 
 ```bash
-docker compose exec php php bin/console grimoire:import          # after api/data changed and the image was rebuilt
-docker compose exec php php bin/console migrations:diff          # new migration after changing an entity
-docker compose down                                              # stop; add -v to erase the database
+# after api/data or the code changed (the import runs on every start)
+docker compose up --build
+
+# new migration after changing an entity; the file appears in api/migrations
+docker compose run --rm --build -v ./migrations:/app/migrations php php bin/console migrations:diff
+
+# stop; add -v to erase the database
+docker compose down
 ```
 
 ## Limits
 
 - Items and passives belong to the current patch. A guide written for an older patch lists what no longer exists in `removed_items` and `removed_passives`.
 - Prices are the ones poe.ninja gave on the day shown in `meta.prices_on`, not live.
-- For a few uniques the sources only publish the pool of possible mods, so `mods` is empty.
+- For uniques with random or variant mods, `mods` holds every possible one. For the few uniques the sources do not describe, it is empty.
