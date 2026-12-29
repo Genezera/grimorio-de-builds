@@ -12,6 +12,11 @@
  "whirling": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-19"},
  "twister": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-22"},
  "hyperspeed": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-20"},
+ "eviscerate": {"patch": "1.0.1", "league": "Conquerors of Wraeclast", "date": "2026-12-29"},
+ "squire": {"patch": "1.0.1", "league": "Conquerors of Wraeclast", "date": "2026-12-29"},
+ "radiant": {"patch": "1.0.1", "league": "Conquerors of Wraeclast", "date": "2026-12-29"},
+ "viper": {"patch": "1.0.1", "league": "Conquerors of Wraeclast", "date": "2026-12-29"},
  "rites": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-16", "kind": "league"},
- "aldur": {"patch": "0.5.0", "league": "Runes of Aldur", "date": "2026-10-12", "kind": "league"}
+ "aldur": {"patch": "0.5.0", "league": "Runes of Aldur", "date": "2026-10-12", "kind": "league"},
+ "conquerors": {"patch": "1.0.1", "league": "Conquerors of Wraeclast", "date": "2026-12-29", "kind": "league"}
 }

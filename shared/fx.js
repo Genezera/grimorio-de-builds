@@ -11,5 +11,5 @@ window.skFx = kind => {
   if ('IntersectionObserver' in window) (window.__skfxIO = window.__skfxIO || new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('skfx-off', !e.isIntersecting)))).observe(fx);
   return fx;
 };
-window.SK_FX = { silverfist: 'spirit', oracle: 'stars', tactician: 'fire', infernalist: 'hell', acolyte: 'void', pathfinder: 'toxic', smith: 'forge', martial: 'lightning', shaman: 'lightning', legionnaire: 'lightning', whirling: 'frost', twister: 'lightning', hyperspeed: 'lightning',
-                 sf: 'spirit', or: 'stars', ta: 'fire', in: 'hell', ac: 'void', pf: 'toxic', sk: 'forge', ma: 'lightning', sh: 'lightning', lg: 'lightning', gw: 'frost', tw: 'lightning', hs: 'lightning' };
+window.SK_FX = { silverfist: 'spirit', oracle: 'stars', tactician: 'fire', infernalist: 'hell', acolyte: 'void', pathfinder: 'toxic', smith: 'forge', martial: 'lightning', shaman: 'lightning', legionnaire: 'lightning', whirling: 'frost', twister: 'lightning', hyperspeed: 'lightning', eviscerate: 'hell', squire: 'spirit', radiant: 'fire', viper: 'toxic',
+                 sf: 'spirit', or: 'stars', ta: 'fire', in: 'hell', ac: 'void', pf: 'toxic', sk: 'forge', ma: 'lightning', sh: 'lightning', lg: 'lightning', gw: 'frost', tw: 'lightning', hs: 'lightning', ev: 'hell', sq: 'spirit', rg: 'fire', wv: 'toxic' };

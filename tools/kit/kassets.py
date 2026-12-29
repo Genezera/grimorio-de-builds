@@ -204,7 +204,7 @@ for p in D.PHASES:
                 if k: sup_icon[s] = k
 
 # ------------------------------------------------------------ itens
-SLOT_PT = {"mainHand_set1": "Arma (Set 1)", "offHand_set1": "Offhand (Set 1)", "mainHand_set2": "Arma (Set 2)", "offHand_set2": "Offhand (Set 2)", "helmet": "Capacete", "body": "Body Armour",
+SLOT_PT = {"mainHand_set1": "Arma (Set 1)", "offHand_set1": "Offhand (Set 1)", "mainHand_set2": "Arma (Set 2)", "offHand_set2": "Offhand (Set 2)", "mainHand_set3": "Arma (Set 3)", "offHand_set3": "Offhand (Set 3)", "helmet": "Capacete", "body": "Body Armour",
            "gloves": "Luvas", "boots": "Botas", "amulet": "Amuleto", "leftRing": "Anel E", "rightRing": "Anel D", "belt": "Cinto", "charm1": "Charm", "charm2": "Charm", "charm3": "Charm",
            "flask1": "Flask vida", "flask2": "Flask mana"}
 def hint(slot, name):

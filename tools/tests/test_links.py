@@ -25,7 +25,7 @@ sys.path.insert(0, ROOT)
 import common  # noqa: E402
 import release  # noqa: E402
 
-BUILDS = ["tactician", "infernalist", "acolyte", "pathfinder", "smith", "martial", "shaman", "legionnaire", "whirling", "twister", "hyperspeed"]
+BUILDS = ["tactician", "infernalist", "acolyte", "pathfinder", "smith", "martial", "shaman", "legionnaire", "whirling", "twister", "hyperspeed", "eviscerate", "squire", "radiant", "viper"]
 TREES = {b: json.load(open(release.tree_file(b), encoding="utf-8"))["nodes"] for b in release.reviews()}
 PHRASE = re.compile(r"\b(rare|rares|magic|com|de|do|da|até|sem|mãos|qualquer|any|with|and|or|the)\b", re.I)
 

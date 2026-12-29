@@ -1,0 +1,2794 @@
+{
+ "title": "[1.0] WHIRLING VIPER - Daggers ONLY - Leveling & Endgame (1-Shots Bosses)",
+ "author": "Screamheart",
+ "url": "https://mobalytics.gg/poe-2/builds/screamhearts-shadow-daggers-build-guide",
+ "updated": "2026-12-29",
+ "stages": [
+  {
+   "name": "🔰Start Here",
+   "items": {
+    "helmet": {
+     "n": "Rusted Greathelm",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr01.dds",
+     "mods": [
+      "14% increased Rarity of Items found"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "body": {
+     "n": "Rusted Cuirass",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr01.dds",
+     "mods": [
+      "+16 to Armour",
+      "15% increased Armour"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Stocky Mitts",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr01.dds",
+     "mods": [
+      "Adds 1 to 3 Physical Damage to Attacks",
+      "5% increased Attack Speed",
+      "+1 to Level of all Melee Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "boots": {
+     "n": "Rough Greaves",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr01.dds",
+     "mods": [
+      "10% increased Movement Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Amber Amulet",
+     "u": 0,
+     "icon": "Art/2DItems/Amulets/Basetypes/AmberAmulet.dds",
+     "mods": [
+      "+1 to Level of all Projectile Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Iron Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/IronRing.dds",
+     "mods": [
+      "Adds 1 to 3 Physical Damage to Attacks",
+      "Leech 6% of Physical Attack Damage as Life"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Iron Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/IronRing.dds",
+     "mods": [
+      "Adds 1 to 3 Physical Damage to Attacks",
+      "Leech 6% of Physical Attack Damage as Life"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Rawhide Belt",
+     "u": 0,
+     "icon": "Art/2DItems/Belts/Basetypes/Belt01.dds",
+     "mods": [
+      "+10 to Strength"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm1": {
+     "n": "Sapphire Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/SapphireCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask1": {
+     "n": "Lesser Life Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskLife01.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask2": {
+     "n": "Lesser Mana Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskMana01.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Glass Shank",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger01.dds",
+     "mods": [
+      "50% increased Physical Damage",
+      "5% increased Attack Speed",
+      "Adds 4 to 7 Physical Damage",
+      "+1 to Level of all Melee Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "offHand_set1": {
+     "n": "Glass Shank",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger01.dds",
+     "mods": [
+      "50% increased Physical Damage",
+      "5% increased Attack Speed",
+      "Adds 4 to 7 Physical Damage",
+      "+1 to Level of all Melee Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Dagger Stab",
+     "slug": "dagger-stab-2",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/TwoHandDaggerDefaultSkill.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Concentrated Area",
+      "Brutality I"
+     ],
+     "supIcons": {
+      "Concentrated Area": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ConcentratedEffectSupportGem.webp",
+      "Brutality I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowVirulentStrikeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowVirulentStrike.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Magnified Area I",
+      "Brutality I"
+     ],
+     "supIcons": {
+      "Magnified Area I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Brutality I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowEtherealKnivesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowEtherealKnives.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Brutality I",
+      "Retreat I"
+     ],
+     "supIcons": {
+      "Brutality I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Retreat I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RetreatingAssaultSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/Backstab.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/AmbushIcon.webp",
+     "weaponSet": null,
+     "sup": [
+      "Conceal",
+      "Second Wind I"
+     ],
+     "supIcons": {
+      "Conceal": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+      "Second Wind I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SecondWindSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Jagged Edge",
+     "slug": "jagged-edge",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowJaggedEdgeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowJaggedEdge.webp",
+     "weaponSet": null,
+     "sup": [
+      "Prolonged Duration I"
+     ],
+     "supIcons": {
+      "Prolonged Duration I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MoreDurationSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Contagion",
+     "slug": "contagion",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/WitchContagionSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/WitchContagion.webp",
+     "weaponSet": null,
+     "sup": [
+      "Magnified Area I",
+      "Profanity"
+     ],
+     "supIcons": {
+      "Magnified Area I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Profanity": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ProfanitySupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     36778,
+     36479,
+     12925,
+     61196,
+     56045,
+     24647,
+     43691,
+     31288,
+     38676,
+     27910,
+     53938,
+     36931,
+     13890,
+     63365,
+     30634,
+     63064,
+     27955,
+     51477,
+     44914
+    ],
+    "s1": [],
+    "s2": [],
+    "a": [
+     4991,
+     29322
+    ],
+    "jewels": []
+   }
+  },
+  {
+   "name": "🔰Lvl 22-32",
+   "items": {
+    "helmet": {
+     "n": "Wrapped Greathelm",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr03.dds",
+     "mods": [
+      "14% increased Rarity of Items found"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "body": {
+     "n": "Maraketh Cuirass",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.dds",
+     "mods": [
+      "+78 to Armour",
+      "27% increased Armour"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Tempered Mitts",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr03.dds",
+     "mods": [
+      "Adds 2 to 5 Physical Damage to Attacks",
+      "8% increased Attack Speed",
+      "+1 to Level of all Melee Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "boots": {
+     "n": "Bronze Greaves",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03.dds",
+     "mods": [
+      "15% increased Movement Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Amber Amulet",
+     "u": 0,
+     "icon": "Art/2DItems/Amulets/Basetypes/AmberAmulet.dds",
+     "mods": [
+      "+1 to Level of all Melee Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Topaz Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/TopazRing.dds",
+     "mods": [
+      "Leeches 0.5% of Physical Damage as Life",
+      "Adds 2 to 5 Physical Damage to Attacks"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Ruby Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/RubyRing.dds",
+     "mods": [
+      "Leeches 0.5% of Physical Damage as Life",
+      "Adds 2 to 5 Physical Damage to Attacks"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Plate Belt",
+     "u": 0,
+     "icon": "Art/2DItems/Belts/Basetypes/Belt05.dds",
+     "mods": [
+      "+9 to Strength"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm1": {
+     "n": "Sapphire Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/SapphireCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm2": {
+     "n": "Topaz Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/TopazCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask1": {
+     "n": "Giant Life Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskLife05.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask2": {
+     "n": "Giant Mana Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskMana05.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Engraved Knife",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06.dds",
+     "mods": [
+      "65% increased Physical Damage",
+      "8% increased Attack Speed",
+      "Adds 6 to 11 Physical Damage",
+      "+2 to Level of all Melee Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "offHand_set1": {
+     "n": "Engraved Knife",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06.dds",
+     "mods": [
+      "65% increased Physical Damage",
+      "8% increased Attack Speed",
+      "Adds 6 to 11 Physical Damage",
+      "+2 to Level of all Melee Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Whirling Blades",
+     "slug": "whirling-blades",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowWhirlingBladesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowWhirlingBlades.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Ricochet I",
+      "Fork",
+      "Brutality I"
+     ],
+     "supIcons": {
+      "Ricochet I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/TerrainChainSupportGem.webp",
+      "Fork": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ForkSupportGem.webp",
+      "Brutality I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowVirulentStrikeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowVirulentStrike.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Deadly Poison I",
+      "Escalating Poison",
+      "Excision"
+     ],
+     "supIcons": {
+      "Deadly Poison I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeadlyPoisonSupportGem.webp",
+      "Escalating Poison": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MultiplePoisonSupportGem.webp",
+      "Excision": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExcisionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowSmokeBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowSmokeBomb.webp",
+     "weaponSet": null,
+     "sup": [
+      "Conceal",
+      "Second Wind I",
+      "Beguiling Shades"
+     ],
+     "supIcons": {
+      "Conceal": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/GainDarknessStealthSupportGem.webp",
+      "Second Wind I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SecondWindSupportGem.webp",
+      "Beguiling Shades": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BeguilingShadesSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Herald of Plague",
+     "slug": "herald-of-plague",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/HeraldOfAgonySkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/HeraldOfAgonySkill.webp",
+     "weaponSet": null,
+     "sup": [],
+     "supIcons": {}
+    },
+    {
+     "skill": "Dagger Stab",
+     "slug": "dagger-stab-2",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/TwoHandDaggerDefaultSkill.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Concentrated Area",
+      "Brutality II",
+      "Rage I"
+     ],
+     "supIcons": {
+      "Concentrated Area": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ConcentratedEffectSupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Rage I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RageSupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     36778,
+     36479,
+     12925,
+     61196,
+     56045,
+     24647,
+     43691,
+     21746,
+     31288,
+     32701,
+     26598,
+     14658,
+     12253,
+     41017,
+     45012,
+     8246,
+     37742,
+     64462,
+     53150,
+     35696,
+     2408,
+     13890,
+     63365,
+     42118,
+     12890
+    ],
+    "s1": [
+     6792,
+     33245,
+     9151,
+     42302,
+     38676,
+     27910,
+     53938,
+     36931
+    ],
+    "s2": [
+     22517,
+     42959,
+     59644,
+     2091,
+     40024,
+     61741,
+     26565,
+     63759
+    ],
+    "a": [
+     4991,
+     29322,
+     37563,
+     42151
+    ],
+    "jewels": []
+   }
+  },
+  {
+   "name": "🔰Lvl 33-40",
+   "items": {
+    "helmet": {
+     "n": "Wrapped Greathelm",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetStr03.dds",
+     "mods": [
+      "14% increased Rarity of Items found",
+      "15% increased Critical Hit Chance"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "body": {
+     "n": "Maraketh Cuirass",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr05.dds",
+     "mods": [
+      "+99 to Armour",
+      "43% increased Armour"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Tempered Mitts",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr03.dds",
+     "mods": [
+      "+120 to maximum Life",
+      "Adds 5 to 9 Physical Damage to Attacks",
+      "8% increased Attack Speed",
+      "15% increased Critical Hit Chance"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "boots": {
+     "n": "Bronze Greaves",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr03.dds",
+     "mods": [
+      "20% increased Movement Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Amber Amulet",
+     "u": 0,
+     "icon": "Art/2DItems/Amulets/Basetypes/AmberAmulet.dds",
+     "mods": [
+      "+38 to Spirit",
+      "15% increased Critical Hit Chance",
+      "+1 to Level of all Projectile Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Topaz Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/TopazRing.dds",
+     "mods": [
+      "Leeches 0.5% of Physical Damage as Life",
+      "Adds 4 to 8 Physical Damage to Attacks"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Ruby Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/RubyRing.dds",
+     "mods": [
+      "Leeches 0.5% of Physical Damage as Life",
+      "Adds 4 to 8 Physical Damage to Attacks"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Plate Belt",
+     "u": 0,
+     "icon": "Art/2DItems/Belts/Basetypes/Belt05.dds",
+     "mods": [
+      "+17 to Strength"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm1": {
+     "n": "Sapphire Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/SapphireCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm2": {
+     "n": "Topaz Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/TopazCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm3": {
+     "n": "Ruby Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/RubyCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask1": {
+     "n": "Giant Life Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskLife05.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask2": {
+     "n": "Giant Mana Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskMana05.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Obsidian Dagger",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07.dds",
+     "mods": [
+      "85% increased Physical Damage",
+      "11% increased Attack Speed",
+      "Adds 10 to 18 Physical Damage"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "offHand_set1": {
+     "n": "Engraved Knife",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06.dds",
+     "mods": [
+      "85% increased Physical Damage",
+      "11% increased Attack Speed",
+      "Adds 10 to 18 Physical Damage"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Whirling Blades",
+     "slug": "whirling-blades",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowWhirlingBladesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowWhirlingBlades.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Ricochet I",
+      "Fork",
+      "Brutality I"
+     ],
+     "supIcons": {
+      "Ricochet I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/TerrainChainSupportGem.webp",
+      "Fork": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ForkSupportGem.webp",
+      "Brutality I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowVirulentStrikeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowVirulentStrike.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Deadly Poison I",
+      "Escalating Poison",
+      "Excision"
+     ],
+     "supIcons": {
+      "Deadly Poison I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeadlyPoisonSupportGem.webp",
+      "Escalating Poison": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MultiplePoisonSupportGem.webp",
+      "Excision": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExcisionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowSmokeBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowSmokeBomb.webp",
+     "weaponSet": null,
+     "sup": [
+      "Conceal",
+      "Second Wind I",
+      "Beguiling Shades"
+     ],
+     "supIcons": {
+      "Conceal": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/GainDarknessStealthSupportGem.webp",
+      "Second Wind I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SecondWindSupportGem.webp",
+      "Beguiling Shades": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BeguilingShadesSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/HeraldofBloodSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/HeraldOfBloodSkill.webp",
+     "weaponSet": null,
+     "sup": [
+      "Magnified Area II",
+      "Stun II",
+      "Culling Strike II"
+     ],
+     "supIcons": {
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Stun II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/OverpowerSupportGem.webp",
+      "Culling Strike II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CullingStrikeSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Jagged Edge",
+     "slug": "jagged-edge",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowJaggedEdgeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowJaggedEdge.webp",
+     "weaponSet": null,
+     "sup": [
+      "Prolonged Duration I"
+     ],
+     "supIcons": {
+      "Prolonged Duration I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MoreDurationSupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     36778,
+     36479,
+     12925,
+     61196,
+     56045,
+     24647,
+     43691,
+     21746,
+     31288,
+     32701,
+     26598,
+     14658,
+     12253,
+     41017,
+     45012,
+     8246,
+     37742,
+     64462,
+     53150,
+     35696,
+     2408,
+     14262,
+     15671,
+     14267,
+     13890,
+     63365,
+     42118,
+     12890,
+     2091
+    ],
+    "s1": [
+     12398,
+     6792,
+     33245,
+     9151,
+     42302,
+     38676,
+     27910,
+     53938,
+     36931,
+     46782,
+     53698,
+     20916
+    ],
+    "s2": [
+     22517,
+     42959,
+     59644,
+     28976,
+     23374,
+     2500,
+     6030,
+     15986,
+     40024,
+     26565,
+     63759,
+     61741
+    ],
+    "a": [
+     4991,
+     29322,
+     37563,
+     42151
+    ],
+    "jewels": []
+   }
+  },
+  {
+   "name": "🔰Lvl 41-Maps",
+   "items": {
+    "helmet": {
+     "n": "Gold Circlet",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt06.dds",
+     "mods": [
+      "15% increased Critical Hit Chance",
+      "+48 to maximum Energy Shield",
+      "56% increased Energy Shield"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Glacial Rune"
+     ],
+     "skill": null
+    },
+    "body": {
+     "n": "Scalper's Jacket",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt06.dds",
+     "mods": [
+      "+42 to Evasion Rating",
+      "+16 to maximum Energy Shield",
+      "43% increased Evasion and Energy Shield"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Iron Rune",
+      "Greater Iron Rune"
+     ],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Moulded Mitts",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesStr05.dds",
+     "mods": [
+      "+140 to maximum Life",
+      "Adds 6 to 12 Physical Damage to Attacks",
+      "8% increased Attack Speed",
+      "15% increased Critical Hit Chance"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Desert Rune"
+     ],
+     "skill": null
+    },
+    "boots": {
+     "n": "Stone Greaves",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Boots/Basetypes/BootsStr05.dds",
+     "mods": [
+      "+140 to maximum Life",
+      "25% increased Movement Speed"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Storm Rune"
+     ],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Solar Amulet",
+     "u": 0,
+     "icon": "Art/2DItems/Amulets/Basetypes/SolarAmulet.dds",
+     "mods": [
+      "+43 to Spirit",
+      "15% increased Critical Hit Chance",
+      "+2 to Level of all Projectile Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Amethyst Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/AmethystRing.dds",
+     "mods": [
+      "+140 to maximum Life",
+      "Adds 6 to 12 Physical Damage to Attacks",
+      "Leech 7% of Physical Attack Damage as Life"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Prismatic Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/PrismaticRing.dds",
+     "mods": [
+      "+140 to maximum Life",
+      "Adds 6 to 12 Physical Damage to Attacks",
+      "Leech 6% of Physical Attack Damage as Mana"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Plate Belt",
+     "u": 0,
+     "icon": "Art/2DItems/Belts/Basetypes/Belt05.dds",
+     "mods": [
+      "+8% to Chaos Resistance",
+      "+21 to Strength"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm1": {
+     "n": "Silver Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/SilverCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm2": {
+     "n": "Stone Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/StoneCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm3": {
+     "n": "Thawing Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/ThawingCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask1": {
+     "n": "Gargantuan Life Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskLife07.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask2": {
+     "n": "Gargantuan Mana Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskMana07.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Obsidian Dagger",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07.dds",
+     "mods": [
+      "110% increased Physical Damage",
+      "Adds 13 to 23 Physical Damage",
+      "17% increased Critical Hit Chance"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "skill": null
+    },
+    "offHand_set1": {
+     "n": "Bloodletting Dagger",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger08.dds",
+     "mods": [
+      "110% increased Physical Damage",
+      "Adds 13 to 23 Physical Damage",
+      "17% increased Critical Hit Chance"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Mind Rune"
+     ],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Whirling Blades",
+     "slug": "whirling-blades",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowWhirlingBladesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowWhirlingBlades.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Ricochet II",
+      "Fork",
+      "Brutality II",
+      "Inner Rage"
+     ],
+     "supIcons": {
+      "Ricochet II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/TerrainChainSupportGem.webp",
+      "Fork": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ForkSupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Inner Rage": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeathsFurySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowVirulentStrikeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowVirulentStrike.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Deadly Poison II",
+      "Escalating Poison",
+      "Excision",
+      "Swift Affliction II"
+     ],
+     "supIcons": {
+      "Deadly Poison II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeadlyPoisonSupportGem.webp",
+      "Escalating Poison": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MultiplePoisonSupportGem.webp",
+      "Excision": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExcisionSupportGem.webp",
+      "Swift Affliction II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SwiftAfflictionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Blade Vortex",
+     "slug": "blade-vortex",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowBladeVortexGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowBladeVortex.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Brutality II",
+      "Burgeon I",
+      "Durability II",
+      "Heft"
+     ],
+     "supIcons": {
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Burgeon I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ChannellingDamageSupportGem.webp",
+      "Durability II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DurabilitySupportGem.webp",
+      "Heft": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedHeftSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowSmokeBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowSmokeBomb.webp",
+     "weaponSet": null,
+     "sup": [
+      "Conceal",
+      "Second Wind III",
+      "Beguiling Shades",
+      "Cooldown Recovery II"
+     ],
+     "supIcons": {
+      "Conceal": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/GainDarknessStealthSupportGem.webp",
+      "Second Wind III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SecondWindSupportGem.webp",
+      "Beguiling Shades": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BeguilingShadesSupportGem.webp",
+      "Cooldown Recovery II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CooldownReductionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Grim Bargain",
+     "slug": "grim-bargain",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowGrimBargainGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowGrimBargain.webp",
+     "weaponSet": null,
+     "sup": [
+      "Clarity I"
+     ],
+     "supIcons": {
+      "Clarity I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ClaritySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/HeraldofBloodSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/HeraldOfBloodSkill.webp",
+     "weaponSet": null,
+     "sup": [
+      "Magnified Area II",
+      "Stun II",
+      "Culling Strike II",
+      "Physical Mastery"
+     ],
+     "supIcons": {
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Stun II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/OverpowerSupportGem.webp",
+      "Culling Strike II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CullingStrikeSupportGem.webp",
+      "Physical Mastery": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PhysicalMasterySupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     36778,
+     36479,
+     12925,
+     61196,
+     56045,
+     24647,
+     43691,
+     21746,
+     51741,
+     57230,
+     52695,
+     60138,
+     5655,
+     12237,
+     31288,
+     32701,
+     26598,
+     14658,
+     12253,
+     41017,
+     45012,
+     8246,
+     37742,
+     64462,
+     53150,
+     57821,
+     31765,
+     722,
+     3419,
+     30973,
+     49320,
+     52215,
+     56366,
+     35755,
+     54058,
+     4423,
+     42747,
+     35696,
+     2408,
+     42118,
+     12890,
+     64667,
+     14267,
+     30808,
+     15775,
+     16387,
+     33366,
+     10944,
+     55193,
+     26034,
+     42805,
+     56838,
+     34324,
+     16705,
+     34621,
+     535,
+     20677,
+     13890,
+     63365,
+     41886,
+     9663,
+     19359,
+     52245,
+     46146,
+     15829,
+     14262,
+     15671
+    ],
+    "s1": [
+     12398,
+     3418,
+     6792,
+     33245,
+     42302,
+     9151,
+     62001,
+     38676,
+     27910,
+     53938,
+     36931,
+     25226,
+     12080,
+     10451,
+     7294,
+     39307,
+     37026,
+     27513,
+     30634,
+     63064
+    ],
+    "s2": [
+     22517,
+     42959,
+     59644,
+     44360,
+     41601,
+     28976,
+     23374,
+     2500,
+     6030,
+     15986,
+     29458,
+     53595,
+     38628,
+     2091,
+     40024,
+     26565,
+     63759,
+     61741,
+     37548,
+     36085
+    ],
+    "a": [
+     4991,
+     29322,
+     37563,
+     42151,
+     49902,
+     15622
+    ],
+    "jewels": []
+   }
+  },
+  {
+   "name": "⭐Maps",
+   "items": {
+    "helmet": {
+     "n": "Jade Tiara",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08.dds",
+     "mods": [
+      "+20 to maximum Life",
+      "25% increased Critical Hit Chance",
+      "+81 to maximum Energy Shield",
+      "113% increased Energy Shield"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Glacial Rune"
+     ],
+     "skill": null
+    },
+    "body": {
+     "n": "Reckoner Jacket",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt11.dds",
+     "mods": [
+      "Gain Deflection Rating equal to 12% of Evasion Rating",
+      "+150 to Evasion Rating",
+      "+48 to maximum Energy Shield",
+      "125% increased Evasion and Energy Shield"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Iron Rune",
+      "Warding Rune of Heart"
+     ],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Secured Wraps",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Gloves/Basetypes/GlovesDexInt04.dds",
+     "mods": [
+      "+140 to maximum Life",
+      "Adds 10 to 18 Physical Damage to Attacks",
+      "8% increased Attack Speed",
+      "16% increased Critical Hit Chance"
+     ],
+     "stats": [],
+     "runes": [
+      "Courtesan Mannan's Rune of Cruelty",
+      "The Greatwolf's Rune of Claws"
+     ],
+     "skill": null
+    },
+    "boots": {
+     "n": "Daggerfoot Shoes",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Boots/Basetypes/BootsDexInt04.dds",
+     "mods": [
+      "+180 to maximum Life",
+      "30% increased Movement Speed",
+      "Cannot be Frozen"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Storm Rune"
+     ],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Solar Amulet",
+     "u": 0,
+     "icon": "Art/2DItems/Amulets/Basetypes/SolarAmulet.dds",
+     "mods": [
+      "+17 to all Attributes",
+      "+160 to maximum Life",
+      "+47 to Spirit",
+      "20% increased Critical Hit Chance",
+      "+2 to Level of all Projectile Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Amethyst Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/AmethystRing.dds",
+     "mods": [
+      "+14 to all Attributes",
+      "+160 to maximum Life",
+      "Adds 10 to 18 Physical Damage to Attacks",
+      "8% increased Attack Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Prismatic Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/PrismaticRing.dds",
+     "mods": [
+      "+14 to all Attributes",
+      "+160 to maximum Life",
+      "Adds 10 to 18 Physical Damage to Attacks",
+      "8% increased Attack Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Plate Belt",
+     "u": 0,
+     "icon": "Art/2DItems/Belts/Basetypes/Belt05.dds",
+     "mods": [
+      "+180 to maximum Life",
+      "+21 to Strength"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm1": {
+     "n": "Antidote Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/AntidoteCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm2": {
+     "n": "Staunching Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/StaunchingCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm3": {
+     "n": "Stone Charm",
+     "u": 0,
+     "icon": "Art/2DItems/Charms/Basetypes/StoneCharm.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask1": {
+     "n": "Gargantuan Life Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskLife07.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask2": {
+     "n": "Gargantuan Mana Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskMana07.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Midnight Dirk",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07.dds",
+     "mods": [
+      "170% increased Physical Damage",
+      "+73 to Accuracy Rating",
+      "Adds 16 to 28 Physical Damage",
+      "+2 to Level of all Attack Skills",
+      "37% increased Critical Hit Chance",
+      "You can apply +20 Maximum Impales on targets"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "skill": null
+    },
+    "mainHand_set2": {
+     "n": "Cinquedea",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13.dds",
+     "mods": [
+      "20% increased Attack Speed",
+      "31% increased Magnitude of Damaging Ailments you inflict"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Tacati",
+      "Soul Core of Tacati"
+     ],
+     "skill": null
+    },
+    "offHand_set1": {
+     "n": "Ornate Knife",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger06.dds",
+     "mods": [
+      "+12% to Critical Damage Bonus",
+      "170% increased Physical Damage",
+      "+73 to Accuracy Rating",
+      "Adds 16 to 28 Physical Damage",
+      "+2 to Level of all Attack Skills",
+      "25% increased Critical Hit Chance"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Iron Rune"
+     ],
+     "skill": null
+    },
+    "offHand_set2": {
+     "n": "Cinquedea",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13.dds",
+     "mods": [
+      "20% increased Attack Speed",
+      "31% increased Magnitude of Damaging Ailments you inflict"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Tacati",
+      "Soul Core of Tacati"
+     ],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Whirling Blades",
+     "slug": "whirling-blades",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowWhirlingBladesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowWhirlingBlades.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Ricochet II",
+      "Fork",
+      "Brutality II",
+      "Retreat III",
+      "Inner Rage"
+     ],
+     "supIcons": {
+      "Ricochet II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/TerrainChainSupportGem.webp",
+      "Fork": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ForkSupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Retreat III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RetreatingAssaultSupportGem.webp",
+      "Inner Rage": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeathsFurySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowVirulentStrikeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowVirulentStrike.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Deadly Poison II",
+      "Excision",
+      "Escalating Poison",
+      "Swift Affliction II",
+      "Magnified Area II"
+     ],
+     "supIcons": {
+      "Deadly Poison II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeadlyPoisonSupportGem.webp",
+      "Excision": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExcisionSupportGem.webp",
+      "Escalating Poison": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MultiplePoisonSupportGem.webp",
+      "Swift Affliction II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SwiftAfflictionSupportGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowSmokeBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowSmokeBomb.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Conceal",
+      "Beguiling Shades",
+      "Second Wind III",
+      "Cooldown Recovery II",
+      "Efficiency II"
+     ],
+     "supIcons": {
+      "Conceal": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/GainDarknessStealthSupportGem.webp",
+      "Beguiling Shades": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BeguilingShadesSupportGem.webp",
+      "Second Wind III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SecondWindSupportGem.webp",
+      "Cooldown Recovery II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CooldownReductionSupportGem.webp",
+      "Efficiency II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/InspirationSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Eclipse",
+     "slug": "eclipse",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowEclipseSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowEclipse.webp",
+     "weaponSet": null,
+     "sup": [
+      "Glorious Carnage",
+      "Reprieve",
+      "Efficiency II",
+      "Rapid Casting II"
+     ],
+     "supIcons": {
+      "Glorious Carnage": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/GloryonKillSupportGem.webp",
+      "Reprieve": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ReprieveSupportGem.webp",
+      "Efficiency II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/InspirationSupportGem.webp",
+      "Rapid Casting II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FasterCastSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Remnants of Kalguur",
+     "slug": "remnants-of-kalguur",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ExpeditionRemnantsofKalguurGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp",
+     "weaponSet": null,
+     "sup": [
+      "Abundant Remnants II",
+      "Harmonic Remnants II",
+      "Remnant Resonance"
+     ],
+     "supIcons": {
+      "Abundant Remnants II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AdditionalRemnantSupportGem.webp",
+      "Harmonic Remnants II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RushedRemnantsSupportGem.webp",
+      "Remnant Resonance": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/InterludeSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/WitchBlasphemySkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/WitchBlasphemy.webp",
+     "weaponSet": null,
+     "sup": [
+      "Repulsion",
+      "Magnified Area II",
+      "Focused Curse",
+      "Brutality II",
+      "Heft"
+     ],
+     "supIcons": {
+      "Repulsion": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ExpeditionMarkofRepulsionGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Focused Curse": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FocusedHexSupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Heft": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedHeftSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ghost Dance",
+     "slug": "ghost-dance",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/GhostDanceSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/MonkGhostDance.webp",
+     "weaponSet": null,
+     "sup": [
+      "Cooldown Recovery II",
+      "Clarity I"
+     ],
+     "supIcons": {
+      "Cooldown Recovery II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CooldownReductionSupportGem.webp",
+      "Clarity I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ClaritySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Grim Bargain",
+     "slug": "grim-bargain",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowGrimBargainGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowGrimBargain.webp",
+     "weaponSet": null,
+     "sup": [],
+     "supIcons": {}
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/HeraldofBloodSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/HeraldOfBloodSkill.webp",
+     "weaponSet": null,
+     "sup": [
+      "Magnified Area II",
+      "Mana Leech",
+      "Life Leech III",
+      "Physical Mastery",
+      "Maim"
+     ],
+     "supIcons": {
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Mana Leech": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ManaLeechSupportGem.webp",
+      "Life Leech III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/LifeLeechSupportGem.webp",
+      "Physical Mastery": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PhysicalMasterySupportGem.webp",
+      "Maim": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MaimSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/WindDancerSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/RangerWindDancerSkill.webp",
+     "weaponSet": null,
+     "sup": [
+      "Pin",
+      "Impale",
+      "Surprise Attack",
+      "Magnified Area II",
+      "Relentless Stun"
+     ],
+     "supIcons": {
+      "Pin": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PinSupportGem.webp",
+      "Impale": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ImpaleSupportGem.webp",
+      "Surprise Attack": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BlindSupportGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Relentless Stun": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/OverpowerSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Blade Vortex",
+     "slug": "blade-vortex",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowBladeVortexGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowBladeVortex.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Excision",
+      "Hit and Run",
+      "Durability II",
+      "Brutality II",
+      "Momentum"
+     ],
+     "supIcons": {
+      "Excision": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExcisionSupportGem.webp",
+      "Hit and Run": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MobileAssaultSupportGem.webp",
+      "Durability II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DurabilitySupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Momentum": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MomentumSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowEtherealKnivesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowEtherealKnives.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Brutality II",
+      "Longshot II",
+      "Deliberation",
+      "Heavy Projectiles II",
+      "Heft"
+     ],
+     "supIcons": {
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Longshot II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FarCombatSupportGem.webp",
+      "Deliberation": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CessationSupportGem.webp",
+      "Heavy Projectiles II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SlowerProjectilesSupportGem.webp",
+      "Heft": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedHeftSupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     36778,
+     36479,
+     12925,
+     61196,
+     56045,
+     24647,
+     43691,
+     21746,
+     51741,
+     5655,
+     12237,
+     31288,
+     32701,
+     26598,
+     14658,
+     12253,
+     41017,
+     45012,
+     57821,
+     31765,
+     722,
+     3419,
+     30973,
+     49320,
+     52215,
+     56366,
+     35755,
+     54058,
+     4423,
+     42747,
+     35696,
+     2408,
+     42118,
+     12890,
+     64667,
+     26034,
+     42805,
+     56838,
+     34324,
+     21336,
+     62984,
+     33463,
+     58593,
+     18314,
+     60239,
+     15775,
+     15343,
+     26556,
+     59657,
+     49356,
+     2091,
+     40024,
+     26565,
+     63759,
+     33989,
+     30808,
+     14267,
+     33366,
+     10944,
+     55193,
+     8246,
+     37742,
+     42078,
+     57230,
+     52695,
+     60138,
+     13890,
+     63365,
+     59538,
+     47976,
+     23046,
+     36290,
+     21227,
+     52971,
+     22613,
+     32399,
+     40166,
+     64462,
+     53150,
+     17367,
+     12761,
+     12249,
+     19156,
+     62841,
+     31286,
+     15975,
+     55088,
+     34168,
+     11604,
+     17088,
+     16387,
+     42750,
+     37691,
+     56453
+    ],
+    "s1": [
+     6792,
+     62001,
+     12398,
+     7294,
+     39307,
+     37026,
+     27513,
+     33245,
+     42302,
+     9151,
+     3418,
+     32443,
+     16109,
+     11509,
+     7465,
+     17664,
+     38676,
+     27910,
+     53938,
+     36931,
+     1599,
+     35173,
+     41811,
+     39881
+    ],
+    "s2": [
+     22517,
+     44360,
+     41601,
+     42959,
+     61741,
+     28976,
+     23374,
+     2500,
+     6030,
+     15986,
+     29458,
+     53595,
+     38628,
+     45304,
+     61119,
+     63431,
+     64325,
+     59644,
+     24401,
+     23608,
+     6078,
+     6951,
+     37548,
+     36085
+    ],
+    "a": [
+     4991,
+     29322,
+     37563,
+     42151,
+     49902,
+     15622,
+     1894,
+     27091
+    ],
+    "jewels": [
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/EmeraldJewel.avif",
+      "isUnique": false,
+      "jewelSlug": "emerald",
+      "nodeSlug": "node-25809",
+      "prefixSlugs": [
+       "JewelImpaleMagnitude",
+       "JewelAilmentEffect",
+       ""
+      ],
+      "suffixSlugs": [
+       "JewelFasterAilments",
+       "JewelCriticalDamage",
+       ""
+      ]
+     },
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/EmeraldJewel.avif",
+      "isUnique": false,
+      "jewelSlug": "emerald",
+      "nodeSlug": "node-42747",
+      "prefixSlugs": [
+       "JewelImpaleMagnitude",
+       "JewelAilmentEffect",
+       ""
+      ],
+      "suffixSlugs": [
+       "JewelFasterAilments",
+       "JewelCriticalDamage",
+       ""
+      ]
+     },
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/SpecialEmeraldJewel.avif",
+      "isUnique": false,
+      "jewelSlug": "time-lost-emerald",
+      "nodeSlug": "node-33989",
+      "prefixSlugs": [
+       "JewelRadiusImpaleMagnitude",
+       "JewelRadiusAilmentEffect",
+       ""
+      ],
+      "suffixSlugs": [
+       "JewelRadiusFasterAilments",
+       "JewelRadiusPoisonDuration",
+       ""
+      ]
+     },
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/EmeraldJewel.avif",
+      "isUnique": false,
+      "jewelSlug": "emerald",
+      "nodeSlug": "node-22613",
+      "prefixSlugs": [
+       "JewelImpaleMagnitude",
+       "JewelAilmentEffect",
+       ""
+      ],
+      "suffixSlugs": [
+       "JewelFasterAilments",
+       "JewelCriticalDamage",
+       ""
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "💀Overkill",
+   "items": {
+    "helmet": {
+     "n": "Jade Tiara",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/Helmets/Basetypes/HelmetInt08.dds",
+     "mods": [
+      "+42 to maximum Life",
+      "35% increased Critical Hit Chance",
+      "+91 to maximum Energy Shield",
+      "140% increased Energy Shield"
+     ],
+     "stats": [],
+     "runes": [
+      "Legacy of Erian's Cobble",
+      "Legacy of Keeper of the Arc"
+     ],
+     "skill": null
+    },
+    "body": {
+     "n": "Reckoner Jacket",
+     "u": 0,
+     "icon": "Art/2DItems/Armours/BodyArmours/Basetypes/BodyDexInt11.dds",
+     "mods": [
+      "Gain Deflection Rating equal to 24% of Evasion Rating",
+      "+182 to Evasion Rating",
+      "+56 to maximum Energy Shield",
+      "140% increased Evasion and Energy Shield"
+     ],
+     "stats": [],
+     "runes": [
+      "Perfect Iron Rune",
+      "Perfect Iron Rune",
+      "Warding Rune of Heart"
+     ],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Sine Aequo",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Gloves/Uniques/SineAequo.dds",
+     "mods": [
+      "(10-15)% increased Skill Speed",
+      "(150-200)% increased Armour, Evasion and Energy Shield",
+      "Immobilise enemies at 50% buildup instead of 100%",
+      "(30-50)% increased Damage against Immobilised Enemies"
+     ],
+     "stats": [],
+     "runes": [
+      "Courtesan Mannan's Rune of Cruelty",
+      "The Greatwolf's Rune of Claws"
+     ],
+     "skill": null
+    },
+    "boots": {
+     "n": "Duskblight",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Boots/Uniques/Duskblight.dds",
+     "mods": [
+      "(20-25)% increased Movement Speed",
+      "(120-150)% increased Armour and Evasion",
+      "(20-30)% increased Light Radius",
+      "+(40-50)% of Armour also applies to Chaos Damage",
+      "(40-50)% of Evasion Rating also grants Chaos Damage reduction"
+     ],
+     "stats": [],
+     "runes": [
+      "Farrul's Rune of the Chase",
+      "Uromoti's Soul Core of Attenuation"
+     ],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Solar Amulet",
+     "u": 0,
+     "icon": "Art/2DItems/Amulets/Basetypes/SolarAmulet.dds",
+     "mods": [
+      "+225 to maximum Life",
+      "+57 to Spirit",
+      "35% increased Critical Damage Bonus",
+      "35% increased Critical Hit Chance",
+      "+3 to Level of all Projectile Skills"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Amethyst Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/AmethystRing.dds",
+     "mods": [
+      "+11 to all Attributes",
+      "+225 to maximum Life",
+      "Adds 12 to 22 Physical Damage to Attacks",
+      "8% increased Attack Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Prismatic Ring",
+     "u": 0,
+     "icon": "Art/2DItems/Rings/Basetypes/PrismaticRing.dds",
+     "mods": [
+      "+11 to all Attributes",
+      "+225 to maximum Life",
+      "Adds 12 to 22 Physical Damage to Attacks",
+      "8% increased Attack Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Mageblood",
+     "u": 1,
+     "icon": "Art/2DItems/Belts/Uniques/Mageblood.dds",
+     "mods": [
+      "Legacy of Amethyst",
+      "Legacy of Bismuth",
+      "Legacy of Quicksilver",
+      "Legacy of Ruby",
+      "Legacy of Gold",
+      "Legacy of Sulphur",
+      "Legacy of Stibnite"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm1": {
+     "n": "Sanguis Heroum",
+     "u": 1,
+     "icon": "Art/2DItems/Charms/Uniques/StaunchingUniqueCharm.dds",
+     "mods": [
+      "Gains (0.15-0.2) Charges per Second",
+      "Creates Consecrated Ground on use"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm2": {
+     "n": "Arakaali's Gift",
+     "u": 1,
+     "icon": "Art/2DItems/Charms/Uniques/AntidoteUniqueCharm.dds",
+     "mods": [
+      "Recover Life equal to (40-60)% of Mana Flask's Recovery Amount when used",
+      "Recover Mana equal to (15-20)% of Life Flask's Recovery Amount when used"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "charm3": {
+     "n": "Nascent Hope",
+     "u": 1,
+     "icon": "Art/2DItems/Charms/Uniques/ThawingUniqueCharm.dds",
+     "mods": [
+      "(20-25)% Chance to gain a charge when you kill an enemy",
+      "Energy Shield Recharge starts on use"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask1": {
+     "n": "Gargantuan Life Flask",
+     "u": 0,
+     "icon": "Art/2DItems/Flasks/Basetypes/FlaskLife07.dds",
+     "mods": [],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "flask2": {
+     "n": "Lavianga's Spirits",
+     "u": 1,
+     "icon": "Art/2DItems/Flasks/Uniques/LaviangasSpirit.dds",
+     "mods": [
+      "This Flask cannot be Used but applies its Effect constantly",
+      "(70-80)% reduced Amount Recovered"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Belmund's Bane",
+     "u": 1,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/BelmundsBane.dds",
+     "mods": [
+      "(200-292)% increased Physical Damage",
+      "+(5-7.49)% to Critical Hit Chance",
+      "Hits with this Weapon Impale 5 times",
+      "Extracting Impales causes you to recover 1% of Extracted damage as life over 4 seconds",
+      "Targets you have Extracted Impale from cannot ever recover life"
+     ],
+     "stats": [],
+     "runes": [
+      "Farrul's Rune of the Hunt",
+      "Perfect Iron Rune"
+     ],
+     "skill": null
+    },
+    "mainHand_set2": {
+     "n": "Cinquedea",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13.dds",
+     "mods": [
+      "26% increased Attack Speed",
+      "31% increased Magnitude of Damaging Ailments you inflict"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Tacati",
+      "Soul Core of Tacati"
+     ],
+     "skill": null
+    },
+    "offHand_set1": {
+     "n": "Midnight Dirk",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger07.dds",
+     "mods": [
+      "245% increased Physical Damage",
+      "+175 to Accuracy Rating",
+      "Adds 26 to 44 Physical Damage",
+      "+2 to Level of all Attack Skills",
+      "35% increased Critical Hit Chance",
+      "You can apply +20 Maximum Impales on targets"
+     ],
+     "stats": [],
+     "runes": [
+      "Perfect Iron Rune",
+      "Perfect Iron Rune"
+     ],
+     "skill": null
+    },
+    "offHand_set2": {
+     "n": "Cinquedea",
+     "u": 0,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Basetypes/Dagger13.dds",
+     "mods": [
+      "26% increased Attack Speed",
+      "31% increased Magnitude of Damaging Ailments you inflict"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Tacati",
+      "Soul Core of Tacati"
+     ],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Whirling Blades",
+     "slug": "whirling-blades",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowWhirlingBladesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowWhirlingBlades.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Ricochet II",
+      "Fork",
+      "Brutality II",
+      "Retreat III",
+      "Inner Rage"
+     ],
+     "supIcons": {
+      "Ricochet II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/TerrainChainSupportGem.webp",
+      "Fork": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ForkSupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Retreat III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RetreatingAssaultSupportGem.webp",
+      "Inner Rage": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeathsFurySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowVirulentStrikeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowVirulentStrike.webp",
+     "weaponSet": "set2",
+     "sup": [
+      "Deadly Poison II",
+      "Excision",
+      "Escalating Poison",
+      "Swift Affliction II",
+      "Tacati's Ire"
+     ],
+     "supIcons": {
+      "Deadly Poison II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeadlyPoisonSupportGem.webp",
+      "Excision": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExcisionSupportGem.webp",
+      "Escalating Poison": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MultiplePoisonSupportGem.webp",
+      "Swift Affliction II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SwiftAfflictionSupportGem.webp",
+      "Tacati's Ire": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/Lineage/LineageTacati.webp"
+     }
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowSmokeBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowSmokeBomb.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Conceal",
+      "Second Wind III",
+      "Beguiling Shades",
+      "Deatheater",
+      "Efficiency II"
+     ],
+     "supIcons": {
+      "Conceal": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/GainDarknessStealthSupportGem.webp",
+      "Second Wind III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SecondWindSupportGem.webp",
+      "Beguiling Shades": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BeguilingShadesSupportGem.webp",
+      "Deatheater": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DeatheaterSupportGem.webp",
+      "Efficiency II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/InspirationSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Batwing Brume",
+     "slug": "batwing-brume",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/BuffIcons/BelmundsBane.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Magnified Area II",
+      "Second Wind III",
+      "Cooldown Recovery II",
+      "Brutality II",
+      "Chaos Attunement"
+     ],
+     "supIcons": {
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Second Wind III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SecondWindSupportGem.webp",
+      "Cooldown Recovery II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CooldownReductionSupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Chaos Attunement": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedChaosDamageSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Eclipse",
+     "slug": "eclipse",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowEclipseSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowEclipse.webp",
+     "weaponSet": null,
+     "sup": [
+      "Glorious Carnage",
+      "Reprieve",
+      "Efficiency II",
+      "Rapid Casting II"
+     ],
+     "supIcons": {
+      "Glorious Carnage": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/GloryonKillSupportGem.webp",
+      "Reprieve": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ReprieveSupportGem.webp",
+      "Efficiency II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/InspirationSupportGem.webp",
+      "Rapid Casting II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FasterCastSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Remnants of Kalguur",
+     "slug": "remnants-of-kalguur",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ExpeditionRemnantsofKalguurGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp",
+     "weaponSet": null,
+     "sup": [
+      "Abundant Remnants II",
+      "Harmonic Remnants II",
+      "Remnant Resonance",
+      "Khatal's Rejuvenation"
+     ],
+     "supIcons": {
+      "Abundant Remnants II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AdditionalRemnantSupportGem.webp",
+      "Harmonic Remnants II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RushedRemnantsSupportGem.webp",
+      "Remnant Resonance": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/InterludeSupportGem.webp",
+      "Khatal's Rejuvenation": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/Lineage/LineageKhatal.webp"
+     }
+    },
+    {
+     "skill": "Blasphemy",
+     "slug": "blasphemy",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/WitchBlasphemySkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/WitchBlasphemy.webp",
+     "weaponSet": null,
+     "sup": [
+      "Repulsion",
+      "Magnified Area II",
+      "Focused Curse",
+      "Brutality II",
+      "Pin"
+     ],
+     "supIcons": {
+      "Repulsion": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ExpeditionMarkofRepulsionGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Focused Curse": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FocusedHexSupportGem.webp",
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Pin": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PinSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ghost Dance",
+     "slug": "ghost-dance",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/GhostDanceSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/MonkGhostDance.webp",
+     "weaponSet": null,
+     "sup": [
+      "Cooldown Recovery II",
+      "Clarity I"
+     ],
+     "supIcons": {
+      "Cooldown Recovery II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CooldownReductionSupportGem.webp",
+      "Clarity I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ClaritySupportGem.webp"
+     }
+    },
+    {
+     "skill": "Grim Bargain",
+     "slug": "grim-bargain",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowGrimBargainGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowGrimBargain.webp",
+     "weaponSet": null,
+     "sup": [],
+     "supIcons": {}
+    },
+    {
+     "skill": "Herald of Blood",
+     "slug": "herald-of-blood",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/HeraldofBloodSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/HeraldOfBloodSkill.webp",
+     "weaponSet": null,
+     "sup": [
+      "Magnified Area II",
+      "Mana Leech",
+      "Life Leech III",
+      "Physical Mastery",
+      "Pin"
+     ],
+     "supIcons": {
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Mana Leech": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ManaLeechSupportGem.webp",
+      "Life Leech III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/LifeLeechSupportGem.webp",
+      "Physical Mastery": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PhysicalMasterySupportGem.webp",
+      "Pin": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PinSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Wind Dancer",
+     "slug": "wind-dancer",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/WindDancerSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/RangerWindDancerSkill.webp",
+     "weaponSet": null,
+     "sup": [
+      "Pin",
+      "Impale",
+      "Surprise Attack",
+      "Magnified Area II",
+      "Relentless Stun"
+     ],
+     "supIcons": {
+      "Pin": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PinSupportGem.webp",
+      "Impale": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ImpaleSupportGem.webp",
+      "Surprise Attack": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BlindSupportGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Relentless Stun": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/OverpowerSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Blade Vortex",
+     "slug": "blade-vortex",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowBladeVortexGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowBladeVortex.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Excision",
+      "Hit and Run",
+      "Durability II",
+      "Uul-Netol's Embrace",
+      "Momentum"
+     ],
+     "supIcons": {
+      "Excision": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExcisionSupportGem.webp",
+      "Hit and Run": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MobileAssaultSupportGem.webp",
+      "Durability II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/DurabilitySupportGem.webp",
+      "Uul-Netol's Embrace": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUulNetol.webp",
+      "Momentum": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MomentumSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowEtherealKnivesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowEtherealKnives.webp",
+     "weaponSet": "set1",
+     "sup": [
+      "Brutality II",
+      "Longshot II",
+      "Deliberation",
+      "Heavy Projectiles II",
+      "Heft"
+     ],
+     "supIcons": {
+      "Brutality II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/BrutalitySupportGem.webp",
+      "Longshot II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FarCombatSupportGem.webp",
+      "Deliberation": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CessationSupportGem.webp",
+      "Heavy Projectiles II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SlowerProjectilesSupportGem.webp",
+      "Heft": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedHeftSupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     10364,
+     42857,
+     7576,
+     33866,
+     49220,
+     36778,
+     36479,
+     12925,
+     61196,
+     56045,
+     24647,
+     43691,
+     51741,
+     5655,
+     12237,
+     31288,
+     14658,
+     12253,
+     41017,
+     45012,
+     8246,
+     37742,
+     64462,
+     53150,
+     57821,
+     31765,
+     59538,
+     47976,
+     722,
+     3419,
+     30973,
+     49320,
+     52215,
+     56366,
+     35755,
+     54058,
+     4423,
+     42747,
+     35696,
+     2408,
+     42118,
+     12890,
+     64667,
+     26034,
+     42805,
+     56838,
+     34324,
+     21336,
+     62984,
+     33463,
+     58593,
+     18314,
+     60239,
+     15775,
+     15343,
+     26556,
+     59657,
+     49356,
+     2091,
+     40024,
+     26565,
+     63759,
+     33989,
+     30808,
+     14267,
+     57230,
+     52695,
+     60138,
+     42078,
+     13890,
+     63365,
+     26598,
+     32701,
+     21746,
+     33366,
+     10944,
+     55193,
+     17367,
+     12761,
+     12249,
+     19156,
+     23046,
+     36290,
+     21227,
+     52971,
+     22613,
+     32399,
+     40166,
+     62841,
+     4157,
+     34168,
+     15975,
+     31286,
+     11604,
+     17088,
+     16387,
+     42750,
+     37691,
+     56453
+    ],
+    "s1": [
+     3418,
+     6792,
+     33245,
+     42302,
+     62001,
+     12398,
+     7294,
+     39307,
+     37026,
+     27513,
+     9151,
+     32443,
+     16109,
+     38676,
+     27910,
+     53938,
+     36931,
+     1599,
+     35173,
+     41811,
+     39881,
+     11509,
+     7465,
+     17664
+    ],
+    "s2": [
+     22517,
+     44360,
+     41601,
+     42959,
+     61741,
+     28976,
+     23374,
+     2500,
+     6030,
+     15986,
+     29458,
+     53595,
+     38628,
+     45304,
+     61119,
+     63431,
+     59644,
+     24401,
+     23608,
+     64325,
+     6078,
+     37548,
+     36085,
+     6951
+    ],
+    "a": [
+     4991,
+     29322,
+     37563,
+     42151,
+     49902,
+     15622,
+     36668,
+     58418
+    ],
+    "jewels": [
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/SpecialEmeraldJewel.avif",
+      "isUnique": false,
+      "jewelSlug": "time-lost-emerald",
+      "nodeSlug": "node-33989",
+      "prefixSlugs": [
+       "JewelRadiusImpaleMagnitude",
+       "JewelRadiusAilmentEffect",
+       ""
+      ],
+      "suffixSlugs": [
+       "JewelRadiusFasterAilments",
+       "JewelRadiusPoisonDuration",
+       ""
+      ]
+     },
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/Uniques/ConquerorsDemand.webp",
+      "isUnique": true,
+      "jewelSlug": "pale-sovereigns-demand",
+      "nodeSlug": "node-42747",
+      "prefixSlugs": [
+       "",
+       "",
+       ""
+      ],
+      "suffixSlugs": [
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/SacredFlameJewel.avif",
+      "isUnique": true,
+      "jewelSlug": "prism-of-belief",
+      "nodeSlug": "node-22613",
+      "prefixSlugs": [
+       "",
+       "",
+       ""
+      ],
+      "suffixSlugs": [
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "iconURL": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Jewels/EmeraldJewel.avif",
+      "isUnique": false,
+      "jewelSlug": "emerald",
+      "nodeSlug": "node-25809",
+      "prefixSlugs": [
+       "JewelImpaleMagnitude",
+       "JewelAilmentEffect",
+       ""
+      ],
+      "suffixSlugs": [
+       "JewelFasterAilments",
+       "JewelCriticalDamage",
+       ""
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

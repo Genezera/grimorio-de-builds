@@ -16,6 +16,10 @@
     whirling: { p: 'gw', name: 'Whirling Glacial Bolt', motes: 'wisp' },
     twister: { p: 'tw', name: 'Spear Twister', motes: 'storm' },
     hyperspeed: { p: 'hs', name: 'Hyper Speed Monk', motes: 'storm' },
+    eviscerate: { p: 'ev', name: 'Flash Step Eviscerate', motes: 'hellfire' },
+    squire: { p: 'sq', name: 'Squire Aurabot', motes: 'wisp' },
+    radiant: { p: 'rg', name: 'Radiant Grief', motes: 'embers' },
+    viper: { p: 'wv', name: 'Whirling Viper', motes: 'toxic' },
   };
   const build = BUILDS[root.dataset.build] ? root.dataset.build : 'silverfist';
   const CFG = BUILDS[build];

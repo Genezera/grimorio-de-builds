@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..
 os.chdir(ROOT); sys.path.insert(0, ROOT); sys.path.insert(0, HERE)
 import chober as SF          # só para reaproveitar quests e traduções comuns
 from enhance import enhance
-import timing, hunting
+import timing, hunting, campaign
 from ui_en import UI
 import common
 BID = sys.argv[1]
@@ -16,7 +16,8 @@ OUT = os.path.join(ROOT, "..", D.CONFIG["dir"])
 os.makedirs(OUT + "/assets", exist_ok=True)
 safe = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
-DATA_PT = D.build(SF.DATA["quests"])
+six_acts = not common.release.reviews()[BID]["patch"].startswith("0.")                         # do 1.0 em diante a campanha tem seis atos
+DATA_PT = D.build(campaign.quests(D.L) if six_acts else SF.DATA["quests"])
 
 print("checklist: +%d uniques marcáveis" % common.ensure_own(DATA_PT))
 src = json.load(open("i18n_src.json", encoding="utf-8")); en = {}
@@ -85,4 +86,5 @@ scan(DATA_EN); scan(A_EN_TXT)
 print("EN data leftovers:", len(left)); [print("  -", x) for x in sorted(left)[:40]]
 print("sizes:", {f: os.path.getsize(OUT + "/" + f) for f in ["index.html", "en.html", "assets/assets.js"]})
 
-import harden; harden.run()   # segurança, URLs limpas, fontes próprias (idempotente)
+if "--draft" not in sys.argv:         # rascunho: gera só a página deste guia, sem passar pelas outras
+    import harden; harden.run()       # segurança, URLs limpas, fontes próprias (idempotente)

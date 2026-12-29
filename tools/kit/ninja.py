@@ -26,7 +26,7 @@ ART_BY_BASE = {b.get("name"): (b.get("visual_identity") or {}).get("dds_file") f
 SLOTS = {"Weapon": "mainHand_set1", "Offhand": "offHand_set1", "Weapon2": "mainHand_set2", "Offhand2": "offHand_set2", "Helm": "helmet", "BodyArmour": "body",
          "Gloves": "gloves", "Boots": "boots", "Amulet": "amulet", "Ring": "leftRing", "Ring2": "rightRing", "Belt": "belt", "Charm1": "charm1", "Charm2": "charm2",
          "Charm3": "charm3", "Flask1": "flask1", "Flask2": "flask2"}
-CLASS_START = {"Monk": 44683, "Warrior": 47175, "Ranger": 50459, "Huntress": 50459, "Mercenary": 50986, "Witch": 54447, "Sorceress": 54447, "Druid": 61525}
+CLASS_START = {"Monk": 44683, "Warrior": 47175, "Ranger": 50459, "Huntress": 50459, "Mercenary": 50986, "Witch": 54447, "Sorceress": 54447, "Druid": 61525, "Duelist": 50986, "Shadow": 44683}
 
 
 def adj():

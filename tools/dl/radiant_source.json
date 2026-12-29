@@ -1,0 +1,911 @@
+{
+ "title": "[1.0] Allie's All Class Radiant Grief Leveling Guide",
+ "author": "Allie",
+ "url": "https://mobalytics.gg/poe-2/builds/allie-s-all-class-radiant-grief-leveling-guide",
+ "updated": "2026-12-28",
+ "stages": [
+  {
+   "name": "Act 1",
+   "items": {
+    "helmet": {
+     "n": "Greymake",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Helmets/Uniques/Greymake.dds",
+     "mods": [
+      "+(30-50) to Strength",
+      "+(30-50) to Dexterity",
+      "+(30-50) to Intelligence",
+      "-1 to all Attributes per Level"
+     ],
+     "stats": [],
+     "runes": [
+      "Lesser Body Rune",
+      "Lesser Body Rune",
+      "Lesser Body Rune",
+      "Lesser Body Rune"
+     ],
+     "skill": null
+    },
+    "body": {
+     "n": "The Wanderer",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/BodyArmours/Uniques/TheWanderer.dds",
+     "mods": [
+      "+(100-150) to Ailment Threshold",
+      "20% increased Experience gain",
+      "1% reduced Experience gained per 5 Player levels",
+      "Ignore all Movement Penalties from Armour",
+      "You cannot increase the Rarity of Items found",
+      "Wayfarer"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Citaqualotl",
+      "Soul Core of Citaqualotl"
+     ],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Northpaw",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Gloves/Uniques/Northpaw.dds",
+     "mods": [
+      "+(15-25) to Evasion Rating",
+      "Adds (3-5) to (8-10) Physical Damage to Attacks",
+      "(10-15)% increased Critical Damage Bonus",
+      "Base Critical Hit Chance for Attacks with Weapons is 7%"
+     ],
+     "stats": [],
+     "runes": [
+      "Lesser Body Rune"
+     ],
+     "skill": null
+    },
+    "boots": {
+     "n": "Seven-League Step",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Boots/Uniques/SevenLeagueStep.dds",
+     "mods": [
+      "40% increased Movement Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "amulet": {
+     "n": "The Everlasting Gaze",
+     "u": 1,
+     "icon": "Art/2DItems/Amulets/Uniques/TheEverlastingGaze.dds",
+     "mods": [
+      "+(40-60) to maximum Mana",
+      "(4-6) Life Regeneration per second",
+      "(40-60)% increased Mana Regeneration Rate",
+      "Gain (4-6)% of maximum Mana as Extra maximum Energy Shield",
+      "Zealot's Oath"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Blackheart",
+     "u": 1,
+     "icon": "Art/2DItems/Rings/Uniques/Blackheart.dds",
+     "mods": [
+      "(3-6) Life Regeneration per second",
+      "Adds (4-6) to (8-10) Chaos Damage to Attacks",
+      "+(10-20)% of Armour also applies to Chaos Damage",
+      "25% chance to Intimidate Enemies for 4 seconds on Hit"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Blackheart",
+     "u": 1,
+     "icon": "Art/2DItems/Rings/Uniques/Blackheart.dds",
+     "mods": [
+      "(3-6) Life Regeneration per second",
+      "Adds (4-6) to (8-10) Chaos Damage to Attacks",
+      "+(10-20)% of Armour also applies to Chaos Damage",
+      "25% chance to Intimidate Enemies for 4 seconds on Hit"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Midnight Braid",
+     "u": 1,
+     "icon": "Art/2DItems/Belts/Uniques/MidnightBraid.dds",
+     "mods": [
+      "+(30-50) to maximum Mana",
+      "+(10-15)% to all Elemental Resistances",
+      "50% of Damage taken Recouped as Mana",
+      "Gain Arcane Surge when you use a Mana Flask"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Winter's Bite",
+     "u": 1,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/Nevermelt.dds",
+     "mods": [
+      "No Physical Damage",
+      "Adds (8-10) to (15-18) Cold Damage",
+      "Hits with this Weapon Impale Frozen Enemies 5 times",
+      "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+      "Freezes targets with Opening Blows",
+      "Freezes targets with Opening Blows, no more than once per enemy",
+      "(40-50)% less Freeze Duration on Enemies"
+     ],
+     "stats": [],
+     "runes": [
+      "Lesser Glacial Rune"
+     ],
+     "skill": null
+    },
+    "offHand_set1": {
+     "n": "Winter's Bite",
+     "u": 1,
+     "icon": "Art/2DItems/Weapons/OneHandWeapons/Daggers/Uniques/Nevermelt.dds",
+     "mods": [
+      "No Physical Damage",
+      "Adds (8-10) to (15-18) Cold Damage",
+      "Hits with this Weapon Impale Frozen Enemies 5 times",
+      "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+      "Freezes targets with Opening Blows",
+      "Freezes targets with Opening Blows, no more than once per enemy",
+      "(40-50)% less Freeze Duration on Enemies"
+     ],
+     "stats": [],
+     "runes": [
+      "Lesser Glacial Rune"
+     ],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Viper Strike",
+     "slug": "viper-strike",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowVirulentStrikeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowVirulentStrike.webp",
+     "weaponSet": null,
+     "sup": [
+      "Rage III",
+      "Rapid Attacks II",
+      "Close Combat II",
+      "Pursuit III"
+     ],
+     "supIcons": {
+      "Rage III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RageSupportGem.webp",
+      "Rapid Attacks II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FasterAttackSupportGem.webp",
+      "Close Combat II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CloseCombatSupportGem.webp",
+      "Pursuit III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/PursuitSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ethereal Knives",
+     "slug": "ethereal-knives",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowEtherealKnivesSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowEtherealKnives.webp",
+     "weaponSet": null,
+     "sup": [
+      "Retreat III",
+      "Impale",
+      "Chaos Attunement",
+      "Rapid Attacks II"
+     ],
+     "supIcons": {
+      "Retreat III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/RetreatingAssaultSupportGem.webp",
+      "Impale": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ImpaleSupportGem.webp",
+      "Chaos Attunement": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedChaosDamageSupportGem.webp",
+      "Rapid Attacks II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FasterAttackSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Shroud",
+     "slug": "shroud",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowSmokeBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowSmokeBomb.webp",
+     "weaponSet": null,
+     "sup": [],
+     "supIcons": {}
+    },
+    {
+     "skill": "Jagged Edge",
+     "slug": "jagged-edge",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/ShadowJaggedEdgeSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowJaggedEdge.webp",
+     "weaponSet": null,
+     "sup": [],
+     "supIcons": {}
+    }
+   ],
+   "tree": {
+    "m": [],
+    "s1": [],
+    "s2": [],
+    "a": [],
+    "jewels": []
+   }
+  },
+  {
+   "name": "Level 16 to Act 4",
+   "items": {
+    "helmet": {
+     "n": "Radiant Grief",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Helmets/Uniques/RadiantGrief.dds",
+     "mods": [
+      "(80-100)% increased Evasion Rating",
+      "+(30-50) to maximum Life",
+      "+(25-35)% to Fire Resistance",
+      "30% increased Light Radius"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Body Rune",
+      "Greater Body Rune"
+     ],
+     "skill": null
+    },
+    "body": {
+     "n": "The Wanderer",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/BodyArmours/Uniques/TheWanderer.dds",
+     "mods": [
+      "+(100-150) to Ailment Threshold",
+      "20% increased Experience gain",
+      "1% reduced Experience gained per 5 Player levels",
+      "Ignore all Movement Penalties from Armour",
+      "You cannot increase the Rarity of Items found",
+      "Wayfarer"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Citaqualotl",
+      "Soul Core of Citaqualotl"
+     ],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Candlemaker",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Gloves/Uniques/Candlemaker.dds",
+     "mods": [
+      "(50-80)% increased Energy Shield",
+      "(30-50)% increased Fire Damage",
+      "(10-20)% reduced Cold Damage",
+      "+(20-40)% to Fire Resistance",
+      "-(20-10)% to Cold Resistance",
+      "Flammability Magnitude is doubled"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Citaqualotl"
+     ],
+     "skill": null
+    },
+    "boots": {
+     "n": "Seven-League Step",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Boots/Uniques/SevenLeagueStep.dds",
+     "mods": [
+      "40% increased Movement Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Astramentis",
+     "u": 1,
+     "icon": "Art/2DItems/Amulets/Uniques/Astramentis.dds",
+     "mods": [
+      "+(50-97) to all Attributes",
+      "-4 Physical Damage taken from Attack Hits"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Cracklecreep",
+     "u": 1,
+     "icon": "Art/2DItems/Rings/Uniques/Cracklecreep.dds",
+     "mods": [
+      "(20-30)% increased Fire Damage",
+      "(3.1-6) Life Regeneration per second",
+      "(20-30)% increased Mana Regeneration Rate"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Blackflame",
+     "u": 1,
+     "icon": "Art/2DItems/Rings/Uniques/Blackflame.dds",
+     "mods": [
+      "(15-30)% increased Mana Regeneration Rate",
+      "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+      "(80-100)% increased Ignite Magnitude",
+      "(60-75)% reduced Ignite Duration on Enemies",
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Byrnabas",
+     "u": 1,
+     "icon": "Art/2DItems/Belts/Uniques/Byrnabas.dds",
+     "mods": [
+      "+(40-60) to maximum Mana",
+      "+(30-39)% to Cold Resistance",
+      "+(30-40)% to Lightning Resistance",
+      "(7-12) Life Regeneration per second",
+      "Cannot be Shocked",
+      "Cannot be Chilled",
+      "Storm Skills have +1 to Limit"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "The Searing Touch",
+     "u": 1,
+     "icon": "Art/2DItems/Weapons/TwoHandWeapons/Staves/Uniques/SearingTouch.dds",
+     "mods": [
+      "(51-62)% more Spell Fire Damage",
+      "(10-20)% increased Cast Speed",
+      "100% increased Flammability Magnitude",
+      "100% increased Ignite Magnitude"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Desert Rune",
+      "Greater Desert Rune"
+     ],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Radiance",
+     "slug": "radiance",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/RadiantGrief.webp",
+     "weaponSet": null,
+     "sup": [
+      "Scouring Flame",
+      "Ignite III",
+      "Fire Mastery",
+      "Fire Attunement",
+      "Swift Affliction II"
+     ],
+     "supIcons": {
+      "Scouring Flame": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExpeditionScouringFlameGem.webp",
+      "Ignite III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IgnitionSupportGem.webp",
+      "Fire Mastery": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FireMasterySupportGem.webp",
+      "Fire Attunement": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedFireDamageSupportGem.webp",
+      "Swift Affliction II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SwiftAfflictionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/FrostBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SorceressFrostBomb.webp",
+     "weaponSet": null,
+     "sup": [
+      "Potent Exposure",
+      "Magnified Area II"
+     ],
+     "supIcons": {
+      "Potent Exposure": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/StripAwaySupportGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlazingClusterSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SorceressBlazingCluster.webp",
+     "weaponSet": null,
+     "sup": [
+      "Considered Casting",
+      "Fire Mastery",
+      "Elemental Focus",
+      "Elemental Penetration"
+     ],
+     "supIcons": {
+      "Considered Casting": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedConsideredCastingSupportGem.webp",
+      "Fire Mastery": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FireMasterySupportGem.webp",
+      "Elemental Focus": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ElementalFocusSupportGem.webp",
+      "Elemental Penetration": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ColdPenetrationSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/OrbOfStormsSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SorceressOrbOfStorms.webp",
+     "weaponSet": null,
+     "sup": [
+      "Compressed Duration II",
+      "Acute Affliction",
+      "Overabundance II"
+     ],
+     "supIcons": {
+      "Compressed Duration II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/LessDurationSupportGem.webp",
+      "Acute Affliction": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SwiftAfflictionSupportGem.webp",
+      "Overabundance II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreaseLimitSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Blazing Glare",
+     "slug": "blazing-glare",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SoleraisRadiance.webp",
+     "weaponSet": null,
+     "sup": [
+      "Cooldown Recovery II",
+      "Magnified Area II",
+      "Fire Exposure",
+      "Ignite III"
+     ],
+     "supIcons": {
+      "Cooldown Recovery II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CooldownReductionSupportGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Fire Exposure": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FireExposureSupportGem.webp",
+      "Ignite III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IgnitionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Withering Presence",
+     "slug": "withering-presence",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/WitchWitheringPresenceSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/WitchWitheringPresence.webp",
+     "weaponSet": null,
+     "sup": [
+      "Prolonged Duration II",
+      "Vitality I"
+     ],
+     "supIcons": {
+      "Prolonged Duration II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MoreDurationSupportGem.webp",
+      "Vitality I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/VitalitySupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     59779,
+     42350,
+     61438,
+     28510,
+     45969,
+     25374,
+     16168,
+     54232,
+     7721,
+     27726,
+     32416,
+     6529,
+     5710,
+     38323,
+     6015,
+     51248,
+     39594,
+     53294,
+     35426,
+     48631,
+     22616,
+     14654,
+     58295,
+     23930,
+     50629,
+     24430,
+     3601,
+     47191,
+     8554,
+     38707,
+     49734,
+     20115,
+     51821,
+     39710,
+     30494,
+     49938,
+     51795,
+     53632,
+     28482,
+     21568,
+     1040,
+     19936,
+     290,
+     37619,
+     11741,
+     39131,
+     47931,
+     53329,
+     64724,
+     11525,
+     53030,
+     9324,
+     30334,
+     56214,
+     43939,
+     11248,
+     44872,
+     46628,
+     15782,
+     1433,
+     43893,
+     55101,
+     58016
+    ],
+    "s1": [],
+    "s2": [],
+    "a": [],
+    "jewels": []
+   }
+  },
+  {
+   "name": "Act 5 & 6",
+   "items": {
+    "helmet": {
+     "n": "Radiant Grief",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Helmets/Uniques/RadiantGrief.dds",
+     "mods": [
+      "(80-100)% increased Evasion Rating",
+      "+(30-50) to maximum Life",
+      "+(25-35)% to Fire Resistance",
+      "30% increased Light Radius"
+     ],
+     "stats": [],
+     "runes": [
+      "Greater Body Rune",
+      "Greater Body Rune"
+     ],
+     "skill": null
+    },
+    "body": {
+     "n": "The Wanderer",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/BodyArmours/Uniques/TheWanderer.dds",
+     "mods": [
+      "+(100-150) to Ailment Threshold",
+      "20% increased Experience gain",
+      "1% reduced Experience gained per 5 Player levels",
+      "Ignore all Movement Penalties from Armour",
+      "You cannot increase the Rarity of Items found",
+      "Wayfarer"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Citaqualotl",
+      "Soul Core of Citaqualotl"
+     ],
+     "skill": null
+    },
+    "gloves": {
+     "n": "Candlemaker",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Gloves/Uniques/Candlemaker.dds",
+     "mods": [
+      "(50-80)% increased Energy Shield",
+      "(30-50)% increased Fire Damage",
+      "(10-20)% reduced Cold Damage",
+      "+(20-40)% to Fire Resistance",
+      "-(20-10)% to Cold Resistance",
+      "Flammability Magnitude is doubled"
+     ],
+     "stats": [],
+     "runes": [
+      "Soul Core of Citaqualotl"
+     ],
+     "skill": null
+    },
+    "boots": {
+     "n": "Seven-League Step",
+     "u": 1,
+     "icon": "Art/2DItems/Armours/Boots/Uniques/SevenLeagueStep.dds",
+     "mods": [
+      "40% increased Movement Speed"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "amulet": {
+     "n": "Fireflower",
+     "u": 1,
+     "icon": "Art/2DItems/Amulets/Uniques/Fireflower.dds",
+     "mods": [
+      "(10-15)% increased Rarity of Items found",
+      "+(1-3) to Level of all Fire Skills",
+      "(30-40)% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "leftRing": {
+     "n": "Cracklecreep",
+     "u": 1,
+     "icon": "Art/2DItems/Rings/Uniques/Cracklecreep.dds",
+     "mods": [
+      "(20-30)% increased Fire Damage",
+      "(3.1-6) Life Regeneration per second",
+      "(20-30)% increased Mana Regeneration Rate"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "rightRing": {
+     "n": "Blackflame",
+     "u": 1,
+     "icon": "Art/2DItems/Rings/Uniques/Blackflame.dds",
+     "mods": [
+      "(15-30)% increased Mana Regeneration Rate",
+      "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+      "(80-100)% increased Ignite Magnitude",
+      "(60-75)% reduced Ignite Duration on Enemies",
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "belt": {
+     "n": "Byrnabas",
+     "u": 1,
+     "icon": "Art/2DItems/Belts/Uniques/Byrnabas.dds",
+     "mods": [
+      "+(40-60) to maximum Mana",
+      "+(30-39)% to Cold Resistance",
+      "+(30-40)% to Lightning Resistance",
+      "(7-12) Life Regeneration per second",
+      "Cannot be Shocked",
+      "Cannot be Chilled",
+      "Storm Skills have +1 to Limit"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    },
+    "mainHand_set1": {
+     "n": "Collapsing Horizon",
+     "u": 1,
+     "icon": "Art/2DItems/Weapons/TwoHandWeapons/WarStaves/Uniques/CollapsingHorizon.dds",
+     "mods": [
+      "+(3.01-6)% to Critical Hit Chance",
+      "+(2-4) to Level of all Elemental Skills",
+      "100% increased Elemental Damage",
+      "Trigger skills refund half of Energy spent"
+     ],
+     "stats": [],
+     "runes": [],
+     "skill": null
+    }
+   },
+   "squire": {},
+   "gems": [
+    {
+     "skill": "Radiance",
+     "slug": "radiance",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/RadiantGrief.webp",
+     "weaponSet": null,
+     "sup": [
+      "Scouring Flame",
+      "Ignite III",
+      "Fire Mastery",
+      "Fire Attunement",
+      "Swift Affliction II"
+     ],
+     "supIcons": {
+      "Scouring Flame": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ExpeditionScouringFlameGem.webp",
+      "Ignite III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IgnitionSupportGem.webp",
+      "Fire Mastery": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FireMasterySupportGem.webp",
+      "Fire Attunement": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedFireDamageSupportGem.webp",
+      "Swift Affliction II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SwiftAfflictionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Frost Bomb",
+     "slug": "frost-bomb",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/FrostBombSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SorceressFrostBomb.webp",
+     "weaponSet": null,
+     "sup": [
+      "Potent Exposure",
+      "Magnified Area II"
+     ],
+     "supIcons": {
+      "Potent Exposure": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/StripAwaySupportGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Ember Fusillade",
+     "slug": "ember-fusillade",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlazingClusterSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SorceressBlazingCluster.webp",
+     "weaponSet": null,
+     "sup": [
+      "Considered Casting",
+      "Fire Mastery",
+      "Elemental Focus",
+      "Elemental Penetration"
+     ],
+     "supIcons": {
+      "Considered Casting": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/AddedConsideredCastingSupportGem.webp",
+      "Fire Mastery": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FireMasterySupportGem.webp",
+      "Elemental Focus": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ElementalFocusSupportGem.webp",
+      "Elemental Penetration": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/ColdPenetrationSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Orb of Storms",
+     "slug": "orb-of-storms",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/OrbOfStormsSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SorceressOrbOfStorms.webp",
+     "weaponSet": null,
+     "sup": [
+      "Compressed Duration II",
+      "Acute Affliction",
+      "Overabundance II"
+     ],
+     "supIcons": {
+      "Compressed Duration II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/LessDurationSupportGem.webp",
+      "Acute Affliction": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/SwiftAfflictionSupportGem.webp",
+      "Overabundance II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreaseLimitSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Blazing Glare",
+     "slug": "blazing-glare",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/BlankGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SoleraisRadiance.webp",
+     "weaponSet": null,
+     "sup": [
+      "Cooldown Recovery II",
+      "Magnified Area II",
+      "Fire Exposure",
+      "Ignite III"
+     ],
+     "supIcons": {
+      "Cooldown Recovery II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/CooldownReductionSupportGem.webp",
+      "Magnified Area II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IncreasedAreaOfEffectSupportGem.webp",
+      "Fire Exposure": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/FireExposureSupportGem.webp",
+      "Ignite III": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/IgnitionSupportGem.webp"
+     }
+    },
+    {
+     "skill": "Withering Presence",
+     "slug": "withering-presence",
+     "icon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/WitchWitheringPresenceSkillGem.webp",
+     "skillIcon": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/WitchWitheringPresence.webp",
+     "weaponSet": null,
+     "sup": [
+      "Prolonged Duration II",
+      "Vitality I"
+     ],
+     "supIcons": {
+      "Prolonged Duration II": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/MoreDurationSupportGem.webp",
+      "Vitality I": "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Gems/New/NewSupport/VitalitySupportGem.webp"
+     }
+    }
+   ],
+   "tree": {
+    "m": [
+     59779,
+     42350,
+     61438,
+     28510,
+     45969,
+     25374,
+     16168,
+     54232,
+     7721,
+     27726,
+     32416,
+     6529,
+     5710,
+     38323,
+     6015,
+     51248,
+     39594,
+     53294,
+     35426,
+     48631,
+     22616,
+     14654,
+     58295,
+     23930,
+     50629,
+     24430,
+     3601,
+     47191,
+     8554,
+     38707,
+     49734,
+     20115,
+     51821,
+     39710,
+     30494,
+     49938,
+     51795,
+     53632,
+     28482,
+     21568,
+     1040,
+     19936,
+     290,
+     37619,
+     11741,
+     39131,
+     47931,
+     53329,
+     64724,
+     11525,
+     53030,
+     9324,
+     30334,
+     56214,
+     43939,
+     11248,
+     44872,
+     46628,
+     15782,
+     1433,
+     43893,
+     55101,
+     58016,
+     44733,
+     57373,
+     38300,
+     39716,
+     54911,
+     31326,
+     34840,
+     29148,
+     6752,
+     7378,
+     65016,
+     968,
+     45899,
+     21206,
+     11679,
+     15885,
+     49512,
+     5936,
+     22439,
+     44498,
+     52199,
+     38068,
+     43139
+    ],
+    "s1": [],
+    "s2": [],
+    "a": [],
+    "jewels": []
+   }
+  }
+ ]
+}

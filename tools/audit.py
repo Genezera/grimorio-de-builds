@@ -312,7 +312,20 @@ def check_registry(reg):
             add("W", d, "orphan-folder", f"pasta '{d}' tem index.html mas não está no registro")
 
 
+CONTENT = (check_contract, check_phases, check_spirit, check_uniques, check_supports, check_tree, check_tree_text, check_tree_damage, check_jewels, check_sources)
+
+
+def only(bid):
+    """Confere só o conteúdo de um guia, sem gravar o relatório: para usar enquanto o guia está sendo escrito."""
+    B = load(bid)
+    for fn in CONTENT if B else (): fn(bid, B)
+    for i in issues: print(f"{i['level']} {i['code']:14} {i['msg']}")
+    print(f"{bid}: {sum(i['level'] == 'E' for i in issues)} erros, {sum(i['level'] == 'W' for i in issues)} avisos")
+    sys.exit(any(i["level"] == "E" for i in issues))
+
+
 def main():
+    if "--only" in sys.argv: only(sys.argv[sys.argv.index("--only") + 1])
     reg = json.load(open(REG, encoding="utf-8"))
     check_registry(reg)
     check_notices()
@@ -321,7 +334,7 @@ def main():
         if e.get("kit"):
             B = load(bid)
             if B:
-                for fn in (check_contract, check_phases, check_spirit, check_uniques, check_supports, check_tree, check_tree_text, check_tree_damage, check_jewels, check_sources): fn(bid, B)
+                for fn in CONTENT: fn(bid, B)
         check_registration(e)
         check_pages(dict(e, key=e["key"]))
     E = [i for i in issues if i["level"] == "E"]; W = [i for i in issues if i["level"] == "W"]; I = [i for i in issues if i["level"] == "I"]

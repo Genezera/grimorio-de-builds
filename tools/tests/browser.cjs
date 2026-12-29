@@ -22,7 +22,7 @@ const server=http.createServer((req,res)=>{
       await page.route('https://fonts.googleapis.com/**',route=>route.abort());
       await page.route('https://fonts.gstatic.com/**',route=>route.abort());
       const ONLY=(process.env.ONLY||'').split(',').filter(Boolean);            // ONLY=hyperspeed,oracle roda só essas builds (a landing entra com ONLY=landing); sem ONLY roda tudo
-      for(const file of ['index.html','en.html',...['silverfist','oracle','tactician','infernalist','acolyte','pathfinder','smith','martial','shaman','legionnaire','whirling','twister','hyperspeed'].flatMap(b=>[b+'/index.html',b+'/en.html'])].filter(f=>!ONLY.length||ONLY.includes(f.includes('/')?f.split('/')[0]:'landing'))){
+      for(const file of ['index.html','en.html',...['silverfist','oracle','tactician','infernalist','acolyte','pathfinder','smith','martial','shaman','legionnaire','whirling','twister','hyperspeed','eviscerate','squire','radiant','viper'].flatMap(b=>[b+'/index.html',b+'/en.html'])].filter(f=>!ONLY.length||ONLY.includes(f.includes('/')?f.split('/')[0]:'landing'))){
         await page.goto(base+'/'+file);await page.waitForLoadState('domcontentloaded');pages++;
         if(!file.includes('/')){
           assert.equal(await page.locator('.build').count(),13);
@@ -124,7 +124,7 @@ const server=http.createServer((req,res)=>{
     for(const width of [320,1920]){
       const page=await browser.newPage({viewport:{width,height:1000},reducedMotion:'reduce'});
       page.on('pageerror',e=>errors.push(e.message));
-      for(const build of ['silverfist','oracle','tactician','infernalist','acolyte','pathfinder','smith','martial','shaman','legionnaire','whirling','twister','hyperspeed'].filter(x=>!(process.env.ONLY||'').split(',').filter(Boolean).length||(process.env.ONLY||'').split(',').includes(x))){
+      for(const build of ['silverfist','oracle','tactician','infernalist','acolyte','pathfinder','smith','martial','shaman','legionnaire','whirling','twister','hyperspeed','eviscerate','squire','radiant','viper'].filter(x=>!(process.env.ONLY||'').split(',').filter(Boolean).length||(process.env.ONLY||'').split(',').includes(x))){
         await page.goto(base+'/'+build+'/en.html');await page.evaluate(()=>setLv(95));pages++;
         for(const id of await page.evaluate(()=>TABS.map(x=>x[0]))){
           await page.evaluate(id=>guideGo(id),id);

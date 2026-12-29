@@ -31,6 +31,10 @@ IDENT = [
  dict(key="gw", folder="whirling", cls="Mercenary", asc="Gemling Legionnaire", title="Frost Cyclone", ninja=["Whirling Slash", "Glacial Bolt"], tags=["crossbow", "cold", "spear"], clear=5, boss=4, ease0=4, kit=True),
  dict(key="hs", folder="hyperspeed", cls="Monk", asc="Martial Artist", title="Hyper Speed Monk", ninja=["Tempest Flurry", "Staggering Palm", "Falling Thunder", "Hollow Focus"], tags=["unarmed", "speed", "lightning"], clear=5, boss=4, ease0=3, kit=True),
  dict(key="tw", folder="twister", cls="Mercenary", asc="Gemling Legionnaire", title="Spear Twister", ninja=["Twister", "Spear Throw", "Whirling Slash"], tags=["spear", "crit", "elemental"], clear=5, boss=4, ease0=3, kit=True),
+ dict(key="ev", folder="eviscerate", cls="Duelist", asc="Master at Arms", title="Flash Step Eviscerate", ninja=["Eviscerate", "Charged Slash", "Bloodied Blade"], tags=["sword", "melee", "physical"], clear=4, boss=5, ease0=2, kit=True),
+ dict(key="sq", folder="squire", cls="Duelist", asc="Knight", title="Squire Aurabot", ninja=["Summon Squire", "Summon Companion"], tags=["companions", "minions", "tank"], clear=4, boss=4, ease0=2, kit=True),
+ dict(key="rg", folder="radiant", cls="Duelist", asc="Master at Arms", title="Radiant Grief Leveling", ninja=["Radiance"], tags=["leveling", "fire", "spells"], clear=5, boss=3, ease0=5, kit=True),
+ dict(key="wv", folder="viper", cls="Shadow", asc="Infiltrator", title="Whirling Viper", ninja=["Viper Strike", "Whirling Blades"], tags=["dagger", "poison", "melee"], clear=5, boss=5, ease0=3, kit=True),
 ]
 
 

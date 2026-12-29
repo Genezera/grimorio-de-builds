@@ -11,7 +11,7 @@ RANKS = [("default", "Ordem do guia", "Guide order"), ("ease", "Mais fácil de s
 TAGS = {"companions": ("companions", "companions"), "minions": ("minions", "minions"), "melee": ("corpo a corpo", "melee"), "totems": ("totems", "totems"), "spells": ("spells", "spells"), "mana": ("mana", "mana"),
         "grenades": ("granadas", "grenades"), "crossbow": ("besta", "crossbow"), "ranged": ("à distância", "ranged"), "meta-skills": ("meta skills", "meta skills"), "crit": ("crítico", "crit"),
         "poison": ("veneno", "poison"), "archon": ("archon", "archon"), "bow": ("arco", "bow"), "tank": ("tanque", "tank"), "fire": ("fogo", "fire"), "teleport": ("teleporte", "teleport"),
-        "lightning": ("raio", "lightning"), "quarterstaff": ("cajado", "quarterstaff"), "charges": ("cargas", "charges"), "cold": ("gelo", "cold"), "spear": ("spear", "spear")}
+        "lightning": ("raio", "lightning"), "quarterstaff": ("cajado", "quarterstaff"), "charges": ("cargas", "charges"), "cold": ("gelo", "cold"), "spear": ("spear", "spear"), "sword": ("espada", "sword"), "physical": ("físico", "physical"), "leveling": ("leveling", "leveling"), "dagger": ("adaga", "dagger")}
 META = {"meta": ("meta", "meta"), "alternativa": ("alternativa", "alternative"), "fora do meta": ("fora do meta", "off-meta"), "sem dados": ("sem dados", "no data")}
 
 
