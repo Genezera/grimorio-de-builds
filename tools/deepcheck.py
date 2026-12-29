@@ -12,7 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "kit"))
 import common, ninja, pob  # noqa: E402
 
-BUILDS = ["acolyte", "infernalist", "legionnaire", "martial", "pathfinder", "shaman", "smith", "tactician", "twister", "whirling"]
+BUILDS = ["acolyte", "eviscerate", "infernalist", "legionnaire", "martial", "pathfinder", "radiant", "shaman", "smith", "squire", "tactician", "twister", "viper", "whirling"]
 _DMG = re.compile(r"^\+?(\d+)%?\s+(?:increased|more)\s+(.*)$", re.I)
 _PCT = re.compile(r"(\d+)% (?:increased|more) ([^,]*)", re.I)
 

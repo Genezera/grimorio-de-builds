@@ -141,7 +141,7 @@ def build(lang):
     rewards = {2: ("reward-boots.webp", L("Botas", "Boots")), 4: ("reward-gloves.webp", L("Luvas", "Gloves")), 6: ("reward-body.webp", L("Armadura", "Body Armour")), 8: ("reward-helmet.webp", L("Elmo", "Helmet"))}
     track = "".join(f'<li{" class=big" if k in rewards else ""}><span class="step"><i>{k}</i></span>' + (f'<figure>{icon(rewards[k][0], "", 70)}<figcaption><b>Lordsworn</b><small>{rewards[k][1]}</small></figcaption></figure>' if k in rewards else '<span class="piece" aria-hidden="true">✦</span>') + "</li>" for k in range(1, 9))
     section = lambda id_, title, lead, body: f'<section class="mechs cq-section" id="{id_}"><h2>{title}</h2><p class="lead2">{lead}</p>{body}</section>'
-    title = "Conquerors of Wraeclast · " + L("Guia das Challenges", "Challenge Guide")
+    title = review["league"] + " · " + L("Guia das Challenges", "Challenge Guide")
     desc = L("As oito challenges de Conquerors of Wraeclast em Path of Exile 2 explicadas, com facções, fortalezas, tropas, materiais de reforja e progresso salvo.",
              "The eight Conquerors of Wraeclast challenges in Path of Exile 2 explained, with factions, strongholds, troops, reforging materials and saved progress.")
     css = lambda f: f'<link rel="stylesheet" href="../shared/{f}?v={asset_version(f)}">'
@@ -157,7 +157,7 @@ def build(lang):
 <div class="void" aria-hidden="true"><div class="totem-bg"></div><div class="fog f1"></div><div class="fog f2"></div><canvas id="embers"></canvas><div class="vignette"></div></div>
 <header class="top"><a class="homelink" href="../{'en.html' if en else ''}">← Builds</a><a class="sibling" href="../aldur/{sibling}">✦ Runes of Aldur</a><nav class="lang" aria-label="Idioma / Language"><a href="index.html"{'' if en else ' aria-current="page"'}>PT</a><a href="en.html"{' aria-current="page"' if en else ''}>EN</a></nav></header>
 <main id="app">
-<section class="hero" id="top"><div class="hero-copy"><p class="kicker"><span class="dia"></span>Path of Exile 2 · {review['patch']} · {L('Liga atual', 'Current league')}</p>
+<section class="hero" id="top"><div class="hero-copy"><p class="kicker"><span class="dia"></span>Path of Exile 2 · {review['patch']} · {L('Liga atual', 'Current league') if review['league'] == release.current()['league'] else L('Liga anterior', 'Previous league')}</p>
 <h1><span class="h1a">CONQUERORS</span><span class="h1b">OF WRAECLAST</span></h1><p class="sub">{L('O grimório das 8 challenges', 'The grimoire of 8 challenges')}</p>
 <p class="lead">{L('Monte um exército com o Varric, tome castelos e reforje seu equipamento. Cada objetivo explicado, com os números das tropas e o seu progresso salvo neste navegador.', 'Build an army with Varric, take castles and reforge your gear. Every objective explained, with the troop numbers and your progress saved in this browser.')}</p>
 <div class="cta"><a class="btn primary" href="#general">{L('Começar pela campanha', 'Start with the campaign')} <span aria-hidden="true">→</span></a><a class="btn" href="#how">{L('Como a liga funciona', 'How the league works')}</a></div>

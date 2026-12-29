@@ -12,6 +12,9 @@ PAGE = '<html><head></head><body><header></header><main><p class="foot" id="foot
 NOW = dict(league="Liga Nova", patch="1.0.1", data="2026-12-29", prices="2026-12-29", price_league="Liga Nova", slug="liganova")
 
 
+LEAGUE_PAGE = ("build_conquerors.py", "sync_conquerors.py", "conquerors.js", "conquerors.css", "loader.js")      # a página de uma liga pode dizer o nome dela
+
+
 class SingleSource(unittest.TestCase):
     def test_generators_never_spell_the_current_league_or_patch(self):
         cur = release.current()
@@ -20,7 +23,9 @@ class SingleSource(unittest.TestCase):
         self.assertGreater(len(files), 60)
         for f in files:
             if f.endswith(("craft-data.js", "assets.json")): continue                       # gerados
-            with open(f, encoding="utf-8") as h: found = words.search(h.read())
+            with open(f, encoding="utf-8") as h: text = h.read()
+            if os.path.basename(f) in LEAGUE_PAGE: text = text.replace(release.reviews()["conquerors"]["league"], "")
+            found = words.search(text)
             self.assertIsNone(found, f"{os.path.relpath(f, ROOT)} escreve {found and found.group()!r}; use release.current()")
 
     def test_guides_do_not_declare_their_own_patch(self):
