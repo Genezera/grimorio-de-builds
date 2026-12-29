@@ -68,9 +68,14 @@ def layer(cards, lang):
            f'<div class="cls-picker" role="group" aria-label="{L("Classe / ascendência", "Class / ascendancy")}">{all_tile}{tiles}</div>'
            f'<div class="build-filter-row"><label><span>{L("Ordenar por", "Sort by")}</span><select id="fSort">{"".join(opt(k, e if en else p) for k, p, e in RANKS)}</select></label>'
            f'<output id="fCount" aria-live="polite"></output></div></form>')
-    snap = reg.get("snapshot")
+    snap, now = reg.get("detail"), reg.get("snapshot")
     note = ""
     if snap:
+        old = ""
+        if now and now["league"] != snap["league"]:
+            old = (f' <strong>{L("Atenção: estes números são da liga anterior.", "Note: these numbers are from the previous league.")}</strong> '
+                   f'{L("Liga atual", "Current league")}: {escape(now["league"])} ({now["characters"]:,} {L("personagens em", "characters on")} {escape(now["fetched"])}); '
+                   f'{L("ainda não há DPS e EHP dela aqui.", "its DPS and EHP are not available here yet.")}')
         note = (f'<p class="rank-note">{L("Ranking calculado com o poe.ninja", "Ranking computed from poe.ninja")} · {escape(snap["league"])} · {escape(snap["fetched"])} · {snap["characters"]:,} {L("personagens", "characters")}. '
-                f'{L("Facilidade sai do próprio guia; dano é o percentil do DPS dos personagens do topo; clear e boss começam como estimativa do guia.", "Ease comes from the guide itself; damage is the percentile of top characters’ DPS; clear and boss start as guide estimates.")}</p>')
+                f'{L("Facilidade sai do próprio guia; dano é o percentil do DPS dos personagens do topo; clear e boss começam como estimativa do guia.", "Ease comes from the guide itself; damage is the percentile of top characters’ DPS; clear and boss start as guide estimates.")}{old}</p>')
     return "".join(out), bar + note, len(shown)

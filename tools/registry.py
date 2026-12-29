@@ -3,7 +3,7 @@
 
 Nada aqui é digitado à mão, exceto a IDENTIDADE de cada build (classe, ascendência, skills que o poe.ninja usa para reconhecê-la, tags) e as notas EDITORIAIS de clear e boss:
   · facilidade  — calculada do próprio guia (skills ativas, passos de rotação, reservas de Spirit, fases, peças exigidas); relativa às builds do site;
-  · dano / sobrevivência — percentil do DPS e do EHP medianos dos personagens do topo (poe.ninja, meta_snapshot.json) entre TODAS as combinações ascendência+skill;
+  · dano / sobrevivência — percentil do DPS e do EHP medianos dos personagens do topo (poe.ninja, meta_detail.json: último detalhe por skill, com liga e data próprias) entre TODAS as combinações ascendência+skill;
   · meta — parcela de uso da ascendência e da skill no snapshot;
   · clear / boss — nota editorial (1–5) enquanto o poe.ninja não expõe medidas de clear; boss mistura a nota editorial com o percentil de dano.
 Saída: tools/dl/registry.json (usado pela landing e por audit.py). Uso: python registry.py"""
@@ -11,7 +11,8 @@ import json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "kit"))
-SNAP = os.path.join(HERE, "dl", "meta_snapshot.json")
+SNAP = os.path.join(HERE, "dl", "meta_snapshot.json")     # liga atual: total e ascendências mais usadas
+DETAIL = os.path.join(HERE, "dl", "meta_detail.json")     # último detalhe por skill (DPS, EHP, uso)
 OUT = os.path.join(HERE, "dl", "registry.json")
 
 # key = classe CSS da landing; folder = pasta; kit = tem bdata em tools/builds (complexidade calculada); ninja = nomes de skill que o poe.ninja mostra para essa build.
@@ -56,7 +57,8 @@ def stars(p):
 
 
 def main():
-    snap = json.load(open(SNAP, encoding="utf-8")) if os.path.exists(SNAP) else None
+    now = json.load(open(SNAP, encoding="utf-8")) if os.path.exists(SNAP) else None
+    snap = json.load(open(DETAIL, encoding="utf-8")) if os.path.exists(DETAIL) else None
     # todas as combinações ascendência+skill com amostra, para os percentis
     combos = []
     if snap:
@@ -75,7 +77,7 @@ def main():
             by = {s["skill"]: s for s in a["skills"]}                       # a ordem de b["ninja"] é a de preferência (skill de dano primeiro)
             cand = [by[n] for n in b["ninja"] if n in by and by[n].get("dps")]           # com amostra suficiente (>=100) vale a ordem de preferência; senão a maior amostra
             best = next((c for c in cand if c["n"] >= 100), None) or (max(cand, key=lambda c: c["n"]) if cand else next((by[n] for n in b["ninja"] if n in by), None))
-        e["ninja"] = dict(ascShare=a["share"] if a else None, ascN=a["n"] if a else None, skill=best["skill"] if best else None, skillShare=best["share"] if best else None,
+        e["ninja"] = dict(ascShareNow=now["ascendancies"].get(b["asc"], {}).get("share") if now else None, ascShare=a["share"] if a else None, ascN=a["n"] if a else None, skill=best["skill"] if best else None, skillShare=best["share"] if best else None,
                           dps=best["dps"] if best else None, ehp=best["ehp"] if best else None, top=best["top"] if best else None)
         e["dmgPct"] = percentile(best["dps"], alldps) if best else None
         e["ehpPct"] = percentile(best["ehp"], allehp) if best else None
@@ -101,7 +103,8 @@ def main():
             e["status"] = "revisar"
     order = {k: [b["key"] for b in sorted(builds, key=lambda x: -x["scores"][k])] for k in ("ease", "hard", "damage", "clear", "boss", "clearboss", "survival")}
     order["offmeta"] = [b["key"] for b in sorted(builds, key=lambda x: (x["ninja"]["skillShare"] if x["ninja"]["skillShare"] is not None else 999))]
-    out = dict(snapshot=snap and {k: snap[k] for k in ("league", "snapshot", "fetched", "passiveTree", "characters")}, builds=builds, order=order)
+    info = lambda s: s and {k: s[k] for k in ("league", "snapshot", "fetched", "passiveTree", "characters")}
+    out = dict(snapshot=info(now), detail=info(snap), builds=builds, order=order)
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for b in builds:
         print(f"{b['key']} {b['title'][:32]:32} facil {b['scores']['ease']} dano {b['scores']['damage']} clear {b['scores']['clear']} boss {b['scores']['boss']} tank {b['scores']['survival']} | {b['meta']:12} {b['ninja']['skill'] or '-'} {b['ninja']['skillShare']}% | {b['status']}")
