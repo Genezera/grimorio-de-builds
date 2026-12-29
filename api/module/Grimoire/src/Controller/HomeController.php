@@ -14,15 +14,19 @@ final class HomeController extends ApiController
 {
     public function endpointsAction(): Response
     {
-        return $this->answer(fn (): array => [
-            'name'      => 'Build Grimoire API',
-            'notice'    => "This product isn't affiliated with or endorsed by Grinding Gear Games in any way.",
-            'dataset'   => $this->dataset(),
-            'endpoints' => [
-                '/api/builds'   => ['filters' => BuildRepository::FILTERS, 'sort' => array_keys(BuildRepository::SORTS)],
-                '/api/items'    => ['filters' => ItemRepository::FILTERS, 'sort' => array_keys(ItemRepository::SORTS)],
-                '/api/passives' => ['filters' => PassiveRepository::FILTERS, 'sort' => array_keys(PassiveRepository::SORTS)],
-            ],
-        ]);
+        return $this->answer(function (): array {
+            $this->refuseFilters();
+
+            return [
+                'name'      => 'Build Grimoire API',
+                'notice'    => "This product isn't affiliated with or endorsed by Grinding Gear Games in any way.",
+                'dataset'   => $this->dataset(),
+                'endpoints' => [
+                    '/api/builds'   => ['filters' => BuildRepository::FILTERS, 'sort' => array_keys(BuildRepository::SORTS)],
+                    '/api/items'    => ['filters' => ItemRepository::FILTERS, 'sort' => array_keys(ItemRepository::SORTS)],
+                    '/api/passives' => ['filters' => PassiveRepository::FILTERS, 'sort' => array_keys(PassiveRepository::SORTS)],
+                ],
+            ];
+        });
     }
 }

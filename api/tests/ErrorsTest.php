@@ -22,6 +22,9 @@ final class ErrorsTest extends ApiTestCase
     {
         yield 'unknown filter' => ['/api/items?colour=red', 'Unknown filter "colour"'];
         yield 'filter on a single record' => ['/api/items/iron-hat?q=a', 'Unknown filter "q"'];
+        yield 'filter on the home page' => ['/api?patch=1', 'Unknown filter "patch"'];
+        yield 'filter name that is not text' => ['/api/items?%FF=1', 'Unknown filter'];
+        yield 'text too long' => ['/api/items?q=' . str_repeat('a', 81), '1 to 80 characters'];
         yield 'unknown option' => ['/api/passives?type=huge', 'must be one of: small'];
         yield 'unknown sort' => ['/api/builds?sort=id;drop', 'must be one of: title'];
         yield 'page zero' => ['/api/builds?page=0', 'from 1 to 10000'];
@@ -46,6 +49,7 @@ final class ErrorsTest extends ApiTestCase
             self::assertSame(405, $response->getStatusCode());
             self::assertStringContainsString('Allow: GET, HEAD', $response->getHeaders()->toString());
         }
+        self::assertSame(200, $this->request('/api/builds', 'HEAD')->getStatusCode());
     }
 
     public function testAServerErrorDoesNotShowInternalDetails(): void

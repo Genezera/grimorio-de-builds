@@ -13,6 +13,11 @@ final class PassivesTest extends ApiTestCase
         self::assertSame([2, 3, 5], $this->column('/api/passives?build=comet&sort=id', 'id'));
     }
 
+    public function testSortsByName(): void
+    {
+        self::assertSame(['Blood Pact', 'Deep Well', 'Flame Heart', 'Mana Flow', 'WITCH'], $this->column('/api/passives', 'name'));
+    }
+
     public function testSearchLooksAtNamesAndStats(): void
     {
         self::assertSame([2, 3, 4], $this->column('/api/passives?q=mana&sort=id', 'id'));

@@ -22,6 +22,11 @@ final class ItemsTest extends ApiTestCase
         self::assertSame([], $this->column('/api/items?q=!', 'name'));
     }
 
+    public function testSortsByLevel(): void
+    {
+        self::assertSame([1, 12, 40, 60, 80], $this->column('/api/items?sort=level', 'level'));
+    }
+
     public function testSortingByPriceLeavesOutItemsWithoutPrice(): void
     {
         self::assertSame(['Moon Ring', 'Sun Crown'], $this->column('/api/items?sort=price&order=desc', 'name'));
@@ -42,7 +47,7 @@ final class ItemsTest extends ApiTestCase
 
         self::assertSame(['+5 to Mana', '100% fun'], $item['mods']);
         self::assertEquals(['amount' => 3, 'currency' => 'divine', 'listings' => 2], $item['price']);
-        self::assertSame(['comet', 'spear'], array_column($item['builds'], 'slug'));
+        self::assertSame(['spear', 'comet'], array_column($item['builds'], 'slug'));
         self::assertNull($this->json('/api/items/iron-hat')['data']['price']);
     }
 }

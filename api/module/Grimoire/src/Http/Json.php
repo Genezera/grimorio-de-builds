@@ -13,7 +13,7 @@ final class Json
     public static function write(Response $response, array $body, int $status = 200): Response
     {
         $response->setStatusCode($status);
-        $response->setContent(json_encode($body, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+        $response->setContent(json_encode($body, JSON_THROW_ON_ERROR | JSON_INVALID_UTF8_SUBSTITUTE | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
         $response->getHeaders()->addHeaders([
             'Content-Type'                => 'application/json; charset=utf-8',
             'Access-Control-Allow-Origin' => '*',

@@ -306,7 +306,7 @@
           {
             "name": "sort",
             "in": "query",
-            "description": "Field to sort by.",
+            "description": "Field to sort by. \"price\" lists only the items that have a price.",
             "schema": {
               "type": "string",
               "enum": [
@@ -786,7 +786,7 @@
                 }
               }
             },
-            "description": "Passives of the guide that no longer exist in the current patch."
+            "description": "Passives of the guide that no longer exist in the current patch, or whose id now belongs to another node."
           }
         }
       },
@@ -897,7 +897,7 @@
             "items": {
               "type": "string"
             },
-            "description": "Empty for base types and for the few uniques whose exact mods the sources do not give."
+            "description": "For uniques with random or variant mods the list holds every possible one, so one item has only some of them. Empty for base types and for the few uniques the sources do not describe."
           },
           "builds": {
             "type": "array",

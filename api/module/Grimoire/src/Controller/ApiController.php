@@ -99,14 +99,19 @@ abstract class ApiController extends AbstractActionController
      */
     protected function one(string $entity, array $where, string $label): array
     {
-        $request = $this->getRequest();
-        assert($request instanceof Request);
-        new Query($request->getQuery()->toArray(), []); // a single record accepts no filters
-
+        $this->refuseFilters();
         $row = $this->entities->getRepository($entity)->findOneBy($where)
             ?? throw ApiException::notFound(sprintf('%s "%s" was not found.', $label, reset($where)));
 
         return ['data' => $row->toArray(), 'meta' => $this->dataset()];
+    }
+
+    /** For the addresses that are not lists. */
+    protected function refuseFilters(): void
+    {
+        $request = $this->getRequest();
+        assert($request instanceof Request);
+        new Query($request->getQuery()->toArray(), []);
     }
 
     /** @return array<string, string> */

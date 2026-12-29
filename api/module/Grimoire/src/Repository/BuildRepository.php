@@ -29,8 +29,8 @@ final class BuildRepository extends EntityRepository
             $query->andWhere('b.ascendancy = :ascendancy')->setParameter('ascendancy', $ascendancy);
         }
         if (($tag = $filters->text('tag')) !== null) {
-            // Tags are a JSON list such as ["crit","spear"]: the quotes make the search match a whole tag.
-            $query->andWhere("b.tags LIKE :tag ESCAPE '!'")->setParameter('tag', Like::contains('"' . $tag . '"'));
+            // Tags are a lowercase JSON list such as ["crit","spear"]: the quotes make the search match a whole tag.
+            $query->andWhere("b.tags LIKE :tag ESCAPE '!'")->setParameter('tag', Like::contains('"' . mb_strtolower($tag) . '"'));
         }
         if (($outdated = $filters->bool('outdated')) !== null) {
             $query->andWhere('b.outdated = :outdated')->setParameter('outdated', $outdated);
