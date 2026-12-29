@@ -91,6 +91,10 @@ No generator spells the current league or patch (`tests/test_release.py` enforce
 - A guide keeps the passive tree of its reviewed patch until someone reviews it. Its page shows "Reviewed for patch X on DATE" and, when the game has moved to another patch series, a warning with what changed.
 - After reviewing a guide against the new data and in game, update its entry in `reviews.json` and rebuild. Do not change that entry without a review.
 
+## The API
+
+[`api/`](api/README.md) serves the same data as JSON: builds, items and the passive tree, with filters. It is a separate PHP application (Laminas MVC, Doctrine ORM, MySQL, Redis, Nginx) that starts with `docker compose up`. The website does not depend on it.
+
 ## The weekly automation
 
 `.github/workflows/update.yml` runs every Monday at 06:00 UTC (and on demand) and calls `tools/update_all.py`:
@@ -101,6 +105,7 @@ No generator spells the current league or patch (`tests/test_release.py` enforce
 | Sync | `sync_game.py`, `craft/fetch_mods.py` | Gems, items, uniques, passive tree, patch number, prices and modifier tables. Everything is downloaded and checked before anything is written |
 | Compare | `patch_diff.py` | What changed for each guide since the patch it was reviewed for → `docs/patch-changes.md` and the notice on the page |
 | Classify | `registry.py` | Class, ascendancy, playstyle and the rankings |
+| Export | `export_api.py` | Writes `api/data/*.json`, the files the PHP API imports |
 | Discover | `discover.py` | Lists strong, off-meta ascendancy + skill combinations that have no guide → `docs/candidates.md` |
 | Rebuild | `build_all.py` | Regenerates every page |
 | Audit | `audit.py` | Finds anything lost, broken or impossible to follow → `docs/audit.md` |
