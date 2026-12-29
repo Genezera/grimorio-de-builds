@@ -13,7 +13,8 @@ def _levels():
     bases = {}
     for f in glob.glob("dl/pob/pob_*.lua"):
         for m in re.finditer(r'itemBases\["([^"]+)"\] = \{(.*?)\n\}', open(f, encoding="utf-8").read(), re.S):
-            r = re.search(r"req = \{[^}]*level = (\d+)", m.group(2)); bases[m.group(1)] = int(r.group(1)) if r else 1
+            r = re.search(r"req = \{[^}]*level = (\d+)", m.group(2)); name = re.search(r'\n\tname = "([^"]+)"', m.group(2))
+            bases[name.group(1) if name else m.group(1)] = int(r.group(1)) if r else 1
     out = {}
     for f in glob.glob("dl/pob/pobu_*.lua"):
         for blk in re.findall(r"\[\[(.*?)\]\]", open(f, encoding="utf-8").read(), re.S):
