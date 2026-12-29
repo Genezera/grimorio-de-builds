@@ -13,6 +13,7 @@ use Doctrine\ORM\Mapping\UnderscoreNamingStrategy;
 use Doctrine\ORM\ORMSetup;
 use Laminas\ServiceManager\Factory\FactoryInterface;
 use Psr\Container\ContainerInterface;
+use Symfony\Component\Cache\Adapter\ArrayAdapter;
 
 /** Connects Doctrine to the database in DATABASE_URL: MySQL in Docker, SQLite in memory for the quick tests. */
 final class EntityManagerFactory implements FactoryInterface
@@ -26,7 +27,8 @@ final class EntityManagerFactory implements FactoryInterface
             $dbal->setMiddlewares([new EnableForeignKeys()]);
         }
 
-        $orm = ORMSetup::createAttributeMetadataConfig([dirname(__DIR__) . '/Entity']);
+        // Without a cache of our own, Doctrine sees the Redis extension and tries to reach a Redis on 127.0.0.1, which Docker does not have.
+        $orm = ORMSetup::createAttributeMetadataConfig([dirname(__DIR__) . '/Entity'], cache: new ArrayAdapter());
         $orm->setNamingStrategy(new UnderscoreNamingStrategy());
         $orm->enableNativeLazyObjects(true);
 
