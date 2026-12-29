@@ -1,0 +1,65 @@
+[
+ {
+  "slug": "unique-sun-crown",
+  "name": "Sun Crown",
+  "kind": "unique",
+  "itemClass": "Helmet",
+  "base": "Iron Hat",
+  "level": 12,
+  "mods": [
+   "+10 to Strength"
+  ],
+  "price": {
+   "amount": 0.5,
+   "currency": "divine",
+   "listings": 7
+  }
+ },
+ {
+  "slug": "unique-moon-ring",
+  "name": "Moon Ring",
+  "kind": "unique",
+  "itemClass": "Ring",
+  "base": "Iron Ring",
+  "level": 40,
+  "mods": [
+   "+5 to Mana",
+   "100% fun"
+  ],
+  "price": {
+   "amount": 3,
+   "currency": "divine",
+   "listings": 2
+  }
+ },
+ {
+  "slug": "unique-star-belt",
+  "name": "Star_Belt 50%",
+  "kind": "unique",
+  "itemClass": "Belt",
+  "base": "Rope",
+  "level": 60,
+  "mods": [],
+  "price": null
+ },
+ {
+  "slug": "iron-hat",
+  "name": "Iron Hat",
+  "kind": "base",
+  "itemClass": "Helmet",
+  "base": null,
+  "level": 1,
+  "mods": [],
+  "price": null
+ },
+ {
+  "slug": "iron-ring",
+  "name": "Iron Ring",
+  "kind": "base",
+  "itemClass": "Ring",
+  "base": null,
+  "level": 80,
+  "mods": [],
+  "price": null
+ }
+]

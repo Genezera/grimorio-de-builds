@@ -1,0 +1,62 @@
+[
+ {
+  "slug": "comet",
+  "title": "Comet Caster",
+  "characterClass": "Witch",
+  "ascendancy": "Infernalist",
+  "tags": [
+   "spells",
+   "crit"
+  ],
+  "easeRating": 1,
+  "clearRating": 4,
+  "bossRating": 5,
+  "reviewedPatch": "9.9.0",
+  "reviewedLeague": "Test League",
+  "reviewedOn": "2026-01-01",
+  "outdated": false,
+  "items": [
+   "unique-sun-crown",
+   "unique-moon-ring"
+  ],
+  "removedItems": [],
+  "passives": [
+   2,
+   3,
+   5
+  ],
+  "removedPassives": []
+ },
+ {
+  "slug": "spear",
+  "title": "Spear Dancer",
+  "characterClass": "Huntress",
+  "ascendancy": "Amazon",
+  "tags": [
+   "spear",
+   "critical"
+  ],
+  "easeRating": 5,
+  "clearRating": 3,
+  "bossRating": 2,
+  "reviewedPatch": "8.0.0",
+  "reviewedLeague": "Old League",
+  "reviewedOn": "2025-05-05",
+  "outdated": true,
+  "items": [
+   "unique-moon-ring"
+  ],
+  "removedItems": [
+   "Lost Blade"
+  ],
+  "passives": [
+   2
+  ],
+  "removedPassives": [
+   {
+    "id": 99,
+    "name": "Gone Node"
+   }
+  ]
+ }
+]

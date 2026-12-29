@@ -1,0 +1,1046 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Build Grimoire API",
+    "version": "1.0.0",
+    "description": "Read-only data of the Build Grimoire guides. This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8080"
+    }
+  ],
+  "paths": {
+    "/api": {
+      "get": {
+        "summary": "What the API offers and which game data it holds",
+        "responses": {
+          "200": {
+            "description": "Overview.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "notice": {
+                      "type": "string"
+                    },
+                    "dataset": {
+                      "$ref": "#/components/schemas/Dataset"
+                    },
+                    "endpoints": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/builds": {
+      "get": {
+        "summary": "List builds",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "description": "Text in the title.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            }
+          },
+          {
+            "name": "class",
+            "in": "query",
+            "description": "Character class.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "Witch"
+          },
+          {
+            "name": "ascendancy",
+            "in": "query",
+            "description": "Ascendancy.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "Infernalist"
+          },
+          {
+            "name": "tag",
+            "in": "query",
+            "description": "One whole tag.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "crit"
+          },
+          {
+            "name": "outdated",
+            "in": "query",
+            "description": "Whether the guide still waits for a review in the current patch series.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "true",
+                "false"
+              ]
+            }
+          },
+          {
+            "name": "item",
+            "in": "query",
+            "description": "Slug of an item the build uses.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "unique-headhunter"
+          },
+          {
+            "name": "passive",
+            "in": "query",
+            "description": "Id of a passive in the final tree.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999999999
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "Field to sort by.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "title",
+                "ease",
+                "clear",
+                "boss"
+              ],
+              "default": "title"
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "description": "Sort direction.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "asc",
+                "desc"
+              ],
+              "default": "asc"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10000,
+              "default": 1
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "description": "Rows per page.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One page of results.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Build"
+                      }
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/ListMeta"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/api/builds/{id}": {
+      "get": {
+        "summary": "Show one of the builds",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "twister"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The record.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/BuildDetail"
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/Dataset"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/api/items": {
+      "get": {
+        "summary": "List items",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "description": "Text in the name.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "description": "Unique item or base type.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "unique",
+                "base"
+              ]
+            }
+          },
+          {
+            "name": "class",
+            "in": "query",
+            "description": "Item class.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "Helmet"
+          },
+          {
+            "name": "min_level",
+            "in": "query",
+            "description": "Lowest level.",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "max_level",
+            "in": "query",
+            "description": "Highest level.",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "build",
+            "in": "query",
+            "description": "Slug of a build that uses the item.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "twister"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "Field to sort by.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "name",
+                "level",
+                "price"
+              ],
+              "default": "name"
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "description": "Sort direction.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "asc",
+                "desc"
+              ],
+              "default": "asc"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10000,
+              "default": 1
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "description": "Rows per page.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One page of results.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Item"
+                      }
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/ListMeta"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/api/items/{id}": {
+      "get": {
+        "summary": "Show one of the items",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "unique-headhunter"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The record.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/ItemDetail"
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/Dataset"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/api/passives": {
+      "get": {
+        "summary": "List passives",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "description": "Text in the name or in the stats.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "mana"
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "Kind of node.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "small",
+                "attribute",
+                "notable",
+                "keystone",
+                "jewel_socket",
+                "class_start",
+                "ascendancy_start"
+              ]
+            }
+          },
+          {
+            "name": "ascendancy",
+            "in": "query",
+            "description": "Ascendancy the node belongs to.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "Deadeye"
+          },
+          {
+            "name": "build",
+            "in": "query",
+            "description": "Slug of a build that takes the node.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "example": "twister"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "description": "Field to sort by.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "name",
+                "id"
+              ],
+              "default": "name"
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "description": "Sort direction.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "asc",
+                "desc"
+              ],
+              "default": "asc"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Page number.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10000,
+              "default": 1
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "description": "Rows per page.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One page of results.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Passive"
+                      }
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/ListMeta"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    },
+    "/api/passives/{id}": {
+      "get": {
+        "summary": "Show one of the passives",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer"
+            },
+            "example": 30
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The record.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/PassiveDetail"
+                    },
+                    "meta": {
+                      "$ref": "#/components/schemas/Dataset"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/Error"
+          },
+          "404": {
+            "$ref": "#/components/responses/Error"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Dataset": {
+        "type": "object",
+        "properties": {
+          "league": {
+            "type": "string"
+          },
+          "patch": {
+            "type": "string"
+          },
+          "game_data_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "prices_on": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      },
+      "ListMeta": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer"
+          },
+          "per_page": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "pages": {
+            "type": "integer"
+          },
+          "league": {
+            "type": "string"
+          },
+          "patch": {
+            "type": "string"
+          },
+          "game_data_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "prices_on": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      },
+      "Build": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "class": {
+            "type": "string"
+          },
+          "ascendancy": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ratings": {
+            "type": "object",
+            "properties": {
+              "ease": {
+                "type": "integer"
+              },
+              "clear": {
+                "type": "integer"
+              },
+              "boss": {
+                "type": "integer"
+              }
+            }
+          },
+          "review": {
+            "type": "object",
+            "properties": {
+              "patch": {
+                "type": "string"
+              },
+              "league": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "outdated": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      },
+      "BuildDetail": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "class": {
+            "type": "string"
+          },
+          "ascendancy": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ratings": {
+            "type": "object",
+            "properties": {
+              "ease": {
+                "type": "integer"
+              },
+              "clear": {
+                "type": "integer"
+              },
+              "boss": {
+                "type": "integer"
+              }
+            }
+          },
+          "review": {
+            "type": "object",
+            "properties": {
+              "patch": {
+                "type": "string"
+              },
+              "league": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "outdated": {
+                "type": "boolean"
+              }
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Item"
+            }
+          },
+          "passives": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Passive"
+            }
+          },
+          "removed_items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Uniques of the guide that no longer exist in the current patch."
+          },
+          "removed_passives": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "name": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Passives of the guide that no longer exist in the current patch."
+          }
+        }
+      },
+      "Item": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "unique",
+              "base"
+            ]
+          },
+          "class": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "base": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "level": {
+            "type": "integer",
+            "description": "0 when the item has no level requirement or the source does not say."
+          },
+          "price": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Price given by poe.ninja on the day in meta.prices_on.",
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "currency": {
+                "type": "string"
+              },
+              "listings": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      },
+      "ItemDetail": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "unique",
+              "base"
+            ]
+          },
+          "class": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "base": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "level": {
+            "type": "integer",
+            "description": "0 when the item has no level requirement or the source does not say."
+          },
+          "price": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Price given by poe.ninja on the day in meta.prices_on.",
+            "properties": {
+              "amount": {
+                "type": "number"
+              },
+              "currency": {
+                "type": "string"
+              },
+              "listings": {
+                "type": "integer"
+              }
+            }
+          },
+          "mods": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Empty for base types and for the few uniques whose exact mods the sources do not give."
+          },
+          "builds": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Passive": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "small",
+              "attribute",
+              "notable",
+              "keystone",
+              "jewel_socket",
+              "class_start",
+              "ascendancy_start"
+            ]
+          },
+          "ascendancy": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stats": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "PassiveDetail": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "small",
+              "attribute",
+              "notable",
+              "keystone",
+              "jewel_socket",
+              "class_start",
+              "ascendancy_start"
+            ]
+          },
+          "ascendancy": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stats": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "connections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "name": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "builds": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "integer"
+              },
+              "message": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "responses": {
+      "Error": {
+        "description": "What went wrong, in plain words.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/Error"
+            }
+          }
+        }
+      }
+    }
+  }
+}

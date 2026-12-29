@@ -1,0 +1,58 @@
+[
+ {
+  "id": 1,
+  "name": "WITCH",
+  "type": "class_start",
+  "ascendancy": null,
+  "stats": [],
+  "connections": [
+   2
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Mana Flow",
+  "type": "small",
+  "ascendancy": null,
+  "stats": [
+   "5% increased Mana"
+  ],
+  "connections": [
+   1,
+   3
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Deep Well",
+  "type": "notable",
+  "ascendancy": null,
+  "stats": [
+   "20% increased Mana",
+   "10% increased Spell Damage"
+  ],
+  "connections": [
+   2
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Blood Pact",
+  "type": "keystone",
+  "ascendancy": null,
+  "stats": [
+   "You have no Mana"
+  ],
+  "connections": []
+ },
+ {
+  "id": 5,
+  "name": "Flame Heart",
+  "type": "notable",
+  "ascendancy": "Infernalist",
+  "stats": [
+   "15% increased Fire Damage"
+  ],
+  "connections": []
+ }
+]
