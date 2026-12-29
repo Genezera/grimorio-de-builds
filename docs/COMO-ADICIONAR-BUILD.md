@@ -57,7 +57,7 @@ Como baixar: PoB do Maxroll → `curl https://maxroll.gg/poe2/api/pob/<id>` (tex
 2. **Entenda a mecânica** lendo as descrições no PoB (`dl/pob/skills_*.lua`, `Gems.lua`). Anote o que uma skill consome/gera: isso decide a rotação e o que não pode faltar na árvore.
 3. **`tools/builds/<bid>/mkvariants.py`**: gera `tools/dl/<bid>_variants.json` (árvore por fase, itens por fase, joias). Copie o da `twister` (PoB) ou da `whirling`.
 4. **`gear_opts.py`**: ranking de itens por nível. Copie o da build mais parecida e troque as armas e as peças finais do PoB.
-5. **`bdata.py`**: fases, gems, textos. Comece pelo da `twister`.
+5. **`bdata.py`**: fases, gems, textos. Comece pelo da `twister`. Registre a build em `tools/reviews.json` (patch, liga e data da revisão): é de lá que saem a árvore usada e o aviso de revisão da página; não escreva liga nem patch no `bdata.py`.
 6. **`bcraft.py`**: kit de crafting.
 7. **Registro nos arquivos compartilhados** (a auditoria lista o que faltar): `shared/fx.js`, `shared/loader.js` (2 lugares), `shared/poe2.js`, `shared/poe2.css`, `shared/landing.css`, `tools/enhance.py`, `tools/landing_v2.py`, `tools/build_landing.py`, `tools/registry.py`, `tools/build_all.py`, `tools/tests/{browser,mobile,overlap,build-now}.cjs`, `tools/tests/test_links.py`, README. Arte: `python tools/kit/mkart.py <key> tools/dl/art/<ilustracao>.webp <key-da-classe> [cool|wind]`.
 8. **Gerar**:

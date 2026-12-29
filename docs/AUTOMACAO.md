@@ -1,6 +1,6 @@
 # Automação do Grimório
 
-O que roda sozinho, o que decide por número e o que ainda precisa de uma pessoa (ou de uma sessão do assistente de IA) — sem prometer o que não existe.
+O que roda sozinho, o que decide por número e o que ainda precisa de uma pessoa — sem prometer o que não existe.
 
 ## O ciclo (toda segunda, ou sob demanda)
 
@@ -9,6 +9,8 @@ O que roda sozinho, o que decide por número e o que ainda precisa de uma pessoa
 | Etapa | Script | O que faz | Automático? |
 |---|---|---|---|
 | Coleta | `ninja_meta.py` | Lê do poe.ninja a liga atual (detectada sozinha), a versão do snapshot, o total de personagens e a parcela das 10 ascendências mais usadas. Não traz skill, DPS nem EHP (veja abaixo) | Sim |
+| Dados do jogo | `sync_game.py`, `craft/fetch_mods.py` | Gems, itens, uniques, árvore, número do patch, preços e tabelas de mods. Baixa e confere tudo antes de gravar | Sim |
+| Comparação | `patch_diff.py` | O que mudou para cada guia desde o patch em que ele foi revisado → `docs/patch-changes.md` e o aviso da página | Sim |
 | Classificação | `registry.py` | Classe, ascendência, estilo e **rankings**: mais fácil, mais difícil, dano, clear, boss, clear + boss, mais resistente, fora do meta | Sim |
 | Descoberta | `discover.py` | Lista combinações ascendência + skill **fora do meta**, fortes e **sem guia** aqui → `docs/candidates.md` | Sim |
 | Reconstrução | `build_all.py` | Regera todas as páginas | Sim |
@@ -51,5 +53,5 @@ Faixas de nível sem lacuna nem sobreposição, gems que entram depois do fim da
 1. **Escrever um guia novo.** O ciclo *acha* a candidata e mostra os números; montar as fases nível a nível, itens, árvore e rotação com sentido é trabalho de curadoria (fica na issue "Automação"). Publicar guia gerado sem revisão vai contra o objetivo "dá para seguir sem problema".
 2. **"Divertida" e "fácil de seguir".** Não há número para isso; a facilidade calculada é uma proxy (menos botões e reservas). A escolha final é humana.
 3. **DPS, EHP e uso por skill da liga atual.** Dependem de acesso autorizado pelo poe.ninja.
-4. **Preços de uniques.** O poe.ninja deixou de responder o endpoint de uniques usado antes; o ciclo atualiza o que a API expõe. Os preços dos uniques nos guias continuam do último snapshot.
+4. **Revisar um guia para o patch novo.** O ciclo lista o que mudou e mostra o aviso na página; ajustar gems, árvore e itens e testar no jogo é trabalho humano. Só depois disso mude o patch e a data do guia em `tools/reviews.json`.
 5. **Verificar no jogo.** A auditoria confere coerência interna e dados; nenhum robô joga a build. Alguém precisa jogar o Ato 1 de vez em quando.

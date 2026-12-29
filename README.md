@@ -1,12 +1,12 @@
 # Build Grimoire — Path of Exile 2 build guides
 
-Interactive, level 1 → 100 build guides for **Path of Exile 2** (patch 0.5.5, Forbidden Rites league), published as a static website.
+Interactive, level 1 → 100 build guides for **Path of Exile 2**, published as a static website.
 
 **Live site:** https://genezera.github.io/grimorio-de-builds/
 
 Each guide walks a build through the whole game: which skill and support gems to run at every level, which items to wear (a ranked list per slot, unique or rare, in a "cheap" and a "full" mode), which passive tree nodes to take and when, what each ascendancy point does, what to craft, and what to do when something goes wrong. The guide adapts to what the player ticks in **My character** (level, Spirit, items already owned). The site is available in Portuguese and English (**PT / EN** switch); this README is English only.
 
-> Fan project, not affiliated with Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.
+> This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Path of Exile is a trademark of Grinding Gear Games.
 
 ---
 
@@ -37,8 +37,8 @@ Design goals:
 | `legionnaire/` | **Cleaving Thunder** | Mercenary · Gemling Legionnaire — Falling Thunder quarterstaff with Power Charges | poe.ninja Path of Building (level 96) |
 | `whirling/` | **Frost Cyclone** | Mercenary · Gemling Legionnaire — Whirling Slash + Glacial Bolt (ice crossbow) | Phylaris POE (Mobalytics) |
 | `twister/` | **Spear Twister** | Mercenary · Gemling Legionnaire — Spear Throw Twister | Maxroll Path of Building |
-| `rites/` | **Forbidden Rites Challenges** | Forbidden Rites league guide — the 8 challenges (checklists, Omen planner, saved progress) | — |
-| `aldur/` | **Runes of Aldur Challenges** | Runes of Aldur league guide — the 8 challenges (checklists and saved progress) | PoE2DB game objectives |
+| `rites/` | **Forbidden Rites Challenges** | Forbidden Rites league guide (previous league) — the 8 challenges (checklists, Omen planner, saved progress) | — |
+| `aldur/` | **Runes of Aldur Challenges** | Runes of Aldur league guide (previous league) — the 8 challenges (checklists and saved progress) | PoE2DB game objectives |
 
 Every guide has a Portuguese page (`index.html`) and an English page (`en.html`); the landing page (`/index.html`, `/en.html`) lets visitors filter and rank the builds (easiest, hardest, damage, clear, boss, most durable, off-meta).
 
@@ -76,13 +76,20 @@ sources ──► extract ──► variants ──► assets ──► template
 
 ### Passive-tree logic
 
-The kit reads the game's passive tree (`tools/tree.json`) and can:
+The kit reads the game's passive tree (`tools/trees/<patch series>.json`, the one of the patch each guide was reviewed for) and can:
 
 - walk a Path of Building tree in an order the class can really allocate (`pobxml.walk_order`), including trees that start elsewhere through the Split Personality jewel;
 - order nodes "damage first" (`pobxml.walk_greedy`) or in **stages** that close exactly on the phase cuts and force mechanic nodes at the right level (`pobxml.staged_greedy`);
 - score nodes *for one specific build* (`kit/treescore.py`): a caster does not want melee nodes, a quarterstaff build does not want projectile nodes.
 
 When a source only has an endgame tree and the road from the class start is a line of attribute nodes, the leveling tree is built separately and the guide states the respec level.
+
+### League and patch: one source
+
+No generator spells the current league or patch (`tests/test_release.py` enforces it). `tools/release.py` reads the league from the poe.ninja snapshot and the patch from the game data export. `tools/reviews.json` is the only hand-written part: the patch and date each guide was last reviewed for.
+
+- A guide keeps the passive tree of its reviewed patch until someone reviews it. Its page shows "Reviewed for patch X on DATE" and, when the game has moved to another patch series, a warning with what changed.
+- After reviewing a guide against the new data and in game, update its entry in `reviews.json` and rebuild. Do not change that entry without a review.
 
 ## The weekly automation
 
@@ -91,6 +98,8 @@ When a source only has an endgame tree and the road from the class start is a li
 | Step | Script | What it does |
 |---|---|---|
 | Collect | `ninja_meta.py` | Reads the current league, snapshot version, character count and the ten most played ascendancies from poe.ninja. Skill usage, DPS and EHP are no longer open to programs: the last collected values are kept in `dl/meta_detail.json` and labelled with their league and date |
+| Sync | `sync_game.py`, `craft/fetch_mods.py` | Gems, items, uniques, passive tree, patch number, prices and modifier tables. Everything is downloaded and checked before anything is written |
+| Compare | `patch_diff.py` | What changed for each guide since the patch it was reviewed for → `docs/patch-changes.md` and the notice on the page |
 | Classify | `registry.py` | Class, ascendancy, playstyle and the rankings |
 | Discover | `discover.py` | Lists strong, off-meta ascendancy + skill combinations that have no guide → `docs/candidates.md` |
 | Rebuild | `build_all.py` | Regenerates every page |
@@ -126,6 +135,9 @@ tools/
   audit.py, deepcheck.py      coherence audit and tree-damage measurement
   harden.py                   final pass over every page (CSP/referrer meta, absolute hreflang, clean folder links, self-hosted fonts, contrast); every build script calls it
   selfhost_fonts.py           downloads the Google Fonts used by the pages into shared/fonts/ + shared/fonts.css
+  release.py, reviews.json    league and patch of the site and of each guide
+  notices.py                  review notice and Grinding Gear Games disclaimer, applied by harden.py to every page
+  sync_game.py, gamedata.py, patch_diff.py    game data download, comparable summary per patch, changes per guide
   registry.py, ninja_meta.py, discover.py     rankings and candidate discovery
   kit/                        generic build kit: pobxml, ninja, kassets, kpatch, kbuild, treescore, jewels, craftkit, ...
   builds/<build>/             per-build data: bdata.py, bcraft.py, gear_opts.py, mkvariants.py
@@ -188,11 +200,11 @@ The step-by-step guide and the contract every build must satisfy (identity, seve
 - **Nobody plays the build automatically.** The audit checks internal coherence and data; it cannot tell whether a leveling route feels good in the game. Numbers such as "tree damage per phase" are sums of node modifiers on the tree, **not** in-game DPS.
 - **Some leveling routes are adaptations.** Many sources only publish an endgame tree or Path of Building. Where the leveling plan is assembled here (gems from gem tiers, tree from a damage-first walk, items from a ranking), the guide says so in its "Fixes / adaptation" notes, including the respec level where the leveling tree differs from the final tree.
 - **Rankings are partly editorial.** Difficulty comes from the guide's own complexity; damage and durability come from poe.ninja's characters; clear and boss scores are editorial.
-- **Prices are a snapshot** of the last successful poe.ninja fetch and change quickly; unique prices from poe.ninja's unique endpoints are not refreshed automatically.
+- **Prices are a snapshot** of the last successful poe.ninja fetch and change quickly. Prices written inside guide texts are from the date the guide was written.
 - **Gem availability** is derived from Path of Building's gem tier; the exact level at which a given uncut gem drops in the game is not verified by data.
 
 ## Credits and data sources
 
 Build authors: Mattjestic, imortilize, Zizaran, Lowepe, BlazeworksTV, Ignatius, kingkongor, Goratha, Skadoosh, Lexd, havoc616 and Phylaris POE (Mobalytics and Maxroll guides). Data: [poe.ninja](https://poe.ninja/poe2), [Path of Building (PoE2)](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2), RePoE2, [PoE2DB](https://poe2db.tw), Maxroll and Mobalytics. Loot-filter base: NeverSink.
 
-Fan project, not affiliated with Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Path of Exile is a trademark of Grinding Gear Games.
