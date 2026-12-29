@@ -12,17 +12,14 @@ V, VAR = common.variants("martial")
 PLANNER_URL = "https://maxroll.gg/poe2/planner/bl5b6d0w"
 GUIDE_URL = "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide"
 NINJA_URL = "https://poe.ninja/poe2/builds/forbiddenrites?class=Martial+Artist&skills=Oil+Barrage%2CLightning+Warp"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "17/09/2026"
 
 CONFIG = dict(dir="martial", build="martial", store="martial1", emoji="⚡", pill="Monk · Martial Artist",
               fonts="family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=Oxanium:wght@500;600;700&family=Exo+2:ital,wght@0,400;0,500;0,600;1,400")
 TXT = {
- "pt": dict(TITLE="Oil Barrage Teleport", DESC="Guia interativo Martial Artist Oil Barrage + Cast on Critical + Lightning Warp (Monk) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Oil Barrage Teleport", DESC="Guia interativo Martial Artist Oil Barrage + Cast on Critical + Lightning Warp (Monk) — Path of Exile 2",
             H1S="Storm Wave na campanha · Oil Barrage nos mapas · Lightning Warp teleportando de pack em pack", H1="The Oil Dragon",
             LEAD="Você vira wyvern, cospe óleo elétrico na tela inteira e cada crítico enche o Cast on Critical: o Lightning Warp te teleporta para dentro do próximo inimigo e explode tudo em volta. Diga seu nível e o que você tem."),
- "en": dict(TITLE="Oil Barrage Teleport", DESC="Interactive Martial Artist Oil Barrage + Cast on Critical + Lightning Warp (Monk) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Oil Barrage Teleport", DESC="Interactive Martial Artist Oil Barrage + Cast on Critical + Lightning Warp (Monk) guide — Path of Exile 2",
             H1S="Storm Wave in the campaign · Oil Barrage in maps · Lightning Warp teleporting from pack to pack", H1="The Oil Dragon",
             LEAD="You turn into a wyvern, spit electrified oil across the whole screen, and every crit fills Cast on Critical: Lightning Warp teleports you inside the next enemy and blows up everything around it. Tell it your level and what you have."),
 }
@@ -627,7 +624,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Great White One":
             q["reward"] = L("ESCOLHA: +30% Armour, Evasion e Energy Shield (Shark Fin): Evasion e ES são a defesa da build", "CHOICE: +30% Armour, Evasion and Energy Shield (Shark Fin): Evasion and ES are the build's defence"); q["prio"] = "Alta"
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="17/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=PLANNER_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

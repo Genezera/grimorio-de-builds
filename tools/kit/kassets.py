@@ -6,7 +6,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
 sys.path.insert(0, HERE)
-import common
+import common, release
 BID = sys.argv[1]
 D = common.load_build(BID)
 OUTDIR = os.path.join(ROOT, "builds", BID)
@@ -65,7 +65,7 @@ def icon_url(url, key, box):
     im.thumbnail((box, box), Image.LANCZOS); out = io.BytesIO(); im.save(out, "WEBP", quality=84, method=6)
     ICONS[k] = "data:image/webp;base64," + base64.b64encode(out.getvalue()).decode(); return k
 
-T = json.load(open("tree.json", encoding="utf-8"))
+T = json.load(open(release.tree_file(BID), encoding="utf-8"))
 N = T["nodes"]; GR = T["groups"]; C = T["constants"]
 
 def pos(nid):
@@ -329,6 +329,15 @@ A = dict(icons=ICONS, baseIcon=base_icon, tree=dict(nodes=main_nodes, edges=main
          alloc=alloc, notables=notables, passiveIcon={str(k): v for k, v in passive_icons.items()}, gemIcon=gem_icon, metaNotables=[],
          sets=sets_out, supIcon=sup_icon, uniqIcon=uniq_icon, guide=guide, order=orders, quest=QUEST, jewels=jewels_out,
          nodeKind={str(k): v for k, v in kinds.items() if v in (1, 2, 3)})
+# Gem que saiu do jogo não tem mais arte nas fontes: o guia ainda não revisado mantém o ícone da geração anterior.
+_old = os.path.join(OUTDIR, "assets.json")
+if os.path.exists(_old):
+    with open(_old, encoding="utf-8") as f: OLD = json.load(f)
+    used = {n for p in D.PHASES for g in p["gems"] for n in (g["skill"], *g["sup"])}
+    for table in ("supIcon", "gemIcon"):
+        for n, k in OLD.get(table, {}).items():
+            if n not in A[table] and n in used and k in OLD["icons"]:
+                A[table][n] = k; A["icons"].setdefault(k, OLD["icons"][k])
 json.dump(A, open(os.path.join(OUTDIR, "assets.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 need_sup = sorted({s for p in D.PHASES for g in p["gems"] for s in g["sup"]} - set(sup_icon))
 need_gem = sorted({g["skill"] for p in D.PHASES for g in p["gems"]} - set(gem_icon))

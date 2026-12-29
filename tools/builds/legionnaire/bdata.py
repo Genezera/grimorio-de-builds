@@ -3,7 +3,7 @@
 
 Fonte única do endgame: o Path of Building nível 96 de https://poe.ninja/poe2/pob/29764 (192M de DPS no PoB), convertido por kit/pobxml.py.
 NÃO existe guia de leveling público para essa build: a rota 1→100 foi montada aqui, a partir do PoB (árvore, gems, itens), das descrições e tiers
-de gem do Path of Building, dos textos de passiva de tools/tree.json e dos preços/níveis do poe.ninja. Onde o jogo pode variar (nível em que a
+de gem do Path of Building, dos textos de passiva de tools/trees/0.5.json e dos preços/níveis do poe.ninja. Onde o jogo pode variar (nível em que a
 Uncut Skill Gem aparece, ordem dos Trials) o texto diz "confira no jogo"."""
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "..", "kit"))
@@ -14,17 +14,14 @@ V, VAR = common.variants("legionnaire")
 
 POB_URL = "https://poe.ninja/poe2/pob/29764"
 GUIDE_URL = POB_URL
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "19/09/2026"
 
 CONFIG = dict(dir="legionnaire", build="legionnaire", store="legionnaire1", emoji="⚡", pill="Mercenary · Gemling Legionnaire",
               fonts="family=Cinzel:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400")
 TXT = {
- "pt": dict(TITLE="Cleaving Thunder", DESC="Guia interativo Mercenary Gemling Legionnaire Falling Thunder (cajado + Power Charges) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Cleaving Thunder", DESC="Guia interativo Mercenary Gemling Legionnaire Falling Thunder (cajado + Power Charges) — Path of Exile 2",
             H1S="Falling Thunder · cajado · Power Charges · do nível 1 ao 100 a partir de um PoB real de 192M de DPS", H1="Cleaving Thunder",
             LEAD="Você bate no chão com um cajado carregado de raio e cada Power Charge vira um projétil. Diga seu nível e o que você já tem: o guia mostra o que fazer agora, gema por gema, item por item, até o build de endgame."),
- "en": dict(TITLE="Cleaving Thunder", DESC="Interactive Mercenary Gemling Legionnaire Falling Thunder (quarterstaff + Power Charges) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Cleaving Thunder", DESC="Interactive Mercenary Gemling Legionnaire Falling Thunder (quarterstaff + Power Charges) guide — Path of Exile 2",
             H1S="Falling Thunder · quarterstaff · Power Charges · level 1 to 100 from a real 192M-DPS PoB", H1="Cleaving Thunder",
             LEAD="You slam the ground with a lightning-charged quarterstaff and every Power Charge becomes a projectile. Tell it your level and what you already have: the guide shows what to do now, gem by gem, item by item, all the way to the endgame build."),
 }
@@ -364,7 +361,6 @@ CASES = [
 SOURCES = [
  dict(name=L("poe.ninja — Path of Building do Gemling Legionnaire nível 96", "poe.ninja — Level 96 Gemling Legionnaire Path of Building"), use=L("Build base: árvore, gems, supports, itens, ascendência e stats (192M de DPS no PoB)", "Base build: tree, gems, supports, items, ascendancy and stats (192M DPS in the PoB)"), url=POB_URL),
  dict(name="Path of Building (PoE2) — Gems.lua, Skills", use=L("Descrições das gems, custos de Spirit, tiers e níveis exigidos", "Gem descriptions, Spirit costs, tiers and level requirements"), url="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"),
- dict(name="poe.ninja — Economia (Forbidden Rites)", use=L("Preços e níveis dos uniques do leveling", "Prices and levels of the leveling uniques"), url="https://poe.ninja/poe2/economy/forbiddenrites"),
  dict(name=L("Árvore 0.5 (Path of Building)", "0.5 tree (Path of Building)"), use=L("Nós, notables e a ascendência Gemling Legionnaire", "Nodes, notables and the Gemling Legionnaire ascendancy"), url="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"),
 ]
 FIXES = [
@@ -482,7 +478,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tribal Medicine":         # a escolha de Deflection é do Silverfist: a build não usa Deflection
             q["reward"] = L("ESCOLHA: qualquer uma (a build não depende dela)", "CHOICE: any (the build doesn't depend on it)"); q["prio"] = "Média"
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="19/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

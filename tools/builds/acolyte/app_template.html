@@ -1270,7 +1270,7 @@ function vQuests() {
 function vTricks() {
   const cats = ["Todos", ...new Set(D.tricks.map(t => t.cat))]; const list = D.tricks.filter(t => S.trickCat === "Todos" || t.cat === S.trickCat);
   const cl = { "Fácil": "wisp", "Médio": "gold", "Avançado": "unique" };
-  return `<div class="sechead"><div><h2>Tricks de profissional</h2><p>O que streamers e jogadores de topo fazem — incluindo o que muda na liga Forbidden Rites.</p></div>
+  return `<div class="sechead"><div><h2>Tricks de profissional</h2><p>O que streamers e jogadores de topo fazem — incluindo o que muda nesta liga.</p></div>
   <div class="filters" id="tcat">${cats.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${c === S.trickCat}">${esc(c)}</button>`).join("")}</div></div>
   <div class="tricks">${list.map(t => `<article class="trick frame"><div class="row"><span class="chip ${t.cat === "Forbidden Rites" ? "bear" : ""}">${esc(t.cat)}</span><span class="chip ${cl[t.lvl]}">${esc(t.lvl)}</span></div><h3>${esc(t.title)}</h3><p${t.title.startsWith("Regex") ? ' class="mono" style="font-size:.8rem"' : ""}>${esc(t.body)}</p></article>`).join("")}</div>`;
 }
@@ -1289,7 +1289,7 @@ function vDiag() {
 
 }
 function vFontes() {
-  return `<div class="sechead"><div><h2>Fontes & correções</h2><p>Pesquisado em ${esc(D.updated)} · ${esc(D.patch)}. Árvore e ícones: dados oficiais do Path of Building (0.5) e planners do guia.</p></div></div>
+  return `<div class="sechead"><div><h2>Fontes & correções</h2><p>Pesquisado em ${esc(D.updated)} · ${esc(D.patch)}. Árvore e ícones: dados oficiais do Path of Building (${esc(D.patchNo)}) e planners do guia.</p></div></div>
   <div class="grid g2">
     <div class="panel frame"><h3>Fontes</h3><ul class="clean">${D.sources.map(s => `<li><span><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><br><small style="color:var(--mute)">${esc(s.use)}</small></span></li>`).join("")}</ul></div>
     <div class="panel frame"><h3>Correções e observações</h3><ul class="clean gold">${D.fixes.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>
@@ -1675,8 +1675,8 @@ function wisps() {
 }
 
 /* ------------------------------------------------ boot */
-$("#league").textContent = "Liga " + D.league + " · 0.5.5";
-$("#foot").textContent = D.ui.foot + ` · ${D.patch} · ${D.updated}. ` + T("Seu progresso fica salvo neste navegador.", "Your progress is saved in this browser.");
+$("#league").textContent = D.patch;
+$("#foot").textContent = D.ui.foot + " · " + T(`revisado para ${D.patch} em ${D.updated}; preços de ${D.league}, ${D.snap}. Seu progresso fica salvo neste navegador.`, `reviewed for ${D.patch} on ${D.updated}; ${D.league} prices, ${D.snap}. Your progress is saved in this browser.`);
 buildRail(); buildTabs();
 $("#lv").addEventListener("input", e => setLv(e.target.value));
 $("#minus").onclick = () => setLv(S.lv - 1); $("#plus").onclick = () => setLv(S.lv + 1);

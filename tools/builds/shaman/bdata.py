@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Druid · Shaman: Spark + Archmage na campanha e Comet automatizado pelo Cast on Critical nos mapas. Árvore e itens de endgame: os 10 Shamans de maior
 DPS do poe.ninja (Forbidden Rites, 17/09/2026), convertidos por kit/ninja.py. Leveling, gems por nível, uniques baratas e rotações: montados aqui a partir
-dos tiers e textos de gem do Path of Building, dos textos de passiva de tools/tree.json e dos preços do poe.ninja."""
+dos tiers e textos de gem do Path of Building, dos textos de passiva de tools/trees/0.5.json e dos preços do poe.ninja."""
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "..", "kit"))
 import common
@@ -11,17 +11,14 @@ V, VAR = common.variants("shaman")
 
 NINJA_URL = "https://poe.ninja/poe2/builds/forbiddenrites?class=Shaman&sort=dps"
 POB_URL = "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "17/09/2026"
 
 CONFIG = dict(dir="shaman", build="shaman", store="shaman1", emoji="🌩", pill="Druid · Shaman",
               fonts="family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=Oxanium:wght@500;600;700&family=Exo+2:ital,wght@0,400;0,500;0,600;1,400")
 TXT = {
- "pt": dict(TITLE="Mana Storm", DESC="Guia interativo Druid Shaman Archmage Spark + Comet (Cast on Critical) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Mana Storm", DESC="Guia interativo Druid Shaman Archmage Spark + Comet (Cast on Critical) — Path of Exile 2",
             H1S="Spark desde o nível 1 · Comet automático nos mapas · uma barra de mana que é dano e vida ao mesmo tempo", H1="The Mana Storm",
             LEAD="Build de um botão: sua mana vira dano de raio (Archmage), o Spark cobre a tela inteira e o Comet cai sozinho a cada crítico. Diga seu nível, seu ato e o que você já tem."),
- "en": dict(TITLE="Mana Storm", DESC="Interactive Druid Shaman Archmage Spark + Comet (Cast on Critical) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Mana Storm", DESC="Interactive Druid Shaman Archmage Spark + Comet (Cast on Critical) guide — Path of Exile 2",
             H1S="Spark from level 1 · automatic Comet in maps · one mana bar that is both damage and life", H1="The Mana Storm",
             LEAD="A one-button build: your mana becomes lightning damage (Archmage), Spark covers the whole screen and Comet falls on its own with every crit. Tell it your level, your act and what you already have."),
 }
@@ -317,9 +314,9 @@ KEY_PASSIVES = [
 ]
 TREE_STAGES = [
  dict(lv="1–31", focus=L("Dano de spell perto do início do Druid", "Spell damage near the Druid start"), dmg="Spark (Chain I → Nova Projectiles I)", **{"def": L("Vida + resistências", "Life + resistances")}, spirit="Mana Remnants · Arctic Armour", dont=L("Gastar em arma cara", "Spending on an expensive weapon")),
- dict(lv="32–51", focus="Elemental Equilibrium · nós de dano e mana", dmg="Spark + Comet", **{"def": L("Vida + Remnants", "Life + Remnants")}, spirit="+ Siphon Elements", dont=L("EE sem Siphon Elements", "EE without Siphon Elements")),
+ dict(lv="32–51", focus=L("Elemental Equilibrium · nós de dano e mana", "Elemental Equilibrium · damage and mana nodes"), dmg="Spark + Comet", **{"def": L("Vida + Remnants", "Life + Remnants")}, spirit="+ Siphon Elements", dont=L("EE sem Siphon Elements", "EE without Siphon Elements")),
  dict(lv="52–79", focus="Eldritch Battery · Mind Over Matter · Invocated Efficiency (respec no 80)", dmg="Archmage → Cast on Critical", **{"def": L("Mana como vida", "Mana as life")}, spirit="Archmage (100) · CoC (100)", dont=L("Archmage sem resistência no cap", "Archmage without capped resistances")),
- dict(lv="80–100", focus="Árvore final: Arcane Intensity · Pain Attunement · Final Barrage", dmg="Comet automático", **{"def": "Reactive Growth · Avatar of Evolution"}, spirit=L("290+ com Reservation Efficiency", "290+ with Reservation Efficiency"), dont=L("Pain Attunement sem Rathpith", "Pain Attunement without Rathpith")),
+ dict(lv="80–100", focus=L("Árvore final: Arcane Intensity · Pain Attunement · Final Barrage", "Final tree: Arcane Intensity · Pain Attunement · Final Barrage"), dmg="Comet automático", **{"def": "Reactive Growth · Avatar of Evolution"}, spirit=L("290+ com Reservation Efficiency", "290+ with Reservation Efficiency"), dont=L("Pain Attunement sem Rathpith", "Pain Attunement without Rathpith")),
 ]
 
 UNIQUES = [
@@ -458,9 +455,8 @@ CASES = [
 SOURCES = [
  dict(name="poe.ninja — Druid · Shaman (Forbidden Rites)", use=L("Os 10 Shamans de maior DPS (nível 94–98): árvore, ascendência, itens, gems e supports do endgame", "The 10 highest-DPS Shamans (level 94–98): endgame tree, ascendancy, items, gems and supports"), url=NINJA_URL),
  dict(name="Path of Building (PoE2)", use=L("Tier de cada gem (quando ela entra no leveling), custos de Spirit e textos das skills e supports", "Each gem's tier (when it enters your leveling), Spirit costs and skill/support texts"), url=POB_URL),
- dict(name=L("Árvore de passivas 0.5.5 (tools/tree.json)", "Passive tree 0.5.5 (tools/tree.json)"), use=L("Textos exatos das keystones (Elemental Equilibrium, Eldritch Battery, Mind Over Matter, Pain Attunement), notáveis e ascendência Shaman", "Exact keystone texts (Elemental Equilibrium, Eldritch Battery, Mind Over Matter, Pain Attunement), notables and the Shaman ascendancy"), url="https://poe2db.tw/us/Shaman"),
+ dict(name=L("Árvore de passivas 0.5.5 (tools/trees/0.5.json)", "Passive tree 0.5.5 (tools/trees/0.5.json)"), use=L("Textos exatos das keystones (Elemental Equilibrium, Eldritch Battery, Mind Over Matter, Pain Attunement), notáveis e ascendência Shaman", "Exact keystone texts (Elemental Equilibrium, Eldritch Battery, Mind Over Matter, Pain Attunement), notables and the Shaman ascendancy"), url="https://poe2db.tw/us/Shaman"),
  dict(name="RePoE2", use=L("Nomes e ícones das bases, uniques e gems", "Base, unique and gem names and icons"), url="https://repoe-fork.github.io/poe2/"),
- dict(name=L("poe.ninja — economia", "poe.ninja — economy"), use=L("Preços das uniques (as do leveling custam frações de divine)", "Unique prices (the leveling ones cost fractions of a divine)"), url="https://poe.ninja/poe2/economy/forbiddenrites"),
 ]
 
 FIXES = [
@@ -578,7 +574,7 @@ def build(QUESTS_PT):
             q["reward"] = L("ESCOLHA: +30% Armour, Evasion e Energy Shield (Shark Fin): o Energy Shield vira mana com Eldritch Battery", "CHOICE: +30% Armour, Evasion and Energy Shield (Shark Fin): energy shield becomes mana with Eldritch Battery")
             q["prio"] = "Alta"
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="17/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=NINJA_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

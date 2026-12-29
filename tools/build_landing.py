@@ -29,7 +29,7 @@ for key, bid, picks in (("ta", "tactician", [("gemIcon", "Explosive Grenade"), (
     for suf, (table, name) in zip(("main", "a", "b", "c"), picks):
         IC[f"{key}_{suf}"] = ico(A, table, name)
 TXT = {
- "pt": dict(lang="pt-BR", title="Grimório de Builds · PoE 2", eyebrow="Path of Exile 2 · 0.5.5 · Forbidden Rites", h1="Grimório de Builds",
+ "pt": dict(lang="pt-BR", title="Grimório de Builds · PoE 2", h1="Grimório de Builds",
    lead="Escolha a build. Cada guia vai do nível 1 ao 100, explica cada gem, support, item e passiva, e se adapta ao que você marca: seu nível, seu Spirit e os itens que você já tem.",
    start="Começar o guia", cont="Continuar do nível", other="English", other_href="en.html", self_suffix="index.html",
    sf=dict(cls="Huntress · Spirit Walker", name="The Mighty Silverfist Trail", pitch="Zoo de companions: o macaco Mighty Silverfist carrega o dano com Chober Chaber e The Catha's Balance.",
@@ -38,7 +38,7 @@ TXT = {
            facts=["Estilo: totems e spells (2 botões)", "Virada: troca para Spell Totem no fim do Ato 4", "Endgame: Grim Pillars, Archmage e Soul Mantle", "Base: guia do Lowepe"]),
    both="Nas duas: PT/EN · rota 1→100 · árvore que acompanha o nível · Meu personagem com recomendações · Quando usar cada peça · planilha no repositório.",
    foot="Projeto de fã, sem vínculo com a Grinding Gear Games. Dados de jogo: Path of Building; preços: poe.ninja."),
- "en": dict(lang="en", title="Build Grimoire · PoE 2", eyebrow="Path of Exile 2 · 0.5.5 · Forbidden Rites", h1="Build Grimoire",
+ "en": dict(lang="en", title="Build Grimoire · PoE 2", h1="Build Grimoire",
    lead="Pick a build. Each guide goes from level 1 to 100, explains every gem, support, item and passive, and adapts to what you tick: your level, your Spirit and the items you already have.",
    start="Start the guide", cont="Continue from level", other="Português", other_href="index.html", self_suffix="en.html",
    sf=dict(cls="Huntress · Spirit Walker", name="The Mighty Silverfist Trail", pitch="Companion zoo: the Mighty Silverfist monkey carries the damage with Chober Chaber and The Catha's Balance.",

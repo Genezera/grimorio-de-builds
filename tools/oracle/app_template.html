@@ -1073,7 +1073,7 @@ function vArvore() {
   const pid = S.treePhase || curPhase().id;
   const nt = A.notables[pid]; const name = (D.phases.find(p => p.id === pid) || D.phases[D.phases.length - 1]).name;
   const lvBased = pid === curPhase().id; const ts = treeState(pid, lvBased);
-  return `<div class="sechead"><div><h2>${T("Árvore de Passivas", "Passive Tree")}</h2><p>${T("Árvore real do patch 0.5.5 com o caminho do guia do Lowepe em cada fase. Atos 1–4: spells físicos e Wildsurge Incantation. Troca: Ancestral Bond, Efficient Inscriptions e nós de totem. Endgame: mana e Mind Over Matter.", "Real patch 0.5.5 tree with Lowepe's guide path for each phase. Acts 1–4: physical spells and Wildsurge Incantation. Swap: Ancestral Bond, Efficient Inscriptions and totem nodes. Endgame: mana and Mind Over Matter.")} <b style="color:#8DA9D8">${T("Principal", "Main")}</b> · <b style="color:var(--set1)">Weapon Set I = ${T("totem", "totem")}</b> · <b style="color:var(--set2)">Weapon Set II = ${T("o resto", "everything else")}</b>. ${T("Contorno verde-claro = nó novo nesta fase.", "Light-green outline = new node this phase.")}</p></div></div>
+  return `<div class="sechead"><div><h2>${T("Árvore de Passivas", "Passive Tree")}</h2><p>${T("Árvore real do patch " + esc(D.patchNo) + " com o caminho do guia do Lowepe em cada fase. Atos 1–4: spells físicos e Wildsurge Incantation. Troca: Ancestral Bond, Efficient Inscriptions e nós de totem. Endgame: mana e Mind Over Matter.", "Real patch " + esc(D.patchNo) + " tree with Lowepe's guide path for each phase. Acts 1–4: physical spells and Wildsurge Incantation. Swap: Ancestral Bond, Efficient Inscriptions and totem nodes. Endgame: mana and Mind Over Matter.")} <b style="color:#8DA9D8">${T("Principal", "Main")}</b> · <b style="color:var(--set1)">Weapon Set I = ${T("totem", "totem")}</b> · <b style="color:var(--set2)">Weapon Set II = ${T("o resto", "everything else")}</b>. ${T("Contorno verde-claro = nó novo nesta fase.", "Light-green outline = new node this phase.")}</p></div></div>
   ${phaseSel(pid, "tree")}
   ${pid === curPhase().id ? treeAdaptNotes() : ""}
   <div class="treewrap" style="margin-top:14px">
@@ -1201,7 +1201,7 @@ function vQuests() {
 function vTricks() {
   const cats = ["Todos", ...new Set(D.tricks.map(t => t.cat))]; const list = D.tricks.filter(t => S.trickCat === "Todos" || t.cat === S.trickCat);
   const cl = { "Fácil": "wisp", "Médio": "gold", "Avançado": "unique" };
-  return `<div class="sechead"><div><h2>Tricks de profissional</h2><p>O que streamers e jogadores de topo fazem — incluindo o que muda na liga Forbidden Rites.</p></div>
+  return `<div class="sechead"><div><h2>Tricks de profissional</h2><p>O que streamers e jogadores de topo fazem — incluindo o que muda nesta liga.</p></div>
   <div class="filters" id="tcat">${cats.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${c === S.trickCat}">${esc(c)}</button>`).join("")}</div></div>
   <div class="tricks">${list.map(t => `<article class="trick frame"><div class="row"><span class="chip ${t.cat === "Forbidden Rites" ? "bear" : ""}">${esc(t.cat)}</span><span class="chip ${cl[t.lvl]}">${esc(t.lvl)}</span></div><h3>${esc(t.title)}</h3><p${t.title.startsWith("Regex") ? ' class="mono" style="font-size:.8rem"' : ""}>${esc(t.body)}</p></article>`).join("")}</div>`;
 }
@@ -1220,7 +1220,7 @@ function vDiag() {
 
 }
 function vFontes() {
-  return `<div class="sechead"><div><h2>Fontes & correções</h2><p>Pesquisado em ${esc(D.updated)} · ${esc(D.patch)}. Árvore e ícones: dados oficiais do Path of Building (0.5) e planners do guia.</p></div></div>
+  return `<div class="sechead"><div><h2>Fontes & correções</h2><p>Pesquisado em ${esc(D.updated)} · ${esc(D.patch)}. Árvore e ícones: dados oficiais do Path of Building (${esc(D.patchNo)}) e planners do guia.</p></div></div>
   <div class="grid g2">
     <div class="panel frame"><h3>Fontes</h3><ul class="clean">${D.sources.map(s => `<li><span><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><br><small style="color:var(--mute)">${esc(s.use)}</small></span></li>`).join("")}</ul></div>
     <div class="panel frame"><h3>Correções e observações</h3><ul class="clean gold">${D.fixes.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>
@@ -1659,8 +1659,8 @@ function wisps() {
 }
 
 /* ------------------------------------------------ boot */
-$("#league").textContent = "Liga " + D.league + " · 0.5.5";
-$("#foot").textContent = T(`Guia baseado no build do Lowepe (Mobalytics), dados de jogo do Path of Building e preços do poe.ninja · ${D.patch} · ${D.updated}. Seu progresso fica salvo neste navegador.`, `Guide based on Lowepe's build (Mobalytics), Path of Building game data and poe.ninja prices · ${D.patch} · ${D.updated}. Your progress is saved in this browser.`);
+$("#league").textContent = D.patch;
+$("#foot").textContent = T(`Guia baseado no build do Lowepe (Mobalytics), dados de jogo do Path of Building e preços do poe.ninja · revisado para ${D.patch} em ${D.updated}; preços de ${D.league}, ${D.snap}. Seu progresso fica salvo neste navegador.`, `Guide based on Lowepe's build (Mobalytics), Path of Building game data and poe.ninja prices · reviewed for ${D.patch} on ${D.updated}; ${D.league} prices, ${D.snap}. Your progress is saved in this browser.`);
 buildRail(); buildTabs();
 $("#lv").addEventListener("input", e => setLv(e.target.value));
 $("#minus").onclick = () => setLv(S.lv - 1); $("#plus").onclick = () => setLv(S.lv + 1);

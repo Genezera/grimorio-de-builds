@@ -2,9 +2,6 @@
 """Base única da build: alimenta o Excel e o app web."""
 import json
 
-PATCH = "0.5.5 · Liga Forbidden Rites"
-LEAGUE = "Forbidden Rites"
-UPDATED = "15/09/2026"
 
 # ------------------------------------------------------------------ FASES
 PHASES = [
@@ -513,7 +510,7 @@ def phase_for(lv):
             return p
     return PHASES[-1]
 
-DATA = dict(league=LEAGUE, patch=PATCH, updated=UPDATED, phases=PHASES, milestones=MILESTONES, gear=GEAR, beasts=BEASTS,
+DATA = dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, beasts=BEASTS,
             auraPriority=AURA_PRIORITY, ascendancy=ASCENDANCY, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
             quests=[dict(act=a, area=b, boss=c, reward=d, prio=e) for a, b, c, d, e in QUESTS],
             tricks=TRICKS, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], atlas=ATLAS,

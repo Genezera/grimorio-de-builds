@@ -26,7 +26,7 @@ const GUIDE_HINTS = {
   tricks: [T('Uma melhoria por teste','One change per test'),T('Escolha um tema e aplique uma mudança de cada vez. Assim fica claro o que melhorou o dano, a defesa ou o conforto.','Pick a topic and apply one change at a time. This makes damage, defence and comfort improvements easier to measure.'),'diag'],
   atlas: [T('Mapeie com consistência','Map consistently'),T('Ajuste dificuldade e mecânicas ao seu equipamento. Se os mapas travarem, use o diagnóstico antes de aumentar o investimento.','Match difficulty and mechanics to your equipment. If mapping stalls, use troubleshooting before increasing investment.'),'diag'],
   diag: [T('Do sintoma à causa','From symptom to cause'),T('Procure o problema que está acontecendo agora. Confira skills, reservas e requisitos antes de tentar resolver tudo com uma compra.','Find the problem happening now. Check skills, reservations and requirements before trying to solve it with a purchase.'),'meu'],
-  fontes: [T('Saiba de onde vem cada decisão','Know where each decision comes from'),T('As builds seguem seus autores; mecânicas e dados usam fontes separadas. O patch-alvo é 0.5.5 e a revisão de crafting é de 16/09/2026.','Builds follow their authors; mechanics and data use separate sources. The target patch is 0.5.5 and crafting was reviewed on 2026-09-16.'),'craft']
+  fontes: [T('Saiba de onde vem cada decisão','Know where each decision comes from'),T(`As builds seguem seus autores; mecânicas e dados usam fontes separadas. Este guia foi revisado para o patch ${D.patchNo} em ${D.updated}.`,`Builds follow their authors; mechanics and data use separate sources. This guide was reviewed for patch ${D.patchNo} on ${D.updated}.`),'craft']
 };
 TABS.splice(TABS.findIndex(x => x[0] === 'gear') + 1, 0, ['craft', 'Crafting']);
 VIEWS.craft = vCraft;
@@ -38,7 +38,7 @@ renderTab = function(id) {
   if (id === 'craft') mountCraft();
   const hint = GUIDE_HINTS[id];
   if (hint) $('#readingGuide').innerHTML = `<p><b>${hint[0]}</b>${hint[1]}</p><a href="#${hint[2]}" data-guide-go="${hint[2]}">${esc(TABS.find(x=>x[0]===hint[2])?.[1] || '')} →</a>`;
-  if (id === 'fontes') $('#v-fontes').insertAdjacentHTML('afterbegin', `<div class="craft-note">${T('Notas oficiais do patch-alvo:','Official target patch notes:')} <a href="https://www.pathofexile.com/forum/view-thread/4000864" target="_blank" rel="noopener">0.5.5</a> · <a href="https://www.pathofexile.com/forum/view-thread/4004106" target="_blank" rel="noopener">0.5.5b</a>. ${T('Veja as fontes de cada método na aba Crafting. Os caches antigos de preço não registram a liga nem a hora de coleta.','See each method’s sources in Crafting. Older price caches do not record the league or collection time.')}</div>`);
+  if (id === 'fontes') $('#v-fontes').insertAdjacentHTML('afterbegin', `<div class="craft-note">${T('Notas oficiais do patch do guia:','Official notes for the guide’s patch:')} ${D.notes.map(([v, id]) => `<a href="https://www.pathofexile.com/forum/view-thread/${id}" target="_blank" rel="noopener">${v}</a>`).join(' · ') || '—'}. ${T(`Preços: poe.ninja, liga ${D.league}, coletados em ${D.snap}. Veja as fontes de cada método na aba Crafting.`,`Prices: poe.ninja, ${D.league} league, collected on ${D.snap}. See each method’s sources in Crafting.`)}</div>`);
 };
 function guideGroup(id) { return GUIDE_GROUPS.findIndex(g=>g[1].includes(id)); }
 /* URL limpa: a barra de endereço mostra só a pasta (…/silverfist/ ou …/silverfist/en), sem index.html nem #aba. A aba fica no history.state e no localStorage;

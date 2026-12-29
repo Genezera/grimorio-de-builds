@@ -10,17 +10,14 @@ V, VAR = common.variants("acolyte")
 
 PLANNER_URL = "https://maxroll.gg/poe2/planner/w675g80h"
 TORNADO_URL = "https://mobalytics.gg/poe-2/builds/dreamcore-tornado-sprinkler"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "17/09/2026"
 
 CONFIG = dict(dir="acolyte", build="acolyte", store="acolyte1", emoji="🌀", pill="Monk · Acolyte of Chayula",
               fonts="family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=Cormorant+SC:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400")
 TXT = {
- "pt": dict(TITLE="Chayula's Dream", DESC="Guia interativo Acolyte of Chayula: veneno na campanha, maça dupla e tornados no endgame (Monk) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Chayula's Dream", DESC="Guia interativo Acolyte of Chayula: veneno na campanha, maça dupla e tornados no endgame (Monk) — Path of Exile 2",
             H1S="Poisonburst Arrow até o Ato 4 · Brutus' Lead Sprinkler + Archon dali em diante — do Goratha ao Dreamcore", H1="Chayula's Dream",
             LEAD="Uma flecha envenena o pack e os heralds explodem em cadeia — rápido e barato até o meio da campanha. No nível 45 a Força assume: duas Brutus' Lead Sprinkler substituem o arco, e tudo que você já investiu continua valendo até o nível 80, quando os tornados do Archon começam a disparar sozinhos. Diga seu nível e o que você tem."),
- "en": dict(TITLE="Chayula's Dream", DESC="Interactive Acolyte of Chayula guide: poison through the campaign, dual maces and tornadoes at endgame (Monk) — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Chayula's Dream", DESC="Interactive Acolyte of Chayula guide: poison through the campaign, dual maces and tornadoes at endgame (Monk) — Path of Exile 2",
             H1S="Poisonburst Arrow through Act 4 · Brutus' Lead Sprinkler + Archon from there on — from Goratha to Dreamcore", H1="Chayula's Dream",
             LEAD="One arrow poisons the pack and the heralds chain-explode everything — fast and cheap through the mid-campaign. At level 45 Strength takes over: two Brutus' Lead Sprinkler replace the bow, and everything you've invested keeps paying off until level 80, when the Archon's tornadoes start firing on their own. Tell it your level and what you have."),
 }
@@ -636,7 +633,7 @@ def build(QUESTS_PT):
         if q["boss"] == 'Great White One':
             q["reward"] = L('ESCOLHA: +30% Armour, Evasion e Energy Shield (Shark Fin): Evasion e ES são a defesa da build', "CHOICE: +30% Armour, Evasion and Energy Shield (Shark Fin): Evasion and ES are the build's defence"); q["prio"] = 'Alta'
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="15/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=PLANNER_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

@@ -10,17 +10,14 @@ V, VAR = common.variants("infernalist")
 
 GUIDE_URL = "https://mobalytics.gg/poe-2/builds/coc-spark-comet-recoup-infernalist-by-ignatius"
 COA_URL = "https://mobalytics.gg/poe-2/builds/infernalist-auto-spark-coa-comet-kingkongor"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "17/09/2026"
 
 CONFIG = dict(dir="infernalist", build="infernalist", store="infernalist1", emoji="🔥", pill="Witch · Infernalist",
               fonts="family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700&family=Cormorant+SC:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400")
 TXT = {
- "pt": dict(TITLE="Infernal Pact", DESC="Guia interativo Infernalist Spark → Cast on Critical Comet (Witch) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Infernal Pact", DESC="Guia interativo Infernalist Spark → Cast on Critical Comet (Witch) — Path of Exile 2",
             H1S="Spark no leveling · Cast on Critical Comet no endgame · guias do Ignatius e do kingkongor explicados", H1="The Infernal Pact",
             LEAD="Faíscas e infusões na campanha, Comets caindo a cada crítico nos mapas e o Pyromantic Pact transformando o próprio dano em regeneração. Diga seu nível e o que você tem: o guia mostra a rotação, as infusões, o Spirit das metas e cada passiva."),
- "en": dict(TITLE="Infernal Pact", DESC="Interactive Infernalist Spark → Cast on Critical Comet (Witch) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Infernal Pact", DESC="Interactive Infernalist Spark → Cast on Critical Comet (Witch) guide — Path of Exile 2",
             H1S="Spark while leveling · Cast on Critical Comet in endgame · Ignatius's and kingkongor's guides explained", H1="The Infernal Pact",
             LEAD="Sparks and infusions in the campaign, Comets falling on every crit in maps and Pyromantic Pact turning self-damage into regeneration. Tell it your level and what you have: the guide shows the rotation, infusions, meta skill Spirit and every passive."),
 }
@@ -484,7 +481,7 @@ UI = dict(
  dmgLegend=L("Comets disparados (proporção aproximada)", "Triggered Comets (approximate ratio)"),
  earlyGone=L("Essence Drain e Contagion já saíram: você passou do nível {u} e o Spark assumiu.", "Essence Drain and Contagion are gone: you're past level {u} and Spark took over."),
  earlyNote=L("Só nos primeiros níveis; o Spark assume no nível ~{u}.", "First levels only; Spark takes over around level {u}."),
- treeIntro=L("Árvore real do patch 0.5.5 com o caminho do guia do Ignatius (e do kingkongor no luxo). Leveling: spell e crítico. Mapas: cast speed e recoup. Endgame: dano crítico e Low Life.", "Real patch 0.5.5 tree with Ignatius's guide path (and kingkongor's for luxury). Leveling: spell and crit. Maps: cast speed and recoup. Endgame: crit damage and Low Life."),
+ treeIntro=L("Árvore real do patch {patch} com o caminho do guia do Ignatius (e do kingkongor no luxo). Leveling: spell e crítico. Mapas: cast speed e recoup. Endgame: dano crítico e Low Life.", "Real patch {patch} tree with Ignatius's guide path (and kingkongor's for luxury). Leveling: spell and crit. Maps: cast speed and recoup. Endgame: crit damage and Low Life."),
  set1=L("setup principal", "main setup"), set2=L("Chiming Staff (Sigil) / Earthbound", "Chiming Staff (Sigil) / Earthbound"), asc="Infernalist", cls="Witch",
  respecTip=L("Nas trocas (recoup, Low Life, CoA) a ascendência muda: refaça o Trial para respec. Compare com a fase anterior.", "At the swaps (recoup, Low Life, CoA) the ascendancy changes: redo the Trial to respec. Compare with the previous phase."),
  routeIntro=L("Oito fases: Spark com infusões até os Interlúdios, Cast on Critical Comet nos mapas, recoup com Demon Form, Low Life e o CoA de luxo.", "Eight phases: Spark with infusions until the Interludes, Cast on Critical Comet in maps, recoup with Demon Form, Low Life and luxury CoA."),
@@ -576,7 +573,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L('ESCOLHA: +5% todas as resistências elementais (Ignatius)', 'CHOICE: +5% to all Elemental Resistances (Ignatius)'); q["prio"] = 'CRÍTICA'
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="15/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

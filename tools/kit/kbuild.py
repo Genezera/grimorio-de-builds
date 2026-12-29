@@ -41,6 +41,7 @@ DATA_EN = walk(DATA_PT)
 DATA_EN["supWhy"] = {k: tr(v) for k, v in DATA_PT["supWhy"].items()}
 DATA_EN["milestones"] = {k: tr(v) for k, v in DATA_PT["milestones"].items()}
 
+common.release.stamp(DATA_PT, BID, "pt"); common.release.stamp(DATA_EN, BID, "en")
 A = json.load(open(os.path.join(BDIR, "assets.json"), encoding="utf-8"))
 A_EN_TXT = {"sets": walk(A["sets"]), "guide": walk(A["guide"])}
 open(OUT + "/assets/assets.js", "w", encoding="utf-8").write("window.__A=" + safe(A) + ";\nwindow.__IMG={};\n")

@@ -66,7 +66,7 @@ rep('<button class="btn" type="button" data-gotab="totem">${T("Abrir Totems & Ma
 
 # ------------------------------------------------------------------ views
 rep('<span>${T("Totems", "Totems")} ≈ ${pa.dmgSplit[1]}%</span>', '<span>${esc(D.ui.dmg2)} ≈ ${pa.dmgSplit[1]}%</span>')
-line('Árvore real do patch 0.5.5 com o caminho do guia do Lowepe em cada fase.',
+line('com o caminho do guia do Lowepe em cada fase.',
      '''  return `<div class="sechead"><div><h2>${T("Árvore de Passivas", "Passive Tree")}</h2><p>${esc(D.ui.treeIntro)} <b style="color:#8DA9D8">${T("Principal", "Main")}</b> · <b style="color:var(--set1)">Weapon Set I = ${esc(D.ui.set1)}</b> · <b style="color:var(--set2)">Weapon Set II = ${esc(D.ui.set2)}</b>. ${T("Contorno verde-claro = nó novo nesta fase.", "Light-green outline = new node this phase.")}</p></div></div>''')
 rep('${T("Ascendência Oracle", "Oracle Ascendancy")}', '${T("Ascendência", "Ascendancy")} ${esc(D.ui.asc)}')
 line('siga as linhas a partir do início da Druid.',
@@ -82,7 +82,7 @@ if os.path.exists(os.path.join(BDIR, "view_skills.js")):
 line("Nada disso volta depois. Cada Spirit conta para os totems", '''  return `<div class="sechead"><div><h2>${T("Recompensas permanentes", "Permanent rewards")}</h2><p>${esc(D.ui.permIntro)}</p></div>''')
 line('<h3>${T("Grim Pillars no Atlas", "Grim Pillars in the Atlas")}</h3>',
      '''  <div class="grid g2" style="margin-top:16px">${D.ui.atlasCards.map(([h, b]) => `<div class="panel frame"><h3>${esc(h)}</h3><p style="margin:0">${esc(b)}</p></div>`).join("")}</div>`;''')
-line('$("#foot").textContent =', '$("#foot").textContent = D.ui.foot + ` · ${D.patch} · ${D.updated}. ` + T("Seu progresso fica salvo neste navegador.", "Your progress is saved in this browser.");')
+line('$("#foot").textContent =', '$("#foot").textContent = D.ui.foot + " · " + T(`revisado para ${D.patch} em ${D.updated}; preços de ${D.league}, ${D.snap}. Seu progresso fica salvo neste navegador.`, `reviewed for ${D.patch} on ${D.updated}; ${D.league} prices, ${D.snap}. Your progress is saved in this browser.`);')
 
 # ------------------------------------------------------------------ tema: acentos inline do Oracle → paleta da build (as variáveis vêm de poe2.css)
 t = t.replace("</style>", "\n" + C.get("css", "") + "\n</style>", 1)

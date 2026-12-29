@@ -14,17 +14,14 @@ V, VAR = common.variants("twister")
 
 GUIDE_URL = "https://maxroll.gg/poe2/pob/834d3y0q"
 POB_URL = "https://maxroll.gg/poe2/pob/834d3y0q"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "19/09/2026"
 
 CONFIG = dict(dir="twister", build="twister", store="twister1", emoji="🌪", pill="Mercenary · Gemling Legionnaire",
               fonts="family=Cinzel:wght@500;700;900&family=Oxanium:wght@500;600;700&family=Exo+2:ital,wght@0,400;0,500;0,600;1,400")
 TXT = {
- "pt": dict(TITLE="Spear Twister", DESC="Guia interativo Mercenary Gemling Legionnaire Twister + Whirling Slash (spear, crítico e elementos, do nível 1 ao 100) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Spear Twister", DESC="Guia interativo Mercenary Gemling Legionnaire Twister + Whirling Slash (spear, crítico e elementos, do nível 1 ao 100) — Path of Exile 2",
             H1S="Twister e Whirling Slash na spear desde o nível 1 · o redemoinho vira tornado · crítico e elementos", H1="The Spear Twister",
             LEAD="A Whirling Slash levanta um redemoinho; o Twister encosta nele, consome e cria tornados extras. São duas skills de spear do nível 1 ao 100. Diga seu nível e o que você já tem, e o guia mostra o que fazer agora, gema por gema, item por item, até o Twister de endgame."),
- "en": dict(TITLE="Spear Twister", DESC="Interactive Mercenary Gemling Legionnaire Twister + Whirling Slash guide (spear, crit and elements, level 1 to 100) — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Spear Twister", DESC="Interactive Mercenary Gemling Legionnaire Twister + Whirling Slash guide (spear, crit and elements, level 1 to 100) — Path of Exile 2",
             H1S="Twister and Whirling Slash on the spear from level 1 · the whirlwind becomes a tornado · crit and elements", H1="The Spear Twister",
             LEAD="Whirling Slash kicks up a whirlwind; Twister touches it, consumes it and spawns extra tornadoes. Two spear skills from level 1 to 100. Tell it your level and what you already have, and the guide shows what to do now, gem by gem, item by item, up to the endgame Twister."),
 }
@@ -534,7 +531,7 @@ UI = dict(
  permIntro=L("Nada disso volta depois. Spirit paga War Banner e Combat Frenzy; a troca da ascendância (Motoric Implants → Advanced Thaumaturgy) não mexe na árvore.", "None of this comes back later. Spirit pays for War Banner and Combat Frenzy; the ascendancy swap (Motoric Implants → Advanced Thaumaturgy) doesn't touch the tree."),
  atlasCards=[[L("Mapas que atrapalham", "Maps that hurt"), L("Evite mapas com Slow pesado e imunidade a crítico: a build vive de elemento e crítico.", "Avoid maps with heavy Slow and crit-immunity: the build lives on elements and crit.")],
              [L("Farm", "Farming"), L("Guarde bases de spear rápidas e de dano (Soaring ilvl 82) para os dois sets, e berços elementais (Berek's, Tame Beast) até a The Taming.", "Keep fast and damage spear bases (ilvl 82 Soaring) for both sets, and elemental sources (Berek's, Tame Beast) until The Taming.")]],
- foot=L("Guia de leveling baseado em guias atuais e verificados (AnimePrincess, NickTew, XtheFarmerX); endgame nível 100 baseado no PoB do Maxroll; dados de jogo do Path of Building e RePoE2; preços do poe.ninja", "Leveling guide based on current, verified guides (AnimePrincess, NickTew, XtheFarmerX); level 100 endgame based on the Maxroll PoB; game data from Path of Building and RePoE2; prices from poe.ninja"),
+ foot=L("Guia de leveling baseado em guias verificados na data da revisão (AnimePrincess, NickTew, XtheFarmerX); endgame nível 100 baseado no PoB do Maxroll; dados de jogo do Path of Building e RePoE2; preços do poe.ninja", "Leveling guide based on guides verified on the review date (AnimePrincess, NickTew, XtheFarmerX); level 100 endgame based on the Maxroll PoB; game data from Path of Building and RePoE2; prices from poe.ninja"),
 )
 CHAR = dict(
  intro=L("Marque o que você tem. As recomendações e as abas Skills, Itens e Árvore se adaptam na hora ao seu Spirit e ao que você marcou. Tudo fica salvo neste navegador.", "Tick what you have. Recommendations and the Skills, Items and Tree tabs adapt instantly to your Spirit and what you ticked. Everything is saved in this browser."),
@@ -689,7 +686,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L("ESCOLHA: 3% de velocidade de movimento (autor)", "CHOICE: 3% increased Movement Speed (author)"); q["prio"] = "Alta"
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="19/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

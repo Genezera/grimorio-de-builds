@@ -9,17 +9,14 @@ BOOK = common.Book(); L, G, U, T = BOOK.L, BOOK.G, BOOK.U, BOOK.T; EN_PAIRS = BO
 V, VAR = common.variants("tactician")
 
 GUIDE_URL = "https://mobalytics.gg/poe-2/builds/pin-to-win-blazeworks"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "17/09/2026"
 
 CONFIG = dict(dir="tactician", build="tactician", store="tactician1", emoji="💣", pill="Mercenary · Tactician",
               fonts="family=Cinzel:wght@500;700;900&family=Oswald:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400")
 TXT = {
- "pt": dict(TITLE="Grenade Tactician", DESC="Guia interativo Tactician Pin2Win Grenades (Mercenary) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Grenade Tactician", DESC="Guia interativo Tactician Pin2Win Grenades (Mercenary) — Path of Exile 2",
             H1S="Pin2Win Grenades · crossbow do nível 1 ao T15 · guia do BlazeworksTV explicado", H1="The Grenade Tactician",
             LEAD="Prenda os inimigos no lugar com Pin e exploda tudo com granadas de fogo, gás e óleo. Do Ato 1 ao Trarthan Cannon e à Siege Crossbow: diga seu nível e o que você tem, e o guia mostra skills, crossbow da fase, passivas e o Spirit das suas auras."),
- "en": dict(TITLE="Grenade Tactician", DESC="Interactive Tactician Pin2Win Grenades (Mercenary) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Grenade Tactician", DESC="Interactive Tactician Pin2Win Grenades (Mercenary) guide — Path of Exile 2",
             H1S="Pin2Win Grenades · crossbow from level 1 to T15 · BlazeworksTV's guide explained", H1="The Grenade Tactician",
             LEAD="Pin enemies in place and blow everything up with fire, gas and oil grenades. From Act 1 to the Trarthan Cannon and the Siege Crossbow: tell it your level and what you have, and the guide shows skills, the crossbow for your phase, passives and your buffs' Spirit."),
 }
@@ -433,7 +430,7 @@ UI = dict(
  dmgLegend=L("dano do Mirage Archer (proporção aproximada)", "Mirage Archer damage (approximate ratio)"),
  earlyGone=L("Skills iniciais já saíram da barra: você passou do nível {u}.", "Starting skills already left the bar: you're past level {u}."),
  earlyNote=L("Skills de começo; saem no nível ~{u}.", "Early skills; they leave around level {u}."),
- treeIntro=L("Árvore real do patch 0.5.5 com o caminho do guia do BlazeworksTV em cada fase. Atos 1–2: projétil e granadas. Ato 3: Pin, Armour Break e fogo. Mapas: cooldown, área e Glancing Blows. T15: Iron Reflexes e weapon sets.", "Real patch 0.5.5 tree with BlazeworksTV's guide path for each phase. Acts 1–2: projectile and grenades. Act 3: Pin, Armour Break and fire. Maps: cooldown, area and Glancing Blows. T15: Iron Reflexes and weapon sets."),
+ treeIntro=L("Árvore real do patch {patch} com o caminho do guia do BlazeworksTV em cada fase. Atos 1–2: projétil e granadas. Ato 3: Pin, Armour Break e fogo. Mapas: cooldown, área e Glancing Blows. T15: Iron Reflexes e weapon sets.", "Real patch {patch} tree with BlazeworksTV's guide path for each phase. Acts 1–2: projectile and grenades. Act 3: Pin, Armour Break and fire. Maps: cooldown, area and Glancing Blows. T15: Iron Reflexes and weapon sets."),
  set1=L("dano de boss e fogo", "boss and fire damage"), set2=L("cooldown para o clear", "cooldown for clear"), asc="Tactician", cls="Mercenary",
  respecTip=L("Na troca para a Trarthan Cannon/Siege Crossbow, compare com a fase anterior: nós sem contorno verde já eram seus. Weapon Set 1 = boss; Set 2 = clear.", "When moving to the Trarthan Cannon/Siege Crossbow, compare with the previous phase: nodes without a green outline were already yours. Weapon Set 1 = boss; Set 2 = clear."),
  routeIntro=L("Sete fases do guia do BlazeworksTV. A crossbow muda em 16, 33, 59, 65 e 79; o Pin vira controle total no Ato 3.", "Seven phases from BlazeworksTV's guide. The crossbow changes at 16, 33, 59, 65 and 79; Pin becomes full control in Act 3."),
@@ -544,7 +541,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L('ESCOLHA: 12% increased Cooldown Recovery Rate (BlazeworksTV: mais granadas)', 'CHOICE: 12% increased Cooldown Recovery Rate (BlazeworksTV: more grenades)'); q["prio"] = 'CRÍTICA'
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="15/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

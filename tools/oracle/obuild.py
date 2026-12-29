@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..
 os.chdir(ROOT); sys.path.insert(0, ROOT); sys.path.insert(0, HERE)
 import chober as SF          # só para reaproveitar quests e traduções comuns
 from enhance import enhance
-import timing, hunting
+import timing, hunting, release
 from ui_en import UI
 import odata as D
 
@@ -36,6 +36,7 @@ DATA_EN = walk(DATA_PT)
 DATA_EN["supWhy"] = {k: tr(v) for k, v in DATA_PT["supWhy"].items()}
 DATA_EN["milestones"] = {k: tr(v) for k, v in DATA_PT["milestones"].items()}
 
+release.stamp(DATA_PT, "oracle", "pt"); release.stamp(DATA_EN, "oracle", "en")
 A = json.load(open(os.path.join(HERE, "assets.json"), encoding="utf-8"))
 A_EN_TXT = {"sets": walk(A["sets"]), "guide": walk(A["guide"])}
 open(OUT + "/assets/assets.js", "w", encoding="utf-8").write("window.__A=" + safe(A) + ";\nwindow.__IMG={};\n")
@@ -43,10 +44,10 @@ open(OUT + "/assets/assets.js", "w", encoding="utf-8").write("window.__A=" + saf
 tpl = open(os.path.join(HERE, "app_template.html"), encoding="utf-8").read()
 HEAD = '<!doctype html>\n<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔮</text></svg>">\n'
 TXT = {
- "pt": dict(TITLE="Oracle of Totems", DESC="Guia interativo Oracle Spell Totem (Druid) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Oracle of Totems", DESC="Guia interativo Oracle Spell Totem (Druid) — Path of Exile 2",
             H1S="Spell Totem · Spark → Grim Pillars · guia do Lowepe explicado", H1="The Oracle of Totems",
             LEAD="Spells físicos no leveling, a troca para Spell Totem no fim do Ato 4 e Grim Pillars + Archmage no Atlas. Diga seu nível e o que você tem: o guia calcula quantos totems cabem no seu Spirit e mostra o que fazer, equipar e passivas."),
- "en": dict(TITLE="Oracle of Totems", DESC="Interactive Oracle Spell Totem (Druid) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Oracle of Totems", DESC="Interactive Oracle Spell Totem (Druid) guide — Path of Exile 2",
             H1S="Spell Totem · Spark → Grim Pillars · Lowepe's guide explained", H1="The Oracle of Totems",
             LEAD="Physical spells while leveling, the Spell Totem swap at the end of Act 4, and Grim Pillars + Archmage in the Atlas. Tell it your level and what you have: the guide calculates how many totems fit your Spirit and shows what to do, equip and which passives to take."),
 }

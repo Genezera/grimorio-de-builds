@@ -1,5 +1,5 @@
 <title>Silverfist Trail</title>
-<meta name="description" content="Guia interativo Spirit Walker / Mighty Silverfist — PoE 2 Forbidden Rites">
+<meta name="description" content="Guia interativo Spirit Walker / Mighty Silverfist — Path of Exile 2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Alegreya+SC:wght@400;500;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap">
@@ -1069,7 +1069,7 @@ function vArvore() {
   const pid = S.treePhase || curPhase().id;
   const nt = A.notables[pid]; const name = pid === "uber" ? "Bossing (endgame)" : D.phases.find(p => p.id === pid).name;
   const lvBased = pid === curPhase().id; const ts = treeState(pid, lvBased);
-  return `<div class="sechead"><div><h2>Árvore de Passivas</h2><p>Árvore real do patch 0.5.5 com o caminho do <b>guia do Mattjestic</b> em cada fase. Atos 1–2: Twister. Ato 3 em diante: só companion e defesa. O único keystone de "arma" é o Giant's Blood, necessário para usar a Chober Chaber com sceptre. <b style="color:#E3BE78">Dourado</b> = árvore principal, <b style="color:var(--set1)">vermelho</b> = Weapon Set I, <b style="color:var(--set2)">verde</b> = Weapon Set II — as mesmas cores do jogo. Contorno verde-claro = nó novo nesta fase.</p></div></div>
+  return `<div class="sechead"><div><h2>Árvore de Passivas</h2><p>Árvore real do patch ${esc(D.patchNo)} com o caminho do <b>guia do Mattjestic</b> em cada fase. Atos 1–2: Twister. Ato 3 em diante: só companion e defesa. O único keystone de "arma" é o Giant's Blood, necessário para usar a Chober Chaber com sceptre. <b style="color:#E3BE78">Dourado</b> = árvore principal, <b style="color:var(--set1)">vermelho</b> = Weapon Set I, <b style="color:var(--set2)">verde</b> = Weapon Set II — as mesmas cores do jogo. Contorno verde-claro = nó novo nesta fase.</p></div></div>
   ${phaseSel(pid, "tree", [["uber", "Bossing (endgame)"]])}
   ${pid === curPhase().id ? treeAdaptNotes() : ""}
   <div class="treewrap" style="margin-top:14px">
@@ -1243,7 +1243,7 @@ function vQuests() {
 function vTricks() {
   const cats = ["Todos", ...new Set(D.tricks.map(t => t.cat))]; const list = D.tricks.filter(t => S.trickCat === "Todos" || t.cat === S.trickCat);
   const cl = { "Fácil": "wisp", "Médio": "gold", "Avançado": "unique" };
-  return `<div class="sechead"><div><h2>Tricks de profissional</h2><p>O que streamers e jogadores de topo fazem — incluindo o que muda na liga Forbidden Rites.</p></div>
+  return `<div class="sechead"><div><h2>Tricks de profissional</h2><p>O que streamers e jogadores de topo fazem — incluindo o que muda nesta liga.</p></div>
   <div class="filters" id="tcat">${cats.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${c === S.trickCat}">${esc(c)}</button>`).join("")}</div></div>
   <div class="tricks">${list.map(t => `<article class="trick frame"><div class="row"><span class="chip ${t.cat === "Forbidden Rites" ? "bear" : ""}">${esc(t.cat)}</span><span class="chip ${cl[t.lvl]}">${esc(t.lvl)}</span></div><h3>${esc(t.title)}</h3><p${t.title.startsWith("Regex") ? ' class="mono" style="font-size:.8rem"' : ""}>${esc(t.body)}</p></article>`).join("")}</div>`;
 }
@@ -1262,7 +1262,7 @@ function vDiag() {
   <div class="setup stagger">${D.current.items.map(it => `<div class="panel frame"><img src="${IMG[it.img]}" alt="${esc(it.what)}"><div><b>${esc(it.what)}</b><p>${esc(it.verdict)}</p></div></div>`).join("")}</div>`;
 }
 function vFontes() {
-  return `<div class="sechead"><div><h2>Fontes & correções</h2><p>Pesquisado em ${esc(D.updated)} · ${esc(D.patch)}. Árvore e ícones: dados oficiais do Path of Building (0.5) e planners do guia.</p></div></div>
+  return `<div class="sechead"><div><h2>Fontes & correções</h2><p>Pesquisado em ${esc(D.updated)} · ${esc(D.patch)}. Árvore e ícones: dados oficiais do Path of Building (${esc(D.patchNo)}) e planners do guia.</p></div></div>
   <div class="grid g2">
     <div class="panel frame"><h3>Fontes</h3><ul class="clean">${D.sources.map(s => `<li><span><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><br><small style="color:var(--mute)">${esc(s.use)}</small></span></li>`).join("")}</ul></div>
     <div class="panel frame"><h3>Correções e observações</h3><ul class="clean gold">${D.fixes.map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>
@@ -1298,7 +1298,7 @@ function vUniques() {
   const sorters = { fase: (a, b) => PH_ORDER.indexOf(a.p) - PH_ORDER.indexOf(b.p) || (a.price || 0) - (b.price || 0), uso: (a, b) => (b.use || 0) - (a.use || 0), preco: (a, b) => (a.price || 0) - (b.price || 0) };
   list = list.slice().sort(sorters[f.sort]);
   const btns = (key, opts, labels) => opts.map((o, i) => `<button type="button" data-uf="${key}" data-v="${esc(o)}" aria-pressed="${f[key] === o}">${esc(labels ? labels[i] : o)}</button>`).join("");
-  return `<div class="sechead"><div><h2>Uniques da build</h2><p>${D.uniques.length} uniques com mods, preço real da liga ${esc(D.league)} (poe.ninja, ${esc(D.snap)}) e quantos zoos top usam. Borda verde = já vale para o seu nível e modo.</p></div></div>
+  return `<div class="sechead"><div><h2>Uniques da build</h2><p>${D.uniques.length} uniques com mods, preço real da liga ${esc(D.league)} (poe.ninja, ${esc(D.snap)}) e quantos zoos top usavam quando o guia foi escrito. Borda verde = já vale para o seu nível e modo.</p></div></div>
   <div class="ufilters frame" style="padding:12px 14px">
     <div class="row"><span class="label">Fase</span><div class="filters">${btns("ph", ["todas", ...PH_ORDER], ["Todas", ...D.phases.map(p => p.name)])}</div></div>
     <div class="row"><span class="label">Tipo</span><div class="filters">${btns("cat", cats)}</div></div>
@@ -1763,8 +1763,8 @@ function wisps() {
 }
 
 /* ------------------------------------------------ boot */
-$("#league").textContent = "Liga " + D.league + " · 0.5.5";
-$("#foot").textContent = `Guia baseado em imortilize (Mobalytics), Zizaran (Maxroll), PoE2DB e dados da árvore do Path of Building · ${D.patch} · ${D.updated}. Seu progresso fica salvo neste navegador.`;
+$("#league").textContent = D.patch;
+$("#foot").textContent = `Guia baseado em imortilize (Mobalytics), Zizaran (Maxroll), PoE2DB e dados da árvore do Path of Building · revisado para ${D.patch} em ${D.updated}; preços de ${D.league}, ${D.snap}. Seu progresso fica salvo neste navegador.`;
 buildRail(); buildTabs();
 $("#lv").addEventListener("input", e => setLv(e.target.value));
 $("#minus").onclick = () => setLv(S.lv - 1); $("#plus").onclick = () => setLv(S.lv + 1);

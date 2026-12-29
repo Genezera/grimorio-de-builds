@@ -5,7 +5,6 @@ import json, glob, re
 from data import *          # noqa
 import data as _base
 
-SNAP = "15/09/2026"
 
 # ------------------------------------------------------------------ META (poe.ninja)
 META = {
@@ -349,13 +348,13 @@ for i in IDOLS:
     e = ECO.get(i["n"], {}); i["iconUrl"] = e.get("icon")
     if e.get("price") is not None: i["price"] = round(e["price"], 3)
 
-DATA = dict(league=LEAGUE, patch=PATCH, updated=UPDATED, phases=PHASES, milestones=MILESTONES, gear=GEAR, beasts=BEASTS,
+DATA = dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, beasts=BEASTS,
             auraPriority=AURA_PRIORITY, ascendancy=ASCENDANCY, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
             quests=[dict(act=a, area=b, boss=c, reward=d, prio=e) for a, b, c, d, e in QUESTS],
             tricks=TRICKS, troubleshoot=[dict(q=a, a=b) for a, b in _base.TROUBLESHOOT], atlas=ATLAS,
             atlasCheck=[dict(stage=a, goal=b, gear=c) for a, b, c in ATLAS_CHECK], buyOrder=BUY_ORDER,
             current=CURRENT_SETUP, sources=[dict(name=a, use=b, url=c) for a, b, c in SOURCES], fixes=FIXES,
-            meta=META, sets=SETS, jewelSets=JEWEL_SETS, uniques=UNIQUES, idols=IDOLS, optimizations=OPTIMIZATIONS, snap=SNAP)
+            meta=META, sets=SETS, jewelSets=JEWEL_SETS, uniques=UNIQUES, idols=IDOLS, optimizations=OPTIMIZATIONS)
 TROUBLESHOOT = _base.TROUBLESHOOT
 
 if __name__ == "__main__":

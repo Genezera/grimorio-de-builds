@@ -10,9 +10,6 @@ V, VAR = common.variants("pathfinder")
 
 GUIDE_URL = "https://mobalytics.gg/poe-2/builds/skadoosh-decompose-pathfinder"
 LEVELING_URL = "https://mobalytics.gg/poe-2/builds/pathfinder-leveling-skadoosh"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "22/09/2026"
 SOURCE_UPDATED = "20/09/2026"  # Mobalytics: build guide (verificado ao vivo via __PRELOADED_STATE__.updatedAt)
 LEVELING_SOURCE_UPDATED = "06/09/2026"  # Mobalytics: guia de leveling
 SNAPSHOT = "22/09/2026"  # data desta auditoria/conversão (fonte reconferida ao vivo, sem mudanças desde 20-21/09)
@@ -20,10 +17,10 @@ SNAPSHOT = "22/09/2026"  # data desta auditoria/conversão (fonte reconferida ao
 CONFIG = dict(dir="pathfinder", build="pathfinder", store="pathfinder1", emoji="🧪", pill="Ranger · Pathfinder",
               fonts="family=Cinzel:wght@500;700;900&family=Alegreya+Sans+SC:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400")
 TXT = {
- "pt": dict(TITLE="Venom Trail", DESC="Guia interativo Pathfinder Poison Bow → Corpsewade Decompose (Ranger) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Venom Trail", DESC="Guia interativo Pathfinder Poison Bow → Corpsewade Decompose (Ranger) — Path of Exile 2",
             H1S="Poison bow no leveling · Corpsewade Decompose no endgame · guias do Skadoosh explicados", H1="The Venom Trail",
             LEAD="Suba de nível com arco de veneno (Poisonburst Arrow, Toxic Growth, Contagion) e, no 58, vire o Pathfinder que envenena o mapa só andando: cada passo com Corpsewade solta Decompose nos corpos. Diga seu nível e o que você tem: o guia mostra skills, weapon sets, passivas e o Spirit dos dois sets."),
- "en": dict(TITLE="Venom Trail", DESC="Interactive Pathfinder Poison Bow → Corpsewade Decompose (Ranger) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Venom Trail", DESC="Interactive Pathfinder Poison Bow → Corpsewade Decompose (Ranger) guide — Path of Exile 2",
             H1S="Poison bow while leveling · Corpsewade Decompose in endgame · Skadoosh's guides explained", H1="The Venom Trail",
             LEAD="Level with a poison bow (Poisonburst Arrow, Toxic Growth, Contagion) and, at 58, become the Pathfinder who poisons the map just by walking: every Corpsewade step casts Decompose on corpses. Tell it your level and what you have: the guide shows skills, weapon sets, passives and both sets' Spirit."),
 }
@@ -624,7 +621,7 @@ UI = dict(
  dmgLegend=L("nuvens do Decompose (proporção aproximada)", "Decompose clouds (approximate ratio)"),
  earlyGone=L("Skills iniciais já saíram da barra: você passou do nível {u}.", "Starting skills already left the bar: you're past level {u}."),
  earlyNote=L("Skills de começo; saem no nível ~{u}.", "Early skills; they leave around level {u}."),
- treeIntro=L("Árvore real do patch 0.5.5 com os caminhos dos dois guias do Skadoosh. Até o 57: projétil e veneno com arco. No 58: respec para minions, curses e Chaos do Decompose.", "Real patch 0.5.5 tree with the paths from Skadoosh's two guides. Until 57: projectile and poison with a bow. At 58: respec into Decompose's minions, curses and Chaos."),
+ treeIntro=L("Árvore real do patch {patch} com os caminhos dos dois guias do Skadoosh. Até o 57: projétil e veneno com arco. No 58: respec para minions, curses e Chaos do Decompose.", "Real patch {patch} tree with the paths from Skadoosh's two guides. Until 57: projectile and poison with a bow. At 58: respec into Decompose's minions, curses and Chaos."),
  set1=L("auras e debuffs", "auras and debuffs"), set2=L("minions (Bind Spectre)", "minions (Bind Spectre)"), asc="Pathfinder", cls="Ranger",
  respecTip=L("No 58 a árvore é refeita: aloque e depois desaloque a área inicial. Set 1 (vermelho) = auras; Set 2 (verde) = minions.", "At 58 the tree is rebuilt: allocate then deallocate the starting area. Set 1 (red) = auras; Set 2 (green) = minions."),
  routeIntro=L("Oito fases: cinco de leveling com arco de veneno e três de Decompose a partir do nível 58 com Corpsewade.", "Eight phases: five poison bow leveling phases and three Decompose phases from level 58 with Corpsewade."),
@@ -805,7 +802,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L('ESCOLHA: 3% increased Movement Speed (Skadoosh: andar é o dano)', 'CHOICE: 3% increased Movement Speed (Skadoosh: walking is the damage)'); q["prio"] = 'CRÍTICA'
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="15/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

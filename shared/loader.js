@@ -65,7 +65,7 @@
   const segs = location.pathname.replace(/\/(index\.html|en\.html|en)$/, '/').split('/').filter(Boolean);
   const dir = segs[segs.length - 1] || '';
   const key = BUILDS[dir] ? dir : dir === 'rites' ? 'rites' : dir === 'aldur' ? 'aldur' : 'home';
-  const [p, name, sub] = BUILDS[key] || (key === 'rites' ? ['', en ? 'Challenge Grimoire' : 'Grimório das Challenges', 'Forbidden Rites · 0.5.5'] : key === 'aldur' ? ['', 'Runes of Aldur', en ? 'The Eight Challenges · 0.5' : 'As Oito Challenges · 0.5'] : ['', en ? 'Build Grimoire' : 'Grimório de Builds', 'Path of Exile 2 · Forbidden Rites']);
+  const [p, name, sub] = BUILDS[key] || (key === 'rites' ? ['', en ? 'Challenge Grimoire' : 'Grimório das Challenges', 'Forbidden Rites · 0.5.5'] : key === 'aldur' ? ['', 'Runes of Aldur', en ? 'The Eight Challenges · 0.5' : 'As Oito Challenges · 0.5'] : ['', en ? 'Build Grimoire' : 'Grimório de Builds', 'Path of Exile 2']);
   const c = PAL[key];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   root.style.setProperty('--pl-ground', c[0]); root.style.setProperty('--pl-acc', c[1]);

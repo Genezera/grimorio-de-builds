@@ -14,17 +14,14 @@ V, VAR = common.variants("hyperspeed")
 
 GUIDE_URL = "https://mobalytics.gg/poe-2/builds/ronarray-unarmed-hollow-palm-monk"
 POB_URL = "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "20/09/2026"
 
 CONFIG = dict(dir="hyperspeed", build="hyperspeed", store="hyperspeed1", emoji="⚡", pill="Monk · Martial Artist",
               fonts="family=Cinzel:wght@500;700;900&family=Oxanium:wght@500;600;700&family=Exo+2:ital,wght@0,400;0,500;0,600;1,400")
 TXT = {
- "pt": dict(TITLE="Hyper Speed Monk", DESC="Guia interativo Monk Martial Artist Hollow Palm (ataque desarmado, 12–18 ataques por segundo, do nível 1 ao 100) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Hyper Speed Monk", DESC="Guia interativo Monk Martial Artist Hollow Palm (ataque desarmado, 12–18 ataques por segundo, do nível 1 ao 100) — Path of Exile 2",
             H1S="Spear no começo · Hollow Palm sem arma do 23 em diante · Tempest Flurry + Staggering Palm no endgame — guia do Ronarray explicado", H1="The Hyper Speed Monk",
             LEAD="Do 1 ao 23 você joga de spear (3× Whirling Slash e um Twister). Entre o 23 e o 25 o nó Hollow Palm Technique tira a arma da equação: você ataca de mãos vazias e a velocidade cresce com a Evasion do equipamento. No endgame são 12 a 18 ataques por segundo com Tempest Flurry e Staggering Palm, e os sinos do Hollow Focus geram os Power Charges do Falling Thunder. Diga seu nível e o que você tem: o guia mostra o que fazer agora, gema por gema, item por item."),
- "en": dict(TITLE="Hyper Speed Monk", DESC="Interactive Monk Martial Artist Hollow Palm guide (unarmed attacks, 12–18 attacks per second, level 1 to 100) — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Hyper Speed Monk", DESC="Interactive Monk Martial Artist Hollow Palm guide (unarmed attacks, 12–18 attacks per second, level 1 to 100) — Path of Exile 2",
             H1S="Spear at the start · weaponless Hollow Palm from 23 · Tempest Flurry + Staggering Palm in endgame — Ronarray's guide explained", H1="The Hyper Speed Monk",
             LEAD="From 1 to 23 you play with a spear (3× Whirling Slash and one Twister). Between 23 and 25 the Hollow Palm Technique node takes the weapon out of the equation: you attack empty-handed and your speed grows with the Evasion on your gear. In endgame that's 12 to 18 attacks per second with Tempest Flurry and Staggering Palm, and Hollow Focus's bells generate the Power Charges Falling Thunder needs. Tell it your level and what you have: the guide shows what to do now, gem by gem, item by item."),
 }
@@ -458,7 +455,6 @@ CASES = [
 SOURCES = [
  dict(name="Mobalytics — [0.5] Hyper SPEED - Hollow Palm Monk Build (Ronarray)", use=L("Build base: seis variantes com árvore, gems, itens, joias e as notas do autor; 0.5.5 FR, atualizado em 02/07/2026", "Base build: six variants with tree, gems, items, jewels and the author's notes; 0.5.5 FR, updated 2 Jul 2026"), url=GUIDE_URL),
  dict(name="Path of Building (PoE2) — Gems.lua e skills_*.lua", use=L("Descrições das gems, tiers e custos de Spirit; textos dos suportes", "Gem descriptions, tiers and Spirit costs; support texts"), url=POB_URL),
- dict(name="poe.ninja — Economia (Forbidden Rites)", use=L("Preços e níveis dos uniques", "Unique prices and levels"), url="https://poe.ninja/poe2/economy/forbiddenrites"),
  dict(name="RePoE2", use=L("Níveis das bases de item", "Item base levels"), url="https://repoe-fork.github.io/poe2/"),
 ]
 
@@ -590,7 +586,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L("O autor não especifica a escolha", "The author doesn't specify the choice")
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="20/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

@@ -1,6 +1,7 @@
 """Gera o site (index.html PT + en.html EN + assets/) na pasta OUT."""
 import json, base64, re, os, sys, shutil
 import chober as D
+import release
 from enhance import enhance
 from ui_en import UI
 
@@ -25,7 +26,6 @@ SUBS = [
     (r"\(\+(\d+) mods de ataque/utilidade que não importam para o zoo\)", r"(+\1 attack/utility mods that don't matter for the zoo)"),
     (r"\(\+1 mod de ataque/utilidade que não importa para o zoo\)", "(+1 attack/utility mod that doesn't matter for the zoo)"),
     (r"Resistências", "Resistances"),
-    (r"Liga Forbidden Rites", "Forbidden Rites league"),
     (r"Spirit Vessel do ", "Spirit Vessel from "),
     (r" com ", " with "),
     (r"(\d),(\d)", r"\1.\2"),
@@ -54,7 +54,7 @@ DATA_PT = D.DATA
 DATA_EN = walk(D.DATA)
 DATA_EN["atlas"] = {tr(k): walk(v) for k, v in D.DATA["atlas"].items()}
 DATA_EN["supWhy"] = {k: tr(v) for k, v in D.DATA["supWhy"].items()}
-DATA_EN["updated"] = D.DATA.get("updated", "")
+release.stamp(DATA_PT, "silverfist", "pt"); release.stamp(DATA_EN, "silverfist", "en")
 
 A = json.load(open("assets.json", encoding="utf-8"))
 A["jewels"], A["jewelsBy"] = sf_jewels.compute(A["alloc"], D.UNIQUES)          # joias por jewel socket (guia do Mattjestic), calculadas a cada build
@@ -78,8 +78,8 @@ def page(lang):
             if a not in t:
                 print("  [warn] UI string not found:", a[:70])
             t = t.replace(a, b)
-        t = t.replace('content="Guia interativo Spirit Walker / Mighty Silverfist — PoE 2 Forbidden Rites"',
-                      'content="Interactive Spirit Walker / Mighty Silverfist guide — PoE 2 Forbidden Rites"')
+        t = t.replace('content="Guia interativo Spirit Walker / Mighty Silverfist — Path of Exile 2"',
+                      'content="Interactive Spirit Walker / Mighty Silverfist guide — Path of Exile 2"')
     data = DATA_PT if lang == "pt" else DATA_EN
     assets_expr = "window.__A" if lang == "pt" else "Object.assign(window.__A," + safe(A_EN_TXT) + ")"
     t = (t.replace("__LANG__", lang).replace("__DATA__", safe(data)).replace("__ASSETS__", assets_expr).replace("__IMG__", "window.__IMG")

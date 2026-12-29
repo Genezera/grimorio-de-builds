@@ -9,17 +9,14 @@ BOOK = common.Book(); L, G, U, T = BOOK.L, BOOK.G, BOOK.U, BOOK.T; EN_PAIRS = BO
 V, VAR = common.variants("smith")
 
 GUIDE_URL = "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "17/09/2026"
 
 CONFIG = dict(dir="smith", build="smith", store="smith1", emoji="🛡️", pill="Warrior · Smith of Kitava",
               fonts="family=Cinzel:wght@500;700;900&family=Barlow+Condensed:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400")
 TXT = {
- "pt": dict(TITLE="Kitava's Forge", DESC="Guia interativo Smith of Kitava Shield Wall + Avatar of Fire (Warrior) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Kitava's Forge", DESC="Guia interativo Smith of Kitava Shield Wall + Avatar of Fire (Warrior) — Path of Exile 2",
             H1S="Shield Wall + Avatar of Fire · escudo, fogo e armadura · guia do Lexd explicado", H1="Kitava's Forge",
             LEAD="O Warrior mais tanque do jogo: muros de terra que explodem em fogo, Ignite no boss e uma body armour forjada pela ascendência. Diga seu nível e o que você tem: o guia mostra skills, escudo e maça da fase, passivas e o Spirit das suas auras."),
- "en": dict(TITLE="Kitava's Forge", DESC="Interactive Smith of Kitava Shield Wall + Avatar of Fire (Warrior) guide — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Kitava's Forge", DESC="Interactive Smith of Kitava Shield Wall + Avatar of Fire (Warrior) guide — Path of Exile 2",
             H1S="Shield Wall + Avatar of Fire · shield, fire and armour · Lexd's guide explained", H1="Kitava's Forge",
             LEAD="The tankiest Warrior in the game: walls of earth that explode into fire, Ignite on bosses and a body armour forged by your ascendancy. Tell it your level and what you have: the guide shows skills, the shield and mace for your phase, passives and your auras' Spirit."),
 }
@@ -482,7 +479,7 @@ UI = dict(
  dmgLegend=L("explosões do Herald of Ash (proporção aproximada)", "Herald of Ash explosions (approximate ratio)"),
  earlyGone=L("Skills iniciais já saíram da barra: você passou do nível {u}.", "Starting skills already left the bar: you're past level {u}."),
  earlyNote=L("Skills de começo; saem no nível ~{u}.", "Early skills; they leave around level {u}."),
- treeIntro=L("Árvore real do patch 0.5.5 com o caminho do guia do Lexd em cada fase. Atos 1–2: melee de uma mão. Atos 3–4: Armour Break, warcries e Avatar of Fire. Endgame: Surrounded, Endurance e crítico.", "Real patch 0.5.5 tree with Lexd's guide path for each phase. Acts 1–2: one-handed melee. Acts 3–4: Armour Break, warcries and Avatar of Fire. Endgame: Surrounded, Endurance and crit."),
+ treeIntro=L("Árvore real do patch {patch} com o caminho do guia do Lexd em cada fase. Atos 1–2: melee de uma mão. Atos 3–4: Armour Break, warcries e Avatar of Fire. Endgame: Surrounded, Endurance e crítico.", "Real patch {patch} tree with Lexd's guide path for each phase. Acts 1–2: one-handed melee. Acts 3–4: Armour Break, warcries and Avatar of Fire. Endgame: Surrounded, Endurance and crit."),
  set1=L("clear e utilidade", "clear and utility"), set2=L("boss e Ignite", "boss and Ignite"), asc="Smith of Kitava", cls="Warrior",
  respecTip=L("No Ato 4 as maças duplas saem: os pontos de arma de uma mão viram Weapon Set Points. Set 1 = clear/warcries; Set 2 = boss/Ignite.", "In Act 4 the dual maces go: one-handed points become Weapon Set Points. Set 1 = clear/warcries; Set 2 = boss/Ignite."),
  routeIntro=L("Nove fases do guia do Lexd: maças duplas até o Ato 3, Shield Wall + Fortifying Cry a partir daí e Avatar of Fire no Ato 4.", "Nine phases from Lexd's guide: dual maces until Act 3, Shield Wall + Fortifying Cry from there and Avatar of Fire in Act 4."),
@@ -592,7 +589,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L('ESCOLHA: 3% increased Movement Speed (Lexd)', 'CHOICE: 3% increased Movement Speed (Lexd)'); q["prio"] = 'CRÍTICA'
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="15/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

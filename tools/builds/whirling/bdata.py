@@ -13,17 +13,14 @@ V, VAR = common.variants("whirling")
 
 GUIDE_URL = "https://mobalytics.gg/poe-2/profile/stone-dagger-zuckm8/builds/whirling-glacial-bolt-gemling-poe2-0-5"
 POB_URL = "https://poe.ninja/poe2/pob/25d58"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "19/09/2026"
 
 CONFIG = dict(dir="whirling", build="whirling", store="whirling1", emoji="❄", pill="Mercenary · Gemling Legionnaire",
               fonts="family=Cinzel:wght@500;700;900&family=Oxanium:wght@500;600;700&family=Exo+2:ital,wght@0,400;0,500;0,600;1,400")
 TXT = {
- "pt": dict(TITLE="Frost Cyclone", DESC="Guia interativo Mercenary Gemling Legionnaire Whirling Glacial Bolt (besta de gelo, do nível 1 ao 100, a mesma build a campanha inteira) — PoE 2 Forbidden Rites",
+ "pt": dict(TITLE="Frost Cyclone", DESC="Guia interativo Mercenary Gemling Legionnaire Whirling Glacial Bolt (besta de gelo, do nível 1 ao 100, a mesma build a campanha inteira) — Path of Exile 2",
             H1S="Whirling Slash na spear desde o nível 1 · Glacial Bolt do nível 24 · as skills do endgame durante toda a campanha, com a árvore de dano na campanha e respec no 79", H1="The Frost Cyclone",
             LEAD="A build final já é a build do nível 1: a spear gira e quebra o gelo, a besta congela e planta as paredes de cristal. Diga seu nível e o que você já tem, e o guia mostra o que fazer agora, gema por gema, item por item, até o Whirling Glacial Bolt de endgame (um respec de árvore no 79)."),
- "en": dict(TITLE="Frost Cyclone", DESC="Interactive Mercenary Gemling Whirling Glacial Bolt guide (ice crossbow, level 1 to 100, the same build through the whole campaign) — PoE 2 Forbidden Rites",
+ "en": dict(TITLE="Frost Cyclone", DESC="Interactive Mercenary Gemling Whirling Glacial Bolt guide (ice crossbow, level 1 to 100, the same build through the whole campaign) — Path of Exile 2",
             H1S="Whirling Slash on the spear from level 1 · Glacial Bolt from level 24 · the endgame skills all through the campaign, damage tree in the campaign and a respec at 79", H1="The Frost Cyclone",
             LEAD="The final build is already the level 1 build: the spear spins and breaks the ice, the crossbow freezes and plants the crystal walls. Tell it your level and what you already have, and the guide shows what to do now, gem by gem, item by item, up to the endgame Whirling Glacial Bolt (one tree respec at 79)."),
 }
@@ -405,7 +402,6 @@ SOURCES = [
  dict(name="Phylaris POE — WHIRLING Glacial Bolt Gemling [POE2 0.5] (Mobalytics)", use=L("Build base: variantes Leveling/Endgame (Early)/Endgame, gems, itens, notas e FAQ", "Base build: Leveling/Endgame (Early)/Endgame variants, gems, items, notes and FAQ"), url=GUIDE_URL),
  dict(name="PoB do autor (poe.ninja)", use=L("Endgame nível 97: árvore, gems, itens e jóias", "Level 97 endgame: tree, gems, items and jewels"), url=POB_URL),
  dict(name="Path of Building (PoE2) — Gems.lua", use=L("Descrições das gems, tiers e custos de Spirit", "Gem descriptions, tiers and Spirit costs"), url="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"),
- dict(name="poe.ninja — Economia (Forbidden Rites)", use=L("Preços e níveis dos uniques", "Prices and levels of the uniques"), url="https://poe.ninja/poe2/economy/forbiddenrites"),
 ]
 FIXES = [
  L("Este plano é uma ADAPTAÇÃO, não a variante Leveling do autor (que não tem Whirling). As skills do endgame (Whirling Slash na spear, Glacial Bolt na besta) entram assim que o jogo permite; a árvore da campanha é a de LEVELING dele porque a do endgame tem 0% de dano de projétil nos primeiros 72 pontos (medido nos nós) contra +251% na de leveling. O autor não valida essa combinação; o respec do 79 leva à árvore Endgame (Early) dele.", "This plan is an ADAPTATION, not the author's Leveling variant (which has no Whirling). The endgame skills (Whirling Slash on the spear, Glacial Bolt on the crossbow) come in as soon as the game allows; the campaign tree is HIS LEVELING one because the endgame tree has 0% projectile damage in the first 72 points (measured on the nodes) against +251% on the leveling one. The author doesn't validate this combination; the 79 respec leads to his Endgame (Early) tree."),
@@ -539,7 +535,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L("ESCOLHA: 3% de velocidade de movimento (autor)", "CHOICE: 3% increased Movement Speed (author)"); q["prio"] = "Alta"
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="19/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=BOOK.TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],

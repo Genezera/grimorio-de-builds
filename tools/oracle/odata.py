@@ -18,9 +18,6 @@ def L(pt, en):
 V = json.load(open(os.path.join(ROOT, "dl/oracle_variants.json"), encoding="utf-8"))
 VAR = {v["name"]: v for v in V["variants"]}
 GUIDE_URL = "https://mobalytics.gg/poe-2/builds/oracle-spell-totem-lowepe"
-LEAGUE = "Forbidden Rites"
-PATCH = L("0.5.5 · Liga Forbidden Rites", "0.5.5 · Forbidden Rites league")
-UPDATED = "16/09/2026"
 
 # ------------------------------------------------------------------ explicação de cada support (texto do jogo → por que usar)
 SUPWHY = {
@@ -494,7 +491,6 @@ SOURCES = [
  dict(name="Lowepe — [0.5.5] Oracle Spell-Totem Spark/Grim Pillars (Mobalytics)", use=L("Build base: 9 variantes, gems, itens, árvore, notas e craft", "Base build: 9 variants, gems, items, tree, notes and craft"), url=GUIDE_URL),
  dict(name="Path of Building (PoE2) — Gems.lua, Skills, ModCache", use=L("Nomes, descrições, custos de Spirit e limite de totems", "Names, descriptions, Spirit costs and totem limit"), url="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"),
  dict(name=L("Árvore 0.5 (Path of Building)", "0.5 tree (Path of Building)"), use=L("Nós, ascendência Oracle e keystones", "Nodes, Oracle ascendancy and keystones"), url="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"),
- dict(name="poe.ninja — Forbidden Rites", use=L("Preços dos uniques", "Unique prices"), url="https://poe.ninja/poe2/economy"),
 ]
 FIXES = [
  L("A variante final não usa Unnamed Heartwood nem Soul Mantle: o limite vem da gem do Spell Totem nível 14+ (2 base) × Ancestral Bond — confirmado nos dados da gem.", "The final variant uses neither Unnamed Heartwood nor Soul Mantle: the limit comes from the level 14+ Spell Totem gem (2 base) × Ancestral Bond — confirmed in the gem data."),
@@ -519,7 +515,7 @@ def build(QUESTS_PT):
         if q["boss"] == "Tabana's Pillar":
             q["reward"] = L("ESCOLHA: 3% increased Movement Speed (Lowepe)", "CHOICE: 3% increased Movement Speed (Lowepe)")
         quests.append(q)
-    return dict(league=LEAGUE, patch=PATCH, updated=UPDATED, snap="15/09/2026", phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
+    return dict(phases=PHASES, milestones=MILESTONES, gear=GEAR, uniques=UNIQUES, idols=[],
                 sets={}, jewelSets={}, optimizations=[], tricks=TRICKS, fixes=FIXES, sources=SOURCES, keyPassives=KEY_PASSIVES, treeStages=TREE_STAGES,
                 buyOrder=BUY_ORDER, supWhy=SUPWHY, guideUrl=GUIDE_URL, troubleshoot=[dict(q=a, a=b) for a, b in TROUBLESHOOT], quests=quests,
                 atlas={}, atlasCheck=ATLAS_CHECK, ascendancy=ASCENDANCY, ascUnlock=ASC_UNLOCK, timing=TIMING, timingCases=[dict(q=a, a=b) for a, b in CASES],
