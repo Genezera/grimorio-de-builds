@@ -1,0 +1,2 @@
+# Same bytes on every system: the ?v= asset hashes are computed from file contents.
+* text=auto eol=lf
