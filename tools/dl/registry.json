@@ -1,5 +1,12 @@
 {
  "snapshot": {
+  "league": "Conquerors of Wraeclast",
+  "snapshot": "9c2297fc2e87fe04ad3aeadb2b492b0508d3f77e76472b9361d7d261e9a8438a",
+  "fetched": "2026-12-29",
+  "passiveTree": "PassiveTree-1.0",
+  "characters": 248325
+ },
+ "detail": {
   "league": "Forbidden Rites",
   "snapshot": "1433-20261116-05761",
   "fetched": "2026-11-16",
@@ -14,6 +21,7 @@
    "asc": "Spirit Walker",
    "title": "Mighty Silverfist",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 6.83,
     "ascN": 8476,
     "skill": "Azmerian Wolf",
@@ -57,6 +65,7 @@
    "asc": "Oracle",
    "title": "Oracle Spell Totem",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 7.29,
     "ascN": 9053,
     "skill": "Grim Pillars",
@@ -100,6 +109,7 @@
    "asc": "Tactician",
    "title": "Tactician Pin2Win",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 1.15,
     "ascN": 1429,
     "skill": "Explosive Grenade",
@@ -154,6 +164,7 @@
    "asc": "Infernalist",
    "title": "Infernalist Comet",
    "ninja": {
+    "ascShareNow": 6.23,
     "ascShare": 5.72,
     "ascN": 7096,
     "skill": "Comet",
@@ -208,6 +219,7 @@
    "asc": "Acolyte of Chayula",
    "title": "Poisonburst → Tornado Sprinkler",
    "ninja": {
+    "ascShareNow": 10.9,
     "ascShare": 1.67,
     "ascN": 2077,
     "skill": "Molten Shower",
@@ -262,6 +274,7 @@
    "asc": "Pathfinder",
    "title": "Pathfinder Decompose",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 1.36,
     "ascN": 1682,
     "skill": "Poisonburst Arrow",
@@ -316,6 +329,7 @@
    "asc": "Smith of Kitava",
    "title": "Smith of Kitava Shield Wall",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 1.02,
     "ascN": 1261,
     "skill": "Shield Wall",
@@ -370,6 +384,7 @@
    "asc": "Martial Artist",
    "title": "Oil Barrage Teleport",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 10.61,
     "ascN": 13171,
     "skill": "Storm Wave",
@@ -424,6 +439,7 @@
    "asc": "Shaman",
    "title": "Mana Storm",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 1.48,
     "ascN": 1834,
     "skill": "Spark",
@@ -478,6 +494,7 @@
    "asc": "Gemling Legionnaire",
    "title": "Cleaving Thunder",
    "ninja": {
+    "ascShareNow": 4.21,
     "ascShare": 32.18,
     "ascN": 39937,
     "skill": "Falling Thunder",
@@ -532,6 +549,7 @@
    "asc": "Gemling Legionnaire",
    "title": "Frost Cyclone",
    "ninja": {
+    "ascShareNow": 4.21,
     "ascShare": 32.18,
     "ascN": 39937,
     "skill": "Whirling Slash",
@@ -586,6 +604,7 @@
    "asc": "Martial Artist",
    "title": "Hyper Speed Monk",
    "ninja": {
+    "ascShareNow": null,
     "ascShare": 10.61,
     "ascN": 13171,
     "skill": "Tempest Flurry",
@@ -640,6 +659,7 @@
    "asc": "Gemling Legionnaire",
    "title": "Spear Twister",
    "ninja": {
+    "ascShareNow": 4.21,
     "ascShare": 32.18,
     "ascN": 39937,
     "skill": "Twister",

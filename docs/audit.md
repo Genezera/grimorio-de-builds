@@ -1,10 +1,10 @@
-# Auditoria das builds — 2026-12-28
+# Auditoria das builds — 2026-12-29
 
 **0 erros · 2 avisos · 128 informações**
 
 ## Avisos
 
-- `-` **snapshot-old** — snapshot do poe.ninja tem 42 dias
+- `-` **detail-old** — DPS, EHP e uso por skill são de Forbidden Rites (2026-11-16); a liga atual é Conquerors of Wraeclast
 - `aldur` **orphan-folder** — pasta 'aldur' tem index.html mas não está no registro
 
 ## Informações

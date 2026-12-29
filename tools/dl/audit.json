@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "errors": 0,
  "warnings": 2,
  "info": 128,
@@ -7,8 +7,8 @@
   {
    "level": "W",
    "build": "-",
-   "code": "snapshot-old",
-   "msg": "snapshot do poe.ninja tem 42 dias"
+   "code": "detail-old",
+   "msg": "DPS, EHP e uso por skill são de Forbidden Rites (2026-11-16); a liga atual é Conquerors of Wraeclast"
   },
   {
    "level": "W",

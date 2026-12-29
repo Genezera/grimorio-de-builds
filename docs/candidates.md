@@ -1,5 +1,7 @@
 # Candidatas a novas builds — Forbidden Rites (2026-11-16)
 
+> **Dados da liga anterior.** A liga atual é Conquerors of Wraeclast; o poe.ninja não abre mais o detalhe por skill para programas, então estes números são de Forbidden Rites (2026-11-16).
+
 Combinações ascendência + skill **fora do meta**, com DPS e EHP altos entre os personagens do topo e **sem guia neste site**. Números do poe.ninja; a decisão de escrever o guia (e o teste de "dá para seguir") é o passo seguinte.
 
 | # | Ascendência | Skill | Uso na asc. | DPS mediano (top) | EHP mediano (top) | Pct DPS | Pct EHP | Nota |
