@@ -3,10 +3,12 @@ O GitHub Pages não deixa configurar cabeçalhos HTTP, então a política de seg
   - CSP (sem terceiros: fontes e scripts são do próprio site), referrer, base-uri/form-action/object-src travados
   - canonical + hreflang absolutos (o Lighthouse rejeita hreflang relativo)
   - Google Fonts -> shared/fonts.css (fontes próprias, ver selfhost_fonts.py)
+  - avisos de revisão e da GGG (notices.py)
   - links para a pasta (…/silverfist/) em vez de …/silverfist/index.html
   - página inicial: ícones em base64 (200 KB de HTML) viram arquivos em shared/ico/, imagens abaixo da dobra ficam lazy
 Uso: python tools/harden.py   (os scripts de build chamam run() no fim)"""
 import hashlib, re, base64
+import notices
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -111,6 +113,9 @@ def harden(p):
     if not d:
         h = extract_icons(h)
         h = lazy_cards(h)
+    if 'shared/notice.css' not in h:
+        h = h.replace('</head>', '<link rel="stylesheet" href="%sshared/notice.css?v=00000000">\n</head>' % up, 1)
+    h = notices.apply(h, d, en)
     h = clean_hrefs(h)
     h = FAINT.sub(_faint, h)
     h = re.sub(r'(shared/([\w.-]+))\?v=[0-9a-f]{8}', versioned, h)   # ?v= sempre em dia com o conteúdo do arquivo (cache de 10 min do GitHub Pages)

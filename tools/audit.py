@@ -8,7 +8,8 @@ import json, os, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.join(HERE, "..")
 sys.path.insert(0, os.path.join(HERE, "kit"))
-import common, ninja  # noqa: E402
+sys.path.insert(0, HERE)
+import common, ninja, notices, release  # noqa: E402
 
 REG = os.path.join(HERE, "dl", "registry.json")
 MAX_SNAPSHOT_DAYS = 14                                      # acima disso o ciclo reprova: não se publica como atual um dado velho
@@ -121,6 +122,7 @@ def check_tree(bid, B):
     if not os.path.exists(p):
         add("W", bid, "tree-missing", "sem assets.json (rode kassets)"); return
     A = json.load(open(p, encoding="utf-8"))
+    ninja.use(bid); _NOTABLES.clear()                                         # a árvore do patch em que o guia foi revisado
     start = getattr(B, "START", None) or ninja.CLASS_START.get(getattr(B, "CLASS", ""))
     order = A.get("order", {})
     prev_n = 0
@@ -275,6 +277,24 @@ def check_pages(entry):
             if not os.path.exists(os.path.normpath(os.path.join(REPO, folder, m))): add("E", bid, "asset-missing", f"{folder}/{f}: {m} não existe")
 
 
+def check_notices():
+    """Toda página publicada diz que não é oficial, e nenhum guia ou liga de outro patch aparece sem aviso."""
+    import harden
+    cur, checked = release.current(), 0
+    for p in harden.pages():
+        t, bid = p.read_text(encoding="utf-8"), p.parent.name if p.parent != harden.ROOT else ""
+        name, checked = p.relative_to(harden.ROOT).as_posix(), checked + 1
+        if notices.GGG not in t: add("E", bid or "landing", "ggg-notice", f"{name}: falta a frase da GGG")
+        if bid and bid not in release.reviews(): add("E", bid, "review-missing", f"{name}: página sem patch de revisão em reviews.json")
+        elif bid:
+            if notices.status(bid, p.name == "en.html") not in t: add("E", bid, "review-notice", f"{name}: aviso de revisão ausente ou antigo (rode harden.py)")
+        elif cur["league"].upper() not in t or cur["patch"] not in t: add("E", "landing", "league-old", f"{name}: não mostra {cur['league']} {cur['patch']}")
+    if checked < 2 * len(release.reviews()) + 2: add("E", "-", "pages", f"só {checked} páginas publicadas foram encontradas")
+    for bid, r in release.reviews().items():
+        if r.get("kind") != "league" and release.outdated(r["patch"]): add("W", bid, "review-old", f"revisado para o {r['patch']} em {release.br(r['date'])}; o jogo está no {cur['patch']}")
+    if cur["price_league"] != cur["league"]: add("W", "-", "prices-old", f"preços de {cur['price_league']}; a liga atual é {cur['league']} (rode sync_game.py --prices)")
+
+
 def check_registry(reg):
     snap = reg.get("snapshot")
     if not snap: add("E", "-", "snapshot", "sem snapshot do poe.ninja (rode ninja_meta.py)")
@@ -288,13 +308,14 @@ def check_registry(reg):
         if e["meta"] == "sem dados": add("I", e["key"], "meta", "sem dados do poe.ninja para a skill principal")
     folders = {e["folder"] for e in reg["builds"]}
     for d in sorted(os.listdir(REPO)):
-        if os.path.exists(os.path.join(REPO, d, "index.html")) and d not in folders and d not in ("rites", "docs", "planilha", "shared", "tools"):
+        if os.path.exists(os.path.join(REPO, d, "index.html")) and d not in folders and d not in release.reviews() and d not in ("docs", "planilha", "shared", "tools"):
             add("W", d, "orphan-folder", f"pasta '{d}' tem index.html mas não está no registro")
 
 
 def main():
     reg = json.load(open(REG, encoding="utf-8"))
     check_registry(reg)
+    check_notices()
     for e in reg["builds"]:
         bid = e["folder"]
         if e.get("kit"):
