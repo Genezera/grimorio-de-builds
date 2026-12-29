@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "errors": 0,
- "warnings": 2,
+ "warnings": 14,
  "info": 128,
  "issues": [
   {
@@ -12,9 +12,81 @@
   },
   {
    "level": "W",
-   "build": "aldur",
-   "code": "orphan-folder",
-   "msg": "pasta 'aldur' tem index.html mas não está no registro"
+   "build": "silverfist",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 15/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "oracle",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 16/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "tactician",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "infernalist",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "acolyte",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "pathfinder",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 22/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "smith",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "martial",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "shaman",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "legionnaire",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 19/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "whirling",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 19/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "twister",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 22/09/2026; o jogo está no 1.0.1"
+  },
+  {
+   "level": "W",
+   "build": "hyperspeed",
+   "code": "review-old",
+   "msg": "revisado para o 0.5.5 em 20/09/2026; o jogo está no 1.0.1"
   },
   {
    "level": "I",

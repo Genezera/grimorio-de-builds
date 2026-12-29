@@ -1,11 +1,23 @@
 # Auditoria das builds — 2026-12-29
 
-**0 erros · 2 avisos · 128 informações**
+**0 erros · 14 avisos · 128 informações**
 
 ## Avisos
 
 - `-` **detail-old** — DPS, EHP e uso por skill são de Forbidden Rites (2026-11-16); a liga atual é Conquerors of Wraeclast
-- `aldur` **orphan-folder** — pasta 'aldur' tem index.html mas não está no registro
+- `silverfist` **review-old** — revisado para o 0.5.5 em 15/09/2026; o jogo está no 1.0.1
+- `oracle` **review-old** — revisado para o 0.5.5 em 16/09/2026; o jogo está no 1.0.1
+- `tactician` **review-old** — revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1
+- `infernalist` **review-old** — revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1
+- `acolyte` **review-old** — revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1
+- `pathfinder` **review-old** — revisado para o 0.5.5 em 22/09/2026; o jogo está no 1.0.1
+- `smith` **review-old** — revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1
+- `martial` **review-old** — revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1
+- `shaman` **review-old** — revisado para o 0.5.5 em 17/09/2026; o jogo está no 1.0.1
+- `legionnaire` **review-old** — revisado para o 0.5.5 em 19/09/2026; o jogo está no 1.0.1
+- `whirling` **review-old** — revisado para o 0.5.5 em 19/09/2026; o jogo está no 1.0.1
+- `twister` **review-old** — revisado para o 0.5.5 em 22/09/2026; o jogo está no 1.0.1
+- `hyperspeed` **review-old** — revisado para o 0.5.5 em 20/09/2026; o jogo está no 1.0.1
 
 ## Informações
 

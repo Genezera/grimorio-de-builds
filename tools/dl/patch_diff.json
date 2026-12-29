@@ -912,6 +912,18 @@
      "Heartstopping": false
     },
     "changed": {
+     "Disorientation": {
+      "name": "Disorientation",
+      "old": [
+       "25% increased Blind duration",
+       "25% increased Damage with Hits against Blinded Enemies"
+      ],
+      "new": [
+       "25% increased Blind Effect",
+       "25% increased Damage with Hits against Blinded Enemies"
+      ],
+      "asc": false
+     },
      "Honed Instincts": {
       "name": "Honed Instincts",
       "old": [
@@ -935,18 +947,6 @@
       "new": [
        "+15% Surpassing chance to Pierce a target",
        "15% increased Projectile Damage"
-      ],
-      "asc": false
-     },
-     "Disorientation": {
-      "name": "Disorientation",
-      "old": [
-       "25% increased Blind duration",
-       "25% increased Damage with Hits against Blinded Enemies"
-      ],
-      "new": [
-       "25% increased Blind Effect",
-       "25% increased Damage with Hits against Blinded Enemies"
       ],
       "asc": false
      },
@@ -1605,18 +1605,6 @@
      "Controlling Magic": false
     },
     "changed": {
-     "Radial Force": {
-      "name": "Radial Force",
-      "old": [
-       "10% increased Area of Effect",
-       "12% increased Immobilisation buildup"
-      ],
-      "new": [
-       "10% increased Area of Effect",
-       "12% increased Immobilisation Buildup"
-      ],
-      "asc": false
-     },
      "Relentless Vindicator": {
       "name": "Relentless Vindicator",
       "old": [
@@ -1628,6 +1616,18 @@
        "15% increased Stun Threshold if you've been Stunned Recently",
        "10% increased Damage",
        "+5 to Strength and Intelligence"
+      ],
+      "asc": false
+     },
+     "Radial Force": {
+      "name": "Radial Force",
+      "old": [
+       "10% increased Area of Effect",
+       "12% increased Immobilisation buildup"
+      ],
+      "new": [
+       "10% increased Area of Effect",
+       "12% increased Immobilisation Buildup"
       ],
       "asc": false
      },
@@ -1701,18 +1701,6 @@
       ],
       "asc": false
      },
-     "Ancestral Reach": {
-      "name": "Tasalio's Torrent",
-      "old": [
-       "25% increased Totem Placement speed",
-       "50% increased Totem Placement range"
-      ],
-      "new": [
-       "50% reduced duration of Chill inflicted on you while you have a Totem",
-       "Gain 10% of Damage as Extra Cold Damage while you have a Totem"
-      ],
-      "asc": false
-     },
      "Unnamed Heartwood": {
       "name": "Unnamed Heartwood",
       "old": [
@@ -1725,6 +1713,18 @@
        "50% increased Cost Efficiency of Skills used by Totems"
       ],
       "asc": true
+     },
+     "Ancestral Reach": {
+      "name": "Tasalio's Torrent",
+      "old": [
+       "25% increased Totem Placement speed",
+       "50% increased Totem Placement range"
+      ],
+      "new": [
+       "50% reduced duration of Chill inflicted on you while you have a Totem",
+       "Gain 10% of Damage as Extra Cold Damage while you have a Totem"
+      ],
+      "asc": false
      },
      "Dampening Shield": {
       "name": "Dampening Shield",
@@ -1753,6 +1753,18 @@
       ],
       "asc": false
      },
+     "Calculated Hunter": {
+      "name": "Calculated Hunter",
+      "old": [
+       "5% reduced Skill Speed",
+       "50% increased Critical Hit Chance"
+      ],
+      "new": [
+       "5% reduced Skill Speed",
+       "50% increased Critical Damage Bonus against Unique Enemies"
+      ],
+      "asc": false
+     },
      "Barbaric Strength": {
       "name": "Barbaric Strength",
       "old": [
@@ -1764,18 +1776,6 @@
        "35% increased Critical Damage Bonus",
        "10% increased Mana Cost of Skills",
        "+15 to Strength"
-      ],
-      "asc": false
-     },
-     "Calculated Hunter": {
-      "name": "Calculated Hunter",
-      "old": [
-       "5% reduced Skill Speed",
-       "50% increased Critical Hit Chance"
-      ],
-      "new": [
-       "5% reduced Skill Speed",
-       "50% increased Critical Damage Bonus against Unique Enemies"
       ],
       "asc": false
      },
@@ -2346,7 +2346,7 @@
       "total": 150,
       "gone": 4,
       "changed": 11,
-      "extra": 25,
+      "extra": 24,
       "stuck": 0
      },
      "max": {
@@ -3347,10 +3347,10 @@
     },
     "gone": {
      "Controlling Magic": false,
-     "Critical Exploit": false,
      "Careful Assassin": false,
-     "Heartstopping": false,
-     "Heartbreaking": false
+     "Critical Exploit": false,
+     "Heartbreaking": false,
+     "Heartstopping": false
     },
     "changed": {
      "Potent Incantation": {
@@ -3404,27 +3404,15 @@
       ],
       "asc": false
      },
-     "Pliable Flesh": {
-      "name": "Pliable Flesh",
+     "Infused Flesh": {
+      "name": "Infused Flesh",
       "old": [
-       "6% of Damage taken Recouped as Life",
-       "25% increased speed of Recoup Effects"
+       "+20 to maximum Life",
+       "8% of Damage taken Recouped as Life"
       ],
       "new": [
-       "8% of Damage taken Recouped as Life",
-       "25% increased speed of Recoup Effects"
-      ],
-      "asc": false
-     },
-     "Critical Overload": {
-      "name": "Critical Overload",
-      "old": [
-       "15% increased Critical Hit Chance for Spells",
-       "15% increased Critical Spell Damage Bonus"
-      ],
-      "new": [
-       "20% increased Critical Spell Damage Bonus",
-       "20% increased Spell Damage if you've dealt a Critical Hit Recently"
+       "+20 to maximum Life",
+       "10% of Damage taken Recouped as Life"
       ],
       "asc": false
      },
@@ -3440,6 +3428,18 @@
       ],
       "asc": false
      },
+     "Pliable Flesh": {
+      "name": "Pliable Flesh",
+      "old": [
+       "6% of Damage taken Recouped as Life",
+       "25% increased speed of Recoup Effects"
+      ],
+      "new": [
+       "8% of Damage taken Recouped as Life",
+       "25% increased speed of Recoup Effects"
+      ],
+      "asc": false
+     },
      "Throatseeker": {
       "name": "Throatseeker",
       "old": [
@@ -3452,15 +3452,27 @@
       ],
       "asc": false
      },
-     "Infused Flesh": {
-      "name": "Infused Flesh",
+     "Critical Overload": {
+      "name": "Critical Overload",
       "old": [
-       "+20 to maximum Life",
-       "8% of Damage taken Recouped as Life"
+       "15% increased Critical Hit Chance for Spells",
+       "15% increased Critical Spell Damage Bonus"
       ],
       "new": [
-       "+20 to maximum Life",
-       "10% of Damage taken Recouped as Life"
+       "20% increased Critical Spell Damage Bonus",
+       "20% increased Spell Damage if you've dealt a Critical Hit Recently"
+      ],
+      "asc": false
+     },
+     "Sudden Escalation": {
+      "name": "Sudden Escalation",
+      "old": [
+       "16% increased Critical Hit Chance for Spells",
+       "8% increased Cast Speed if you've dealt a Critical Hit Recently"
+      ],
+      "new": [
+       "8% increased Cast Speed if you've dealt a Critical Hit Recently",
+       "25% increased Spell Damage if you've dealt a Critical Hit Recently"
       ],
       "asc": false
      },
@@ -3478,18 +3490,6 @@
       ],
       "asc": true
      },
-     "Sudden Escalation": {
-      "name": "Sudden Escalation",
-      "old": [
-       "16% increased Critical Hit Chance for Spells",
-       "8% increased Cast Speed if you've dealt a Critical Hit Recently"
-      ],
-      "new": [
-       "8% increased Cast Speed if you've dealt a Critical Hit Recently",
-       "25% increased Spell Damage if you've dealt a Critical Hit Recently"
-      ],
-      "asc": false
-     },
      "Blessing of the Moon": {
       "name": "Blessing of the Moon",
       "old": [
@@ -3499,44 +3499,6 @@
        "8% increased Skill Effect Duration per Enemy you've Frozen in the past 8 seconds, up to 40%"
       ],
       "asc": false
-     },
-     "Deadly Force": {
-      "name": "Silent Steps",
-      "old": [
-       "15% increased Damage if you've dealt a Critical Hit in the past 8 seconds",
-       "15% increased Critical Hit Chance"
-      ],
-      "new": [
-       "40% increased Critical Damage Bonus with Ambushing Skills",
-       "8% increased Movement Speed while in Stealth"
-      ],
-      "asc": false
-     },
-     "Altered Flesh": {
-      "name": "Altered Flesh",
-      "old": [
-       "20% of Physical Damage taken as Chaos Damage",
-       "20% of Lightning Damage taken as Fire Damage",
-       "20% of Cold Damage taken as Fire Damage"
-      ],
-      "new": [
-       "15% of Physical Damage taken as Fire Damage",
-       "20% of Lightning Damage taken as Fire Damage",
-       "20% of Cold Damage taken as Fire Damage"
-      ],
-      "asc": true
-     },
-     "Grinning Immolation": {
-      "name": "Pyromantic Pact",
-      "old": [
-       "Become Ignited when you deal a Critical Hit, taking 15% of your maximum Life and Energy Shield as Fire Damage per second",
-       "50% more Critical Damage Bonus"
-      ],
-      "new": [
-       "Gain 5% of Damage as Extra Fire Damage",
-       "Grants Skill: Pyromantic Pact"
-      ],
-      "asc": true
      },
      "Pain Attunement": {
       "name": "Pain Attunement",
@@ -3562,17 +3524,31 @@
       ],
       "asc": true
      },
-     "True Strike": {
-      "name": "Finish the Job",
+     "Grinning Immolation": {
+      "name": "Pyromantic Pact",
       "old": [
-       "+10 to Dexterity",
-       "20% increased Critical Hit Chance"
+       "Become Ignited when you deal a Critical Hit, taking 15% of your maximum Life and Energy Shield as Fire Damage per second",
+       "50% more Critical Damage Bonus"
       ],
       "new": [
-       "25% increased Critical Damage Bonus against High Alert Enemies",
-       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
+       "Gain 5% of Damage as Extra Fire Damage",
+       "Grants Skill: Pyromantic Pact"
       ],
-      "asc": false
+      "asc": true
+     },
+     "Altered Flesh": {
+      "name": "Altered Flesh",
+      "old": [
+       "20% of Physical Damage taken as Chaos Damage",
+       "20% of Lightning Damage taken as Fire Damage",
+       "20% of Cold Damage taken as Fire Damage"
+      ],
+      "new": [
+       "15% of Physical Damage taken as Fire Damage",
+       "20% of Lightning Damage taken as Fire Damage",
+       "20% of Cold Damage taken as Fire Damage"
+      ],
+      "asc": true
      },
      "For the Jugular": {
       "name": "Oath of the Brotherhood",
@@ -3586,6 +3562,30 @@
       ],
       "asc": false
      },
+     "Deadly Force": {
+      "name": "Silent Steps",
+      "old": [
+       "15% increased Damage if you've dealt a Critical Hit in the past 8 seconds",
+       "15% increased Critical Hit Chance"
+      ],
+      "new": [
+       "40% increased Critical Damage Bonus with Ambushing Skills",
+       "8% increased Movement Speed while in Stealth"
+      ],
+      "asc": false
+     },
+     "True Strike": {
+      "name": "Finish the Job",
+      "old": [
+       "+10 to Dexterity",
+       "20% increased Critical Hit Chance"
+      ],
+      "new": [
+       "25% increased Critical Damage Bonus against High Alert Enemies",
+       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
+      ],
+      "asc": false
+     },
      "The Power Within": {
       "name": "The Power Within",
       "old": [
@@ -3594,6 +3594,28 @@
       ],
       "new": [
        "40% increased Critical Damage Bonus if you've gained a Power Charge Recently"
+      ],
+      "asc": false
+     },
+     "Acceleration": {
+      "name": "Acceleration",
+      "old": [
+       "3% increased Movement Speed",
+       "10% increased Skill Speed"
+      ],
+      "new": [
+       "3% increased Movement Speed",
+       "6% increased Skill Speed"
+      ],
+      "asc": false
+     },
+     "Overflowing Power": {
+      "name": "Overflowing Power",
+      "old": [
+       "+2 to Maximum Power Charges"
+      ],
+      "new": [
+       "+1 to Maximum Power Charges"
       ],
       "asc": false
      },
@@ -3628,28 +3650,6 @@
       ],
       "new": [
        "40% increased Damage against Dazed Enemies"
-      ],
-      "asc": false
-     },
-     "Acceleration": {
-      "name": "Acceleration",
-      "old": [
-       "3% increased Movement Speed",
-       "10% increased Skill Speed"
-      ],
-      "new": [
-       "3% increased Movement Speed",
-       "6% increased Skill Speed"
-      ],
-      "asc": false
-     },
-     "Overflowing Power": {
-      "name": "Overflowing Power",
-      "old": [
-       "+2 to Maximum Power Charges"
-      ],
-      "new": [
-       "+1 to Maximum Power Charges"
       ],
       "asc": false
      }
@@ -4529,14 +4529,17 @@
       ],
       "asc": false
      },
-     "Lucid Dreaming": {
-      "name": "Lucid Dreaming",
-      "old": [],
-      "new": [
-       "Remnants you create have 50% increased effect",
-       "Remnants can be collected from 50% further away"
+     "Concussive Attack": {
+      "name": "Concussive Attack",
+      "old": [
+       "25% increased Attack Damage",
+       "5% chance to Daze on Hit"
       ],
-      "asc": true
+      "new": [
+       "15% increased Stun Buildup",
+       "25% increased Attack Damage"
+      ],
+      "asc": false
      },
      "Leeching Toxins": {
       "name": "Leeching Toxins",
@@ -4562,17 +4565,14 @@
       ],
       "asc": false
      },
-     "Concussive Attack": {
-      "name": "Concussive Attack",
-      "old": [
-       "25% increased Attack Damage",
-       "5% chance to Daze on Hit"
-      ],
+     "Lucid Dreaming": {
+      "name": "Lucid Dreaming",
+      "old": [],
       "new": [
-       "15% increased Stun Buildup",
-       "25% increased Attack Damage"
+       "Remnants you create have 50% increased effect",
+       "Remnants can be collected from 50% further away"
       ],
-      "asc": false
+      "asc": true
      },
      "Chayula's Gift": {
       "name": "Chayula's Gift",
@@ -5538,18 +5538,6 @@
      "Unstable Bond": false
     },
     "changed": {
-     "Clean Shot": {
-      "name": "Clean Shot",
-      "old": [
-       "15% chance to Pierce an Enemy",
-       "15% increased Projectile Damage"
-      ],
-      "new": [
-       "+15% Surpassing chance to Pierce a target",
-       "15% increased Projectile Damage"
-      ],
-      "asc": false
-     },
      "Honed Instincts": {
       "name": "Honed Instincts",
       "old": [
@@ -5564,15 +5552,15 @@
       ],
       "asc": false
      },
-     "Leeching Toxins": {
-      "name": "Leeching Toxins",
+     "Clean Shot": {
+      "name": "Clean Shot",
       "old": [
-       "30% increased Magnitude of Poison you inflict",
-       "Recover 2% of maximum Life on Killing a Poisoned Enemy"
+       "15% chance to Pierce an Enemy",
+       "15% increased Projectile Damage"
       ],
       "new": [
-       "30% increased Magnitude of Poison you inflict",
-       "Recover 3% of maximum Life on Killing a Poisoned Enemy"
+       "+15% Surpassing chance to Pierce a target",
+       "15% increased Projectile Damage"
       ],
       "asc": false
      },
@@ -5586,6 +5574,18 @@
        "10% increased Stun Buildup",
        "20% increased Attack Damage",
        "10% increased Blind Effect"
+      ],
+      "asc": false
+     },
+     "Leeching Toxins": {
+      "name": "Leeching Toxins",
+      "old": [
+       "30% increased Magnitude of Poison you inflict",
+       "Recover 2% of maximum Life on Killing a Poisoned Enemy"
+      ],
+      "new": [
+       "30% increased Magnitude of Poison you inflict",
+       "Recover 3% of maximum Life on Killing a Poisoned Enemy"
       ],
       "asc": false
      },
@@ -5641,16 +5641,27 @@
       ],
       "asc": false
      },
-     "Hale Traveller": {
-      "name": "Hale Traveller",
+     "Staunching": {
+      "name": "Staunching",
       "old": [
-       "20% increased Life Recovery from Flasks",
-       "Life Flasks gain 0.1 charges per Second"
+       "Life Flasks gain 0.1 charges per Second",
+       "+10 to Strength"
       ],
       "new": [
-       "20% increased Evasion Rating if you've used a Life Flask in the past 8 seconds",
        "Life Flasks gain 0.25 charges per Second",
-       "25% increased Life Flask Charges gained"
+       "+10 to Strength"
+      ],
+      "asc": false
+     },
+     "Combat Alchemy": {
+      "name": "Combat Alchemy",
+      "old": [
+       "10% chance for Flasks you use to not consume Charges",
+       "20% increased Life and Mana Recovery from Flasks"
+      ],
+      "new": [
+       "10% chance for Flasks you use to not consume Charges",
+       "30% increased Life and Mana Recovery from Flasks"
       ],
       "asc": false
      },
@@ -5670,27 +5681,29 @@
       ],
       "asc": false
      },
-     "Combat Alchemy": {
-      "name": "Combat Alchemy",
+     "Hale Traveller": {
+      "name": "Hale Traveller",
       "old": [
-       "10% chance for Flasks you use to not consume Charges",
-       "20% increased Life and Mana Recovery from Flasks"
+       "20% increased Life Recovery from Flasks",
+       "Life Flasks gain 0.1 charges per Second"
       ],
       "new": [
-       "10% chance for Flasks you use to not consume Charges",
-       "30% increased Life and Mana Recovery from Flasks"
+       "20% increased Evasion Rating if you've used a Life Flask in the past 8 seconds",
+       "Life Flasks gain 0.25 charges per Second",
+       "25% increased Life Flask Charges gained"
       ],
       "asc": false
      },
-     "Staunching": {
-      "name": "Staunching",
+     "Seeing Stars": {
+      "name": "Seeing Stars",
       "old": [
-       "Life Flasks gain 0.1 charges per Second",
-       "+10 to Strength"
+       "10% chance to Daze on Hit",
+       "25% increased Daze Duration"
       ],
       "new": [
-       "Life Flasks gain 0.25 charges per Second",
-       "+10 to Strength"
+       "20% increased Stun Buildup",
+       "20% increased Daze Duration",
+       "20% increased Magnitude of Daze"
       ],
       "asc": false
      },
@@ -5715,19 +5728,6 @@
        "60% of Evasion Rating also grants Elemental Damage reduction"
       ],
       "asc": true
-     },
-     "Seeing Stars": {
-      "name": "Seeing Stars",
-      "old": [
-       "10% chance to Daze on Hit",
-       "25% increased Daze Duration"
-      ],
-      "new": [
-       "20% increased Stun Buildup",
-       "20% increased Daze Duration",
-       "20% increased Magnitude of Daze"
-      ],
-      "asc": false
      }
     }
    },
@@ -6366,19 +6366,6 @@
       ],
       "asc": false
      },
-     "Overwhelming Strike": {
-      "name": "Overwhelming Strike",
-      "old": [
-       "15% increased Critical Hit Chance for Attacks",
-       "20% increased Critical Damage Bonus for Attack Damage",
-       "20% more Stun Buildup with Critical Hits"
-      ],
-      "new": [
-       "25% increased Critical Damage Bonus for Attack Damage",
-       "30% more Stun Buildup with Critical Hits"
-      ],
-      "asc": false
-     },
      "Barbaric Strength": {
       "name": "Barbaric Strength",
       "old": [
@@ -6390,6 +6377,19 @@
        "35% increased Critical Damage Bonus",
        "10% increased Mana Cost of Skills",
        "+15 to Strength"
+      ],
+      "asc": false
+     },
+     "Overwhelming Strike": {
+      "name": "Overwhelming Strike",
+      "old": [
+       "15% increased Critical Hit Chance for Attacks",
+       "20% increased Critical Damage Bonus for Attack Damage",
+       "20% more Stun Buildup with Critical Hits"
+      ],
+      "new": [
+       "25% increased Critical Damage Bonus for Attack Damage",
+       "30% more Stun Buildup with Critical Hits"
       ],
       "asc": false
      },
@@ -7213,21 +7213,21 @@
       "total": 37,
       "gone": 0,
       "changed": 6,
-      "extra": 11,
+      "extra": 12,
       "stuck": 0
      },
      "a3": {
       "total": 52,
       "gone": 0,
       "changed": 7,
-      "extra": 11,
+      "extra": 12,
       "stuck": 0
      },
      "a4": {
       "total": 77,
       "gone": 0,
       "changed": 7,
-      "extra": 11,
+      "extra": 12,
       "stuck": 0
      },
      "swap": {
@@ -7267,9 +7267,9 @@
      }
     },
     "gone": {
-     "Struck Through": false,
+     "Heartbreaking": false,
      "Heartstopping": false,
-     "Heartbreaking": false
+     "Struck Through": false
     },
     "changed": {
      "Flow Like Water": {
@@ -7333,51 +7333,6 @@
       ],
       "asc": false
      },
-     "Deadly Force": {
-      "name": "Silent Steps",
-      "old": [
-       "15% increased Damage if you've dealt a Critical Hit in the past 8 seconds",
-       "15% increased Critical Hit Chance"
-      ],
-      "new": [
-       "40% increased Critical Damage Bonus with Ambushing Skills",
-       "8% increased Movement Speed while in Stealth"
-      ],
-      "asc": false
-     },
-     "Dizzying Hits": {
-      "name": "Dizzying Hits",
-      "old": [
-       "10% chance to Daze on Hit",
-       "25% increased Critical Hit Chance against Dazed Enemies"
-      ],
-      "new": [
-       "35% increased Daze Duration",
-       "35% increased Magnitude of Daze"
-      ],
-      "asc": false
-     },
-     "Stupefy": {
-      "name": "Stupefy",
-      "old": [
-       "10% chance to Daze on Hit",
-       "30% increased Damage against Dazed Enemies"
-      ],
-      "new": [
-       "40% increased Damage against Dazed Enemies"
-      ],
-      "asc": false
-     },
-     "Stimulants": {
-      "name": "Stimulants",
-      "old": [
-       "16% increased Attack Speed during any Flask Effect"
-      ],
-      "new": [
-       "10% increased Attack Speed if you've used a Flask in the past 8 seconds"
-      ],
-      "asc": false
-     },
      "Stand and Deliver": {
       "name": "Stand and Deliver",
       "old": [
@@ -7387,18 +7342,6 @@
       "new": [
        "Projectiles have 25% increased Critical Damage Bonus against Enemies within 2m",
        "Projectiles deal 25% increased Damage with Hits against Enemies within 2m"
-      ],
-      "asc": false
-     },
-     "Throatseeker": {
-      "name": "Throatseeker",
-      "old": [
-       "60% increased Critical Damage Bonus",
-       "20% reduced Critical Hit Chance"
-      ],
-      "new": [
-       "50% increased Critical Damage Bonus",
-       "20% reduced Critical Hit Chance"
       ],
       "asc": false
      },
@@ -7414,15 +7357,35 @@
       ],
       "asc": false
      },
-     "True Strike": {
-      "name": "Finish the Job",
+     "Overflowing Power": {
+      "name": "Overflowing Power",
       "old": [
-       "+10 to Dexterity",
-       "20% increased Critical Hit Chance"
+       "+2 to Maximum Power Charges"
       ],
       "new": [
-       "25% increased Critical Damage Bonus against High Alert Enemies",
-       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
+       "+1 to Maximum Power Charges"
+      ],
+      "asc": false
+     },
+     "Dizzying Hits": {
+      "name": "Dizzying Hits",
+      "old": [
+       "10% chance to Daze on Hit",
+       "25% increased Critical Hit Chance against Dazed Enemies"
+      ],
+      "new": [
+       "35% increased Daze Duration",
+       "35% increased Magnitude of Daze"
+      ],
+      "asc": false
+     },
+     "Stimulants": {
+      "name": "Stimulants",
+      "old": [
+       "16% increased Attack Speed during any Flask Effect"
+      ],
+      "new": [
+       "10% increased Attack Speed if you've used a Flask in the past 8 seconds"
       ],
       "asc": false
      },
@@ -7438,13 +7401,50 @@
       ],
       "asc": false
      },
-     "Overflowing Power": {
-      "name": "Overflowing Power",
+     "Deadly Force": {
+      "name": "Silent Steps",
       "old": [
-       "+2 to Maximum Power Charges"
+       "15% increased Damage if you've dealt a Critical Hit in the past 8 seconds",
+       "15% increased Critical Hit Chance"
       ],
       "new": [
-       "+1 to Maximum Power Charges"
+       "40% increased Critical Damage Bonus with Ambushing Skills",
+       "8% increased Movement Speed while in Stealth"
+      ],
+      "asc": false
+     },
+     "Stupefy": {
+      "name": "Stupefy",
+      "old": [
+       "10% chance to Daze on Hit",
+       "30% increased Damage against Dazed Enemies"
+      ],
+      "new": [
+       "40% increased Damage against Dazed Enemies"
+      ],
+      "asc": false
+     },
+     "Throatseeker": {
+      "name": "Throatseeker",
+      "old": [
+       "60% increased Critical Damage Bonus",
+       "20% reduced Critical Hit Chance"
+      ],
+      "new": [
+       "50% increased Critical Damage Bonus",
+       "20% reduced Critical Hit Chance"
+      ],
+      "asc": false
+     },
+     "True Strike": {
+      "name": "Finish the Job",
+      "old": [
+       "+10 to Dexterity",
+       "20% increased Critical Hit Chance"
+      ],
+      "new": [
+       "25% increased Critical Damage Bonus against High Alert Enemies",
+       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
       ],
       "asc": false
      },
@@ -7986,18 +7986,6 @@
     },
     "gone": {},
     "changed": {
-     "Cruel Fate": {
-      "name": "Cruel Fate",
-      "old": [
-       "20% increased Critical Damage Bonus",
-       "20% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits"
-      ],
-      "new": [
-       "30% increased Critical Damage Bonus",
-       "20% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits"
-      ],
-      "asc": false
-     },
      "Relentless Vindicator": {
       "name": "Relentless Vindicator",
       "old": [
@@ -8009,6 +7997,18 @@
        "15% increased Stun Threshold if you've been Stunned Recently",
        "10% increased Damage",
        "+5 to Strength and Intelligence"
+      ],
+      "asc": false
+     },
+     "Cruel Fate": {
+      "name": "Cruel Fate",
+      "old": [
+       "20% increased Critical Damage Bonus",
+       "20% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits"
+      ],
+      "new": [
+       "30% increased Critical Damage Bonus",
+       "20% increased Magnitude of Non-Damaging Ailments you inflict with Critical Hits"
       ],
       "asc": false
      },
@@ -8408,25 +8408,13 @@
      }
     },
     "gone": {
-     "Critical Exploit": false,
-     "Struck Through": false,
      "Heartbreaking": false,
      "Heartstopping": false,
-     "Careful Assassin": false
+     "Struck Through": false,
+     "Careful Assassin": false,
+     "Critical Exploit": false
     },
     "changed": {
-     "Cruel Methods": {
-      "name": "Cruel Methods",
-      "old": [
-       "Break 40% increased Armour",
-       "25% increased Physical Damage"
-      ],
-      "new": [
-       "Break 40% increased Armour",
-       "15% increased Physical Damage"
-      ],
-      "asc": false
-     },
      "Overwhelm": {
       "name": "Overwhelm",
       "old": [
@@ -8440,6 +8428,18 @@
       ],
       "asc": false
      },
+     "Cruel Methods": {
+      "name": "Cruel Methods",
+      "old": [
+       "Break 40% increased Armour",
+       "25% increased Physical Damage"
+      ],
+      "new": [
+       "Break 40% increased Armour",
+       "15% increased Physical Damage"
+      ],
+      "asc": false
+     },
      "Finishing Blows": {
       "name": "Press the Advantage",
       "old": [
@@ -8448,17 +8448,6 @@
       ],
       "new": [
        "20% increased Area of Effect if you've Stunned an Enemy with a Two Handed Melee Weapon Recently"
-      ],
-      "asc": false
-     },
-     "The Power Within": {
-      "name": "The Power Within",
-      "old": [
-       "20% increased Critical Damage Bonus if you've gained a Power Charge Recently",
-       "+1 to Maximum Power Charges"
-      ],
-      "new": [
-       "40% increased Critical Damage Bonus if you've gained a Power Charge Recently"
       ],
       "asc": false
      },
@@ -8476,6 +8465,17 @@
       ],
       "asc": false
      },
+     "The Power Within": {
+      "name": "The Power Within",
+      "old": [
+       "20% increased Critical Damage Bonus if you've gained a Power Charge Recently",
+       "+1 to Maximum Power Charges"
+      ],
+      "new": [
+       "40% increased Critical Damage Bonus if you've gained a Power Charge Recently"
+      ],
+      "asc": false
+     },
      "Moment of Truth": {
       "name": "Moment of Truth",
       "old": [
@@ -8484,18 +8484,6 @@
       ],
       "new": [
        "40% increased Critical Damage Bonus if you haven't dealt a Critical Hit Recently"
-      ],
-      "asc": false
-     },
-     "Deadly Force": {
-      "name": "Silent Steps",
-      "old": [
-       "15% increased Damage if you've dealt a Critical Hit in the past 8 seconds",
-       "15% increased Critical Hit Chance"
-      ],
-      "new": [
-       "40% increased Critical Damage Bonus with Ambushing Skills",
-       "8% increased Movement Speed while in Stealth"
       ],
       "asc": false
      },
@@ -8521,18 +8509,6 @@
       ],
       "asc": false
      },
-     "Throatseeker": {
-      "name": "Throatseeker",
-      "old": [
-       "60% increased Critical Damage Bonus",
-       "20% reduced Critical Hit Chance"
-      ],
-      "new": [
-       "50% increased Critical Damage Bonus",
-       "20% reduced Critical Hit Chance"
-      ],
-      "asc": false
-     },
      "Acceleration": {
       "name": "Acceleration",
       "old": [
@@ -8542,30 +8518,6 @@
       "new": [
        "3% increased Movement Speed",
        "6% increased Skill Speed"
-      ],
-      "asc": false
-     },
-     "True Strike": {
-      "name": "Finish the Job",
-      "old": [
-       "+10 to Dexterity",
-       "20% increased Critical Hit Chance"
-      ],
-      "new": [
-       "25% increased Critical Damage Bonus against High Alert Enemies",
-       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
-      ],
-      "asc": false
-     },
-     "For the Jugular": {
-      "name": "Oath of the Brotherhood",
-      "old": [
-       "25% increased Critical Damage Bonus",
-       "+10 to Intelligence"
-      ],
-      "new": [
-       "Collect all Remnants in your Presence when Stealth breaks",
-       "Remnants you create have 20% increased effect"
       ],
       "asc": false
      },
@@ -8588,6 +8540,54 @@
       "new": [
        "8% increased Skill Speed",
        "+5 to Dexterity and Intelligence"
+      ],
+      "asc": false
+     },
+     "For the Jugular": {
+      "name": "Oath of the Brotherhood",
+      "old": [
+       "25% increased Critical Damage Bonus",
+       "+10 to Intelligence"
+      ],
+      "new": [
+       "Collect all Remnants in your Presence when Stealth breaks",
+       "Remnants you create have 20% increased effect"
+      ],
+      "asc": false
+     },
+     "Deadly Force": {
+      "name": "Silent Steps",
+      "old": [
+       "15% increased Damage if you've dealt a Critical Hit in the past 8 seconds",
+       "15% increased Critical Hit Chance"
+      ],
+      "new": [
+       "40% increased Critical Damage Bonus with Ambushing Skills",
+       "8% increased Movement Speed while in Stealth"
+      ],
+      "asc": false
+     },
+     "Throatseeker": {
+      "name": "Throatseeker",
+      "old": [
+       "60% increased Critical Damage Bonus",
+       "20% reduced Critical Hit Chance"
+      ],
+      "new": [
+       "50% increased Critical Damage Bonus",
+       "20% reduced Critical Hit Chance"
+      ],
+      "asc": false
+     },
+     "True Strike": {
+      "name": "Finish the Job",
+      "old": [
+       "+10 to Dexterity",
+       "20% increased Critical Hit Chance"
+      ],
+      "new": [
+       "25% increased Critical Damage Bonus against High Alert Enemies",
+       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
       ],
       "asc": false
      },
@@ -9068,7 +9068,7 @@
       "total": 63,
       "gone": 0,
       "changed": 10,
-      "extra": 10,
+      "extra": 9,
       "stuck": 0
      },
      "a4": {
@@ -9123,15 +9123,16 @@
       ],
       "asc": false
      },
-     "Clean Shot": {
-      "name": "Clean Shot",
+     "Overwhelm": {
+      "name": "Overwhelm",
       "old": [
-       "15% chance to Pierce an Enemy",
-       "15% increased Projectile Damage"
+       "5% reduced Attack Speed",
+       "20% increased Stun Buildup",
+       "40% increased Damage with Two Handed Weapons"
       ],
       "new": [
-       "+15% Surpassing chance to Pierce a target",
-       "15% increased Projectile Damage"
+       "15% increased Stun Buildup",
+       "25% increased Damage with Two Handed Weapons"
       ],
       "asc": false
      },
@@ -9149,26 +9150,15 @@
       ],
       "asc": false
      },
-     "Overwhelm": {
-      "name": "Overwhelm",
+     "Clean Shot": {
+      "name": "Clean Shot",
       "old": [
-       "5% reduced Attack Speed",
-       "20% increased Stun Buildup",
-       "40% increased Damage with Two Handed Weapons"
+       "15% chance to Pierce an Enemy",
+       "15% increased Projectile Damage"
       ],
       "new": [
-       "15% increased Stun Buildup",
-       "25% increased Damage with Two Handed Weapons"
-      ],
-      "asc": false
-     },
-     "Rapid Reload": {
-      "name": "Rapid Reload",
-      "old": [
-       "40% increased Crossbow Reload Speed"
-      ],
-      "new": [
-       "40% increased Crossbow Reload speed"
+       "+15% Surpassing chance to Pierce a target",
+       "15% increased Projectile Damage"
       ],
       "asc": false
      },
@@ -9182,15 +9172,13 @@
       ],
       "asc": false
      },
-     "Pressure Points": {
-      "name": "Hoarfrost",
+     "Rapid Reload": {
+      "name": "Rapid Reload",
       "old": [
-       "35% increased Stun Buildup",
-       "35% increased Freeze Buildup"
+       "40% increased Crossbow Reload Speed"
       ],
       "new": [
-       "Fragment Skills fire 3 additional Projectiles if no Fragments have been triggered Recently",
-       "Fragment Skills have 25% increased Freeze Buildup"
+       "40% increased Crossbow Reload speed"
       ],
       "asc": false
      },
@@ -9206,15 +9194,15 @@
       ],
       "asc": false
      },
-     "Sand in the Eyes": {
-      "name": "Sand in the Eyes",
+     "Pressure Points": {
+      "name": "Hoarfrost",
       "old": [
-       "10% increased Attack Speed",
-       "15% chance to Blind Enemies on Hit with Attacks"
+       "35% increased Stun Buildup",
+       "35% increased Freeze Buildup"
       ],
       "new": [
-       "9% increased Attack Speed",
-       "Blind you inflict with Hits against Enemies is also applied to You"
+       "Fragment Skills fire 3 additional Projectiles if no Fragments have been triggered Recently",
+       "Fragment Skills have 25% increased Freeze Buildup"
       ],
       "asc": false
      },
@@ -9225,6 +9213,18 @@
       ],
       "new": [
        "10% increased Attack Speed if you've used a Flask in the past 8 seconds"
+      ],
+      "asc": false
+     },
+     "Sand in the Eyes": {
+      "name": "Sand in the Eyes",
+      "old": [
+       "10% increased Attack Speed",
+       "15% chance to Blind Enemies on Hit with Attacks"
+      ],
+      "new": [
+       "9% increased Attack Speed",
+       "Blind you inflict with Hits against Enemies is also applied to You"
       ],
       "asc": false
      },
@@ -9688,10 +9688,10 @@
     },
     "gone": {
      "Dance with Death": false,
-     "Heartstopping": false,
      "Heartbreaking": false,
-     "Instability": false,
-     "Struck Through": false
+     "Heartstopping": false,
+     "Struck Through": false,
+     "Instability": false
     },
     "changed": {
      "Acceleration": {
@@ -9718,27 +9718,26 @@
       ],
       "asc": false
      },
-     "Spellblade": {
-      "name": "Spellblade",
+     "Seeing Stars": {
+      "name": "Seeing Stars",
       "old": [
-       "32% increased Spell Damage while wielding a Melee Weapon",
-       "+10 to Dexterity"
+       "10% chance to Daze on Hit",
+       "25% increased Daze Duration"
       ],
       "new": [
-       "40% increased Spell Damage while wielding a Martial Weapon",
-       "+10 to Dexterity"
+       "20% increased Stun Buildup",
+       "20% increased Daze Duration",
+       "20% increased Magnitude of Daze"
       ],
       "asc": false
      },
-     "Wellspring": {
-      "name": "Wellspring",
+     "Stimulants": {
+      "name": "Stimulants",
       "old": [
-       "30% increased Mana Recovery from Flasks",
-       "8% increased Attack and Cast Speed during Effect of any Mana Flask"
+       "16% increased Attack Speed during any Flask Effect"
       ],
       "new": [
-       "40% increased Mana Recovery from Flasks",
-       "30% of Mana Recovery from Flasks also applies to Life"
+       "10% increased Attack Speed if you've used a Flask in the past 8 seconds"
       ],
       "asc": false
      },
@@ -9754,6 +9753,18 @@
       ],
       "asc": false
      },
+     "Wellspring": {
+      "name": "Wellspring",
+      "old": [
+       "30% increased Mana Recovery from Flasks",
+       "8% increased Attack and Cast Speed during Effect of any Mana Flask"
+      ],
+      "new": [
+       "40% increased Mana Recovery from Flasks",
+       "30% of Mana Recovery from Flasks also applies to Life"
+      ],
+      "asc": false
+     },
      "Fervour": {
       "name": "Fervour",
       "old": [
@@ -9764,36 +9775,15 @@
       ],
       "asc": false
      },
-     "Stupefy": {
-      "name": "Stupefy",
+     "Flow Like Water": {
+      "name": "Flow Like Water",
       "old": [
-       "10% chance to Daze on Hit",
-       "30% increased Damage against Dazed Enemies"
+       "8% increased Attack and Cast Speed",
+       "+5 to Dexterity and Intelligence"
       ],
       "new": [
-       "40% increased Damage against Dazed Enemies"
-      ],
-      "asc": false
-     },
-     "Stimulants": {
-      "name": "Stimulants",
-      "old": [
-       "16% increased Attack Speed during any Flask Effect"
-      ],
-      "new": [
-       "10% increased Attack Speed if you've used a Flask in the past 8 seconds"
-      ],
-      "asc": false
-     },
-     "True Strike": {
-      "name": "Finish the Job",
-      "old": [
-       "+10 to Dexterity",
-       "20% increased Critical Hit Chance"
-      ],
-      "new": [
-       "25% increased Critical Damage Bonus against High Alert Enemies",
-       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
+       "8% increased Skill Speed",
+       "+5 to Dexterity and Intelligence"
       ],
       "asc": false
      },
@@ -9809,6 +9799,29 @@
       ],
       "asc": false
      },
+     "Spellblade": {
+      "name": "Spellblade",
+      "old": [
+       "32% increased Spell Damage while wielding a Melee Weapon",
+       "+10 to Dexterity"
+      ],
+      "new": [
+       "40% increased Spell Damage while wielding a Martial Weapon",
+       "+10 to Dexterity"
+      ],
+      "asc": false
+     },
+     "Stupefy": {
+      "name": "Stupefy",
+      "old": [
+       "10% chance to Daze on Hit",
+       "30% increased Damage against Dazed Enemies"
+      ],
+      "new": [
+       "40% increased Damage against Dazed Enemies"
+      ],
+      "asc": false
+     },
      "Frenetic": {
       "name": "Frenetic",
       "old": [
@@ -9820,28 +9833,15 @@
       ],
       "asc": false
      },
-     "Seeing Stars": {
-      "name": "Seeing Stars",
+     "True Strike": {
+      "name": "Finish the Job",
       "old": [
-       "10% chance to Daze on Hit",
-       "25% increased Daze Duration"
+       "+10 to Dexterity",
+       "20% increased Critical Hit Chance"
       ],
       "new": [
-       "20% increased Stun Buildup",
-       "20% increased Daze Duration",
-       "20% increased Magnitude of Daze"
-      ],
-      "asc": false
-     },
-     "Flow Like Water": {
-      "name": "Flow Like Water",
-      "old": [
-       "8% increased Attack and Cast Speed",
-       "+5 to Dexterity and Intelligence"
-      ],
-      "new": [
-       "8% increased Skill Speed",
-       "+5 to Dexterity and Intelligence"
+       "25% increased Critical Damage Bonus against High Alert Enemies",
+       "25% increased Critical Damage Bonus against Enemies that are on Low Life"
       ],
       "asc": false
      }
@@ -10500,28 +10500,28 @@
       "total": 55,
       "gone": 0,
       "changed": 11,
-      "extra": 8,
+      "extra": 9,
       "stuck": 0
      },
      "a4": {
       "total": 77,
       "gone": 0,
       "changed": 13,
-      "extra": 22,
+      "extra": 23,
       "stuck": 0
      },
      "maps": {
       "total": 95,
       "gone": 0,
       "changed": 19,
-      "extra": 22,
+      "extra": 23,
       "stuck": 0
      },
      "wave": {
       "total": 113,
       "gone": 13,
       "changed": 24,
-      "extra": 23,
+      "extra": 24,
       "stuck": 0
      },
      "endgame": {
@@ -10547,11 +10547,11 @@
      }
     },
     "gone": {
-     "Critical Exploit": false,
-     "Struck Through": false,
-     "Heartstopping": false,
      "Heartbreaking": false,
-     "Careful Assassin": false
+     "Heartstopping": false,
+     "Struck Through": false,
+     "Careful Assassin": false,
+     "Critical Exploit": false
     },
     "changed": {
      "Flow Like Water": {
@@ -10591,13 +10591,16 @@
       ],
       "asc": false
      },
-     "Crashing Wave": {
-      "name": "Crashing Wave",
+     "Dizzying Sweep": {
+      "name": "Dizzying Sweep",
       "old": [
-       "25% increased Damage if you've dealt a Critical Hit in the past 8 seconds"
+       "15% increased Attack Area Damage",
+       "10% increased Area of Effect for Attacks",
+       "5% chance to Daze on Hit"
       ],
       "new": [
-       "35% increased Damage if you've dealt a Critical Hit in the past 8 seconds"
+       "20% increased Attack Area Damage",
+       "10% increased Area of Effect for Attacks"
       ],
       "asc": false
      },
@@ -10612,16 +10615,13 @@
       ],
       "asc": false
      },
-     "Dizzying Sweep": {
-      "name": "Dizzying Sweep",
+     "Crashing Wave": {
+      "name": "Crashing Wave",
       "old": [
-       "15% increased Attack Area Damage",
-       "10% increased Area of Effect for Attacks",
-       "5% chance to Daze on Hit"
+       "25% increased Damage if you've dealt a Critical Hit in the past 8 seconds"
       ],
       "new": [
-       "20% increased Attack Area Damage",
-       "10% increased Area of Effect for Attacks"
+       "35% increased Damage if you've dealt a Critical Hit in the past 8 seconds"
       ],
       "asc": false
      },
@@ -10634,6 +10634,18 @@
       "new": [
        "35% increased Daze Duration",
        "35% increased Magnitude of Daze"
+      ],
+      "asc": false
+     },
+     "Exposed to the Storm": {
+      "name": "Exposed to the Storm",
+      "old": [
+       "Damage Penetrates 18% Lightning Resistance",
+       "15% increased Critical Hit Chance against enemies with Exposure"
+      ],
+      "new": [
+       "Damage Penetrates 18% Lightning Resistance",
+       "20% increased duration of Ailments against enemies with Exposure"
       ],
       "asc": false
      },
@@ -10660,15 +10672,15 @@
       ],
       "asc": false
      },
-     "Exposed to the Storm": {
-      "name": "Exposed to the Storm",
+     "For the Jugular": {
+      "name": "Oath of the Brotherhood",
       "old": [
-       "Damage Penetrates 18% Lightning Resistance",
-       "15% increased Critical Hit Chance against enemies with Exposure"
+       "25% increased Critical Damage Bonus",
+       "+10 to Intelligence"
       ],
       "new": [
-       "Damage Penetrates 18% Lightning Resistance",
-       "20% increased duration of Ailments against enemies with Exposure"
+       "Collect all Remnants in your Presence when Stealth breaks",
+       "Remnants you create have 20% increased effect"
       ],
       "asc": false
      },
@@ -10696,18 +10708,6 @@
       ],
       "asc": false
      },
-     "For the Jugular": {
-      "name": "Oath of the Brotherhood",
-      "old": [
-       "25% increased Critical Damage Bonus",
-       "+10 to Intelligence"
-      ],
-      "new": [
-       "Collect all Remnants in your Presence when Stealth breaks",
-       "Remnants you create have 20% increased effect"
-      ],
-      "asc": false
-     },
      "Martial Artistry": {
       "name": "Martial Artistry",
       "old": [
@@ -10719,30 +10719,6 @@
        "25% increased Accuracy Rating with Quarterstaves",
        "30% increased Critical Damage Bonus with Quarterstaves",
        "+25 to Dexterity"
-      ],
-      "asc": false
-     },
-     "Imbibed Power": {
-      "name": "Imbibed Power",
-      "old": [
-       "6% increased Attack Speed during any Flask Effect",
-       "25% increased Damage during any Flask Effect"
-      ],
-      "new": [
-       "6% increased Attack Speed if you've used a Flask in the past 8 seconds",
-       "25% increased Damage if you've used a Life Flask in the past 8 seconds"
-      ],
-      "asc": false
-     },
-     "Throatseeker": {
-      "name": "Throatseeker",
-      "old": [
-       "60% increased Critical Damage Bonus",
-       "20% reduced Critical Hit Chance"
-      ],
-      "new": [
-       "50% increased Critical Damage Bonus",
-       "20% reduced Critical Hit Chance"
       ],
       "asc": false
      },
@@ -10758,6 +10734,18 @@
       ],
       "asc": false
      },
+     "Imbibed Power": {
+      "name": "Imbibed Power",
+      "old": [
+       "6% increased Attack Speed during any Flask Effect",
+       "25% increased Damage during any Flask Effect"
+      ],
+      "new": [
+       "6% increased Attack Speed if you've used a Flask in the past 8 seconds",
+       "25% increased Damage if you've used a Life Flask in the past 8 seconds"
+      ],
+      "asc": false
+     },
      "Overflowing Power": {
       "name": "Overflowing Power",
       "old": [
@@ -10765,6 +10753,18 @@
       ],
       "new": [
        "+1 to Maximum Power Charges"
+      ],
+      "asc": false
+     },
+     "Throatseeker": {
+      "name": "Throatseeker",
+      "old": [
+       "60% increased Critical Damage Bonus",
+       "20% reduced Critical Hit Chance"
+      ],
+      "new": [
+       "50% increased Critical Damage Bonus",
+       "20% reduced Critical Hit Chance"
       ],
       "asc": false
      }

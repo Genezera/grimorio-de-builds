@@ -126,7 +126,7 @@ Pontos para religar = estimativa: caminho mais curto até os nós do guia que pe
 - Vorana's Siege: `Vorana's Siege: support_voranas_siege_hit_damage_+%_final_vs_isolated_enemies` 20 → 25
 - Só o texto da descrição mudou: Multishot I, Elemental Armament I, Multishot II, Elemental Armament II, Double Barrel II, Deliberation, Payload, Short Fuse I, Fire Attunement, Stun II, Magnified Area II, Heft, Ammo Conservation II, Prolonged Duration II, Seraph's Heart, Rakiata's Flow, Uruk's Smelting, Ratha's Assault
 - Unique Mageblood: saiu: Has (1-3) Charm Slot; entrou: Has (1-2) Charm Slot
-- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 1 · 0 de 18; a2 0 · 1 · 3 de 39; a3 0 · 5 · 14 de 72; int 0 · 5 · 14 de 79; cannon 4 · 7 · 17 de 122; t15 4 · 11 · 25 de 150; max 4 · 12 · 24 de 153; uber 4 · 12 · 24 de 153
+- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 1 · 0 de 18; a2 0 · 1 · 3 de 39; a3 0 · 5 · 14 de 72; int 0 · 5 · 14 de 79; cannon 4 · 7 · 17 de 122; t15 4 · 11 · 24 de 150; max 4 · 12 · 24 de 153; uber 4 · 12 · 24 de 153
 - Notáveis e keystones removidos: Momentum
 - Notáveis e keystones mudados: Cruel Methods, Distracting Presence (agora Momentum), Eroding Chains (agora Blistering Sandstorm), Giantslayer, Overwhelm, Smoke Inhalation
 - Cita os Interludes 3 vezes; o 1.0 trocou os Interludes pelos Atos 5 e 6
@@ -313,7 +313,7 @@ Pontos para religar = estimativa: caminho mais curto até os nós do guia que pe
 - Unique Alpha's Howl: nível 65 → 61; base Armoured Cap → Plumed Cap; saiu: +100 to Spirit; entrou: Grants Skill: Level (1-20) Werewolf Pack / +60 to Spirit / Packleader
 - Unique Ingenuity: saiu: Has (1-3) Charm Slot; entrou: Has (1-2) Charm Slot
 - Unique Headhunter: saiu: Has (1-3) Charm Slot / +(20-40) to Strength / +(20-40) to Dexterity; entrou: Has (1-2) Charm Slot / +(10-20) to Strength / +(10-20) to Dexterity
-- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 3 · 12 de 17; a2 0 · 6 · 11 de 37; a3 0 · 7 · 11 de 52; a4 0 · 7 · 11 de 77; swap 7 · 25 · 29 de 148; maps 7 · 25 · 29 de 149; endgame 7 · 25 · 29 de 152; max 7 · 27 · 35 de 156; uber 7 · 27 · 35 de 156
+- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 3 · 12 de 17; a2 0 · 6 · 12 de 37; a3 0 · 7 · 12 de 52; a4 0 · 7 · 12 de 77; swap 7 · 25 · 29 de 148; maps 7 · 25 · 29 de 149; endgame 7 · 25 · 29 de 152; max 7 · 27 · 35 de 156; uber 7 · 27 · 35 de 156
 - Notáveis e keystones removidos: Heartbreaking, Heartstopping, Struck Through
 - Notáveis e keystones mudados: Acceleration, Blinding Strike, Concussive Attack, Deadly Force (agora Silent Steps), Dizzying Hits, Dizzying Sweep, Falcon Dive (agora Thrill of the Hunt), Flow Like Water, For the Jugular (agora Oath of the Brotherhood), Moment of Truth, Overflowing Power, Stand and Deliver, Stimulants, Stupefy, Throatseeker, True Strike (agora Finish the Job)
 - Cita os Interludes 1 vezes; o 1.0 trocou os Interludes pelos Atos 5 e 6
@@ -385,7 +385,7 @@ Pontos para religar = estimativa: caminho mais curto até os nós do guia que pe
 - Unique Meginord's Girdle: nível 1 → 40; saiu: (20-30)% increased Life Recovery from Flasks / Has (1-3) Charm Slot / +(10-15)% to Cold Resistance; entrou: (30-40)% increased Life Recovery from Flasks / Has (1-2) Charm Slot / +(30-45)% to Cold Resistance / Gain (5-30) Rage when any Life Flask effect ends if you have at least 200 Strength / Skills which require Glory generate 10 Glory every / second if you have used a Life Flask Recently
 - Unique Headhunter: saiu: Has (1-3) Charm Slot / +(20-40) to Strength / +(20-40) to Dexterity; entrou: Has (1-2) Charm Slot / +(10-20) to Strength / +(10-20) to Dexterity
 - Unique Mageblood: saiu: Has (1-3) Charm Slot; entrou: Has (1-2) Charm Slot
-- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 0 · 0 de 17; a2 0 · 3 · 9 de 41; a3 0 · 10 · 10 de 63; a4 0 · 13 · 16 de 89; maps 0 · 18 · 15 de 108; endgame 2 · 10 · 40 de 142; max 2 · 11 · 40 de 149; uber 2 · 11 · 40 de 149
+- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 0 · 0 de 17; a2 0 · 3 · 9 de 41; a3 0 · 10 · 9 de 63; a4 0 · 13 · 16 de 89; maps 0 · 18 · 15 de 108; endgame 2 · 10 · 40 de 142; max 2 · 11 · 40 de 149; uber 2 · 11 · 40 de 149
 - Notáveis e keystones removidos: Dance with Death
 - Notáveis e keystones mudados: Acceleration, Clean Shot, Combat Alchemy, Crystal Elixir, Engineered Blaze, Honed Instincts, Overwhelm, Pressure Points (agora Hoarfrost), Rapid Reload, Sand in the Eyes, Stimulants
 - Cita os Interludes 1 vezes; o 1.0 trocou os Interludes pelos Atos 5 e 6
@@ -440,7 +440,7 @@ Pontos para religar = estimativa: caminho mais curto até os nós do guia que pe
 - Unique Shavronne's Satchel: saiu: Has (1-3) Charm Slot / Flasks gain 0.17 charges per Second; entrou: Has (1-2) Charm Slot / Flasks gain (0.25-0.33) charges per Second
 - Unique Ngamahu's Chosen: saiu: (30-40)% increased Charges; entrou: (30-40)% increased maximum Charges
 - Unique Mageblood: saiu: Has (1-3) Charm Slot; entrou: Has (1-2) Charm Slot
-- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 4 · 0 de 17; a2 0 · 5 · 0 de 37; a3 0 · 11 · 8 de 55; a4 0 · 13 · 22 de 77; maps 0 · 19 · 22 de 95; wave 13 · 24 · 23 de 113; endgame 13 · 34 · 25 de 142; max 12 · 35 · 25 de 143; uber 12 · 35 · 25 de 143
+- Árvore por fase (removidos · mudados · pontos a mais para religar, de total): a1 0 · 4 · 0 de 17; a2 0 · 5 · 0 de 37; a3 0 · 11 · 9 de 55; a4 0 · 13 · 23 de 77; maps 0 · 19 · 23 de 95; wave 13 · 24 · 24 de 113; endgame 13 · 34 · 25 de 142; max 12 · 35 · 25 de 143; uber 12 · 35 · 25 de 143
 - Notáveis e keystones removidos: Careful Assassin, Critical Exploit, Heartbreaking, Heartstopping, Struck Through
 - Notáveis e keystones mudados: Blinding Strike, Concussive Attack, Crashing Wave, Deadly Force (agora Silent Steps), Dizzying Hits, Dizzying Sweep, Exposed to the Storm, Flow Like Water, For the Jugular (agora Oath of the Brotherhood), Imbibed Power, Martial Artistry, Moment of Truth, Overflowing Power, Serrated Edges (agora Infused Edge), Sharp Sight (agora Honed Blade), Stupefy, Throatseeker, True Strike (agora Finish the Job)
 - Cita os Interludes 1 vezes; o 1.0 trocou os Interludes pelos Atos 5 e 6
