@@ -1,10 +1,12 @@
 # Converte o JSON bruto da build do Lowepe (Mobalytics) em um formato compacto, com nomes reais de gems/supports (Path of Building).
-import json, re, os, glob
+import json, re, os, glob, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 ROOT = ".."
+sys.path.insert(0, ROOT)
+import release
 R = json.load(open(f"{ROOT}/dl/oracle_raw.json", encoding="utf-8"))
 NOTES = json.load(open(f"{ROOT}/dl/oracle_notes.json", encoding="utf-8"))
-T = json.load(open(f"{ROOT}/tree.json", encoding="utf-8"))
+T = json.load(open(release.tree_file("oracle"), encoding="utf-8"))
 
 # grantedEffectId (minúsculo) -> nome
 gems_lua = open(f"{ROOT}/dl/pob/Gems.lua", encoding="utf-8").read()

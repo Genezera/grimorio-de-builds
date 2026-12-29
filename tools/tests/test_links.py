@@ -23,9 +23,10 @@ ROOT = os.path.join(HERE, "..")
 sys.path.insert(0, os.path.join(ROOT, "kit"))
 sys.path.insert(0, ROOT)
 import common  # noqa: E402
+import release  # noqa: E402
 
 BUILDS = ["tactician", "infernalist", "acolyte", "pathfinder", "smith", "martial", "shaman", "legionnaire", "whirling", "twister", "hyperspeed"]
-TREE = json.load(open(os.path.join(ROOT, "tree.json"), encoding="utf-8"))["nodes"]
+TREES = {b: json.load(open(release.tree_file(b), encoding="utf-8"))["nodes"] for b in release.reviews()}
 PHRASE = re.compile(r"\b(rare|rares|magic|com|de|do|da|até|sem|mãos|qualquer|any|with|and|or|the)\b", re.I)
 
 
@@ -107,7 +108,7 @@ def audit(bid):
             out.append(f"{bid}: marco do nível {lv} está fora de todas as fases")
 
     # 6) ascendência por fase
-    names = {n.get("name") for n in TREE.values() if n.get("ascendancyName") == D.ASC}
+    names = {n.get("name") for n in TREES[bid].values() if n.get("ascendancyName") == D.ASC}
     for pid, want in getattr(D, "ASC_PHASE", {}).items():
         if pid not in phases:
             out.append(f"{bid}: ASC_PHASE cita a fase '{pid}', que não existe")

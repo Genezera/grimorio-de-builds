@@ -5,8 +5,9 @@ from collections import deque
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
-sys.path.insert(0, HERE)
+sys.path[:0] = [HERE, ROOT]
 import odata as D
+import release
 os.chdir(ROOT)  # iconcache/ e tree.json da raiz de tools
 
 MOBA = "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/"
@@ -62,7 +63,7 @@ def icon_url(url, key, box):
     im.thumbnail((box, box), Image.LANCZOS); out = io.BytesIO(); im.save(out, "WEBP", quality=84, method=6)
     ICONS[k] = "data:image/webp;base64," + base64.b64encode(out.getvalue()).decode(); return k
 
-T = json.load(open("tree.json", encoding="utf-8"))
+T = json.load(open(release.tree_file("oracle"), encoding="utf-8"))
 N = T["nodes"]; GR = T["groups"]; C = T["constants"]
 
 def pos(nid):

@@ -6,6 +6,7 @@ O Silverfist não usa o kit, então este módulo faz o mesmo que kit/jewels.py +
   · PATCH_JS(t)      → painel "Joias e jewel sockets" na aba Árvore, anel dourado no mapa e joia no tooltip do socket (aplicado ao template em memória por build_site.py)
 Os textos das joias raras vêm do que o próprio guia diz (linha "Jewels" da aba Itens: 'Minion crit/dano > attack speed > resist de minion'); nada aqui é inventado."""
 import re
+import release
 
 KIND = {"jewelint": "Sapphire", "jewelstr": "Ruby", "jeweldex": "Emerald", "jeweldiamond": "Diamond"}
 RARE_TXT = {
@@ -115,7 +116,7 @@ def compute(alloc, uniques):
     here = os.path.dirname(os.path.abspath(__file__))
     sys.path.insert(0, os.path.join(here, "kit"))
     import jewels as JW
-    N = json.load(open(os.path.join(here, "tree.json"), encoding="utf-8"))["nodes"]
+    N = json.load(open(release.tree_file("silverfist"), encoding="utf-8"))["nodes"]
     matt = json.load(open(os.path.join(here, "dl", "matt.json"), encoding="utf-8"))
     adj = {}
     for k, n in N.items():

@@ -19,6 +19,8 @@ def _gems():
         name = g("name")
         if not name:
             continue
+        if name in out and not n("Tier"):                                    # cópia interna (skill de unique, Tier 0) não substitui o gem de verdade
+            continue
         out[name] = dict(name=name, gameId=g("gameId"), variantId=g("variantId"), effect=g("grantedEffectId"), tags=g("tagString") or "",
                          type=g("gemType") or "", weapon=g("weaponRequirements") or "", tier=n("Tier"), str=n("reqStr"), dex=n("reqDex"), int=n("reqInt"),
                          support="Support" in (g("gemType") or "") or "SupportGem" in (g("gameId") or ""))

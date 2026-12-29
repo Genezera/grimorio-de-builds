@@ -4,9 +4,11 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import pob
 ROOT = os.path.join(HERE, "..")
+sys.path.insert(0, ROOT)
+import release  # noqa: E402
 bid = sys.argv[1]
 V = json.load(open(os.path.join(ROOT, "dl", f"{bid}_variants.json"), encoding="utf-8"))
-T = json.load(open(os.path.join(ROOT, "tree.json"), encoding="utf-8"))["nodes"]
+T = json.load(open(release.tree_file(bid), encoding="utf-8"))["nodes"]
 seen = set()
 for g in V["guides"]:
     print("=== GUIDE", g["title"], g["author"], g["updatedAt"], g["url"])

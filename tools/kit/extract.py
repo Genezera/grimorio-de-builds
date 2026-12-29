@@ -8,7 +8,9 @@ sys.path.insert(0, HERE)
 import pob
 
 ROOT = os.path.join(HERE, "..")
-T = json.load(open(os.path.join(ROOT, "tree.json"), encoding="utf-8"))
+sys.path.insert(0, ROOT)
+import release  # noqa: E402
+T = json.load(open(release.tree_file(sys.argv[1] if sys.argv[1] in release.reviews() else None), encoding="utf-8"))
 SLUG = pob.slug_names()
 
 

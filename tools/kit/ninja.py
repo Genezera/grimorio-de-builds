@@ -15,10 +15,11 @@ from collections import deque
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 sys.path.insert(0, HERE)
+sys.path.insert(0, ROOT)
 import common  # noqa: E402
+import release  # noqa: E402
 
-TREE = json.load(open(os.path.join(ROOT, "tree.json"), encoding="utf-8"))
-NODES = TREE["nodes"]
+NODES = {}
 BASES = json.load(open(os.path.join(ROOT, "dl", "repoe_base_items.json"), encoding="utf-8"))
 UNIQ_ART = {u["name"]: (u.get("visual_identity") or {}).get("dds_file") for u in json.load(open(os.path.join(ROOT, "dl", "repoe_uniques.json"), encoding="utf-8")).values()}
 ART_BY_BASE = {b.get("name"): (b.get("visual_identity") or {}).get("dds_file") for b in BASES.values() if b.get("name")}
@@ -37,7 +38,18 @@ def adj():
     return g
 
 
-ADJ = adj()
+ADJ = {}
+
+
+def use(bid=None):
+    """Carrega a árvore da série em que o guia foi revisado (sem guia: a do patch atual)."""
+    with open(release.tree_file(bid), encoding="utf-8") as f: nodes = json.load(f)["nodes"]
+    NODES.clear(); NODES.update(nodes)
+    ADJ.clear(); ADJ.update(adj())
+
+
+_owner = os.path.basename(os.path.dirname(os.path.abspath(sys.argv[0] or ".")))          # builds/<bid>/mkvariants.py usa a árvore do próprio guia
+use(_owner if _owner in release.reviews() else None)
 
 
 def grow_order(alvo, start):

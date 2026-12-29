@@ -3,6 +3,7 @@
 import json, math, os, io, re, base64, hashlib, urllib.request
 from PIL import Image
 import chober as D
+import release
 
 MOBA = "https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/"
 P2DB = "https://cdn.poe2db.tw/image/Art/"
@@ -40,7 +41,7 @@ def icon(path, box):
     ICONS[key] = "data:image/webp;base64," + base64.b64encode(out.getvalue()).decode()
     return key
 
-T = json.load(open("tree.json", encoding="utf-8"))
+T = json.load(open(release.tree_file("silverfist"), encoding="utf-8"))
 N = T["nodes"]; G = T["groups"]; C = T["constants"]
 MATT = json.load(open("dl/matt.json", encoding="utf-8"))
 def conv(v):

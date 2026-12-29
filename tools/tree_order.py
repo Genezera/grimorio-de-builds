@@ -8,9 +8,10 @@ O app mostra os N primeiros, onde N = pontos disponíveis no nível.
 Rode depois do build_assets.py: python tree_order.py
 """
 import json
+import release
 from collections import deque
 
-T = json.load(open("tree.json", encoding="utf-8"))
+T = json.load(open(release.tree_file("silverfist"), encoding="utf-8"))
 N = T["nodes"]
 A = json.load(open("assets.json", encoding="utf-8"))
 START = 50459

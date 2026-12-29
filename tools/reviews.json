@@ -1,0 +1,17 @@
+{
+ "silverfist": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-15"},
+ "oracle": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-16"},
+ "tactician": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-17"},
+ "infernalist": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-17"},
+ "acolyte": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-17"},
+ "pathfinder": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-22"},
+ "smith": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-17"},
+ "martial": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-17"},
+ "shaman": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-17"},
+ "legionnaire": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-19"},
+ "whirling": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-19"},
+ "twister": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-22"},
+ "hyperspeed": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-20"},
+ "rites": {"patch": "0.5.5", "league": "Forbidden Rites", "date": "2026-09-16", "kind": "league"},
+ "aldur": {"patch": "0.5.0", "league": "Runes of Aldur", "date": "2026-10-12", "kind": "league"}
+}

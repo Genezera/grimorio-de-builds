@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """Blocos comuns dos dados de build (mesmo formato do odata.py do Oracle): textos PT/EN, gems, uniques, timing."""
-import glob, json, os, re
+import glob, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
+sys.path.insert(0, ROOT)
+import release  # noqa: E402
 
 
 class Book:

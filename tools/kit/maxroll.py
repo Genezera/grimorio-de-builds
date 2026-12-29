@@ -5,9 +5,9 @@ Uso: python maxroll.py <bid> <fonte> [Perfil|pontos|nome ...]   — cada corte c
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
 sys.path.insert(0, HERE)
-import common
+import common, release
 
-T = json.load(open(os.path.join(ROOT, "tree.json"), encoding="utf-8"))["nodes"]
+T = json.load(open(release.tree_file(sys.argv[1] if sys.argv[1:] and sys.argv[1] in release.reviews() else None), encoding="utf-8"))["nodes"]
 BASES = json.load(open(os.path.join(ROOT, "dl", "repoe_base_items.json"), encoding="utf-8"))
 UNIQ_ART = {u["name"]: (u.get("visual_identity") or {}).get("dds_file") for u in json.load(open(os.path.join(ROOT, "dl", "repoe_uniques.json"), encoding="utf-8")).values()}
 SLOTS = {"Weapon": "mainHand_set1", "Offhand": "offHand_set1", "Weapon2": "mainHand_set2", "Offhand2": "offHand_set2", "Helm": "helmet", "BodyArmour": "body",
