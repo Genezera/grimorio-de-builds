@@ -109,8 +109,8 @@ const server=http.createServer((req,res)=>{
       await page.locator('[data-num="level"]').fill('90');await page.locator('[data-num="level"]').press('Tab');
       assert.equal(await page.locator('#master.complete').count(),1);
       await page.reload();assert.equal(await page.locator('#master.complete').count(),1);
-      await page.locator('.lang a').filter({hasText:lang==='pt'?'EN':'PT'}).click();
-      assert.equal(await page.locator('#master.complete').count(),1);
+      const here=page.url();await page.locator('.lang a').filter({hasText:lang==='pt'?'EN':'PT'}).click();
+      await page.waitForURL(u=>u.href!==here);await page.locator('#master.complete').waitFor();                       // a página nova ainda está desenhando
       // Missing omen OR activation currency must never count as free.
       await page.evaluate(()=>{RITES.omens.forEach(o=>o.price=null);document.querySelector('[data-flag="hc"]').click();});
       assert.equal(await page.locator('.omens tr.plan').count(),0);
