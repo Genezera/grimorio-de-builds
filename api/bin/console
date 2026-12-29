@@ -1,0 +1,29 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+use Doctrine\Migrations\Configuration\EntityManager\ExistingEntityManager;
+use Doctrine\Migrations\Configuration\Migration\PhpFile;
+use Doctrine\Migrations\DependencyFactory;
+use Doctrine\Migrations\Tools\Console\ConsoleRunner as Migrations;
+use Doctrine\ORM\EntityManager;
+use Doctrine\ORM\Tools\Console\ConsoleRunner as Orm;
+use Doctrine\ORM\Tools\Console\EntityManagerProvider\SingleManagerProvider;
+use Grimoire\Import\ImportCommand;
+use Grimoire\Import\Importer;
+use Laminas\Mvc\Application;
+
+chdir(dirname(__DIR__));
+require 'vendor/autoload.php';
+
+$services = Application::init(require 'config/application.config.php')->getServiceManager();
+$entities = $services->get(EntityManager::class);
+
+$console = Migrations::createApplication(
+    [new ImportCommand($services->get(Importer::class), $services->get('config')['grimoire']['data_dir'])],
+    DependencyFactory::fromEntityManager(new PhpFile('config/migrations.php'), new ExistingEntityManager($entities)),
+);
+$console->setName('Build Grimoire');
+Orm::addCommands($console, new SingleManagerProvider($entities));
+$console->run();

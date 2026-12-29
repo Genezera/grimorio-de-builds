@@ -1,0 +1,29 @@
+{
+    "name": "genezera/grimoire-api",
+    "description": "Read-only JSON API for the Build Grimoire: builds, items and the passive tree of Path of Exile 2.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "~8.4.0",
+        "ext-json": "*",
+        "ext-pdo": "*",
+        "doctrine/dbal": "^4.2",
+        "doctrine/migrations": "^3.9",
+        "doctrine/orm": "^3.5",
+        "laminas/laminas-mvc": "^3.8",
+        "symfony/cache": "^7.2",
+        "symfony/console": "^7.2"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpstan/phpstan-doctrine": "^2.1",
+        "phpunit/phpunit": "^10.5 || ^11.5"
+    },
+    "autoload": { "psr-4": { "Grimoire\\": "module/Grimoire/src/" } },
+    "autoload-dev": { "psr-4": { "GrimoireTest\\": "tests/" } },
+    "scripts": {
+        "test": "phpunit",
+        "stan": "phpstan analyse --memory-limit=512M"
+    },
+    "config": { "sort-packages": true, "allow-plugins": false }
+}
