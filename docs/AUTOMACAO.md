@@ -12,6 +12,7 @@ O que roda sozinho, o que decide por número e o que ainda precisa de uma pessoa
 | Dados do jogo | `sync_game.py`, `craft/fetch_mods.py` | Gems, itens, uniques, árvore, número do patch, preços e tabelas de mods. Baixa e confere tudo antes de gravar | Sim |
 | Comparação | `patch_diff.py` | O que mudou para cada guia desde o patch em que ele foi revisado → `docs/patch-changes.md` e o aviso da página | Sim |
 | Classificação | `registry.py` | Classe, ascendência, estilo e **rankings**: mais fácil, mais difícil, dano, clear, boss, clear + boss, mais resistente, fora do meta | Sim |
+| Exportação | `export_api.py` | Grava `api/data/*.json`, os arquivos que a API em PHP importa | Sim |
 | Descoberta | `discover.py` | Lista combinações ascendência + skill **fora do meta**, fortes e **sem guia** aqui → `docs/candidates.md` | Sim |
 | Reconstrução | `build_all.py` | Regera todas as páginas | Sim |
 | Auditoria | `audit.py` | Procura o que está perdido, quebrado ou impossível de seguir → `docs/audit.md` | Sim |

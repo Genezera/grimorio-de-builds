@@ -35,6 +35,7 @@ def main():
         steps.append(run("tabelas de mods (fetch_mods)", ["craft/fetch_mods.py"]))
     steps.append(run("diferenças de patch por guia (patch_diff)", ["patch_diff.py"]))
     steps.append(run("registro e rankings (registry)", ["registry.py"]))
+    steps.append(run("arquivos da API (export_api)", ["export_api.py"]))
     steps.append(run("candidatas a novas builds (discover)", ["discover.py", "--top", "25"]))
     if build:
         steps.append(run("reconstrução de todas as páginas (build_all)", ["build_all.py"], timeout=1800))
