@@ -2,7 +2,7 @@
 
 *[Português](README.pt-BR.md)*
 
-A read-only JSON API over the data of the Build Grimoire: 13 builds, about 2,300 items and the 5,000 nodes of the Path of Exile 2 passive tree. PHP 8.4, Laminas MVC, Doctrine ORM, MySQL, Redis and Nginx.
+A read-only JSON API over the data of the Build Grimoire: 17 builds, about 2,300 items and the 5,000 nodes of the Path of Exile 2 passive tree. PHP 8.4, Laminas MVC, Doctrine ORM, MySQL, Redis and Nginx.
 
 > This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
 
