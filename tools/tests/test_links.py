@@ -35,6 +35,24 @@ def assets(bid):
         return json.load(f)
 
 
+def points(tree, asc, want):
+    """Pontos de ascendência para chegar aos notables pedidos, pelo caminho mais curto. Cada Trial dá 2 pontos."""
+    nodes = {k: n for k, n in tree.items() if n.get("ascendancyName") == asc}
+    links = {k: set() for k in nodes}
+    for k, n in nodes.items():
+        for o in n.get("out") or n.get("connections") or []:
+            o = str(o["id"] if isinstance(o, dict) else o)
+            if o in nodes: links[k].add(o); links[o].add(k)
+    start = next(k for k, n in nodes.items() if n.get("isAscendancyStart"))
+    prev, queue = {start: None}, [start]
+    for k in queue:
+        for o in sorted(links[k] - set(prev)): prev[o] = k; queue.append(o)
+    used = set()
+    for k in (k for k, n in nodes.items() if n.get("name") in want and k in prev):
+        while k != start: used.add(k); k = prev[k]
+    return sum(not nodes[k].get("isMultipleChoiceOption") for k in used)
+
+
 def audit(bid):
     D = common.load_build(bid)
     A = assets(bid)
@@ -117,8 +135,9 @@ def audit(bid):
                 out.append(f"{bid}: ASC_PHASE cita '{nm}', que não é notable de {D.ASC}")
         lv = next((p["lv"][1] for p in D.PHASES if p["id"] == pid), 0)
         trials = sum(1 for u in D.ASC_UNLOCK if u <= lv)
-        if len(want) > trials:
-            out.append(f"{bid}: fase '{pid}' aloca {len(want)} notables, mas só {trials} Trials liberam até o nível {lv}")
+        need = points(TREES[bid], D.ASC, want)
+        if need > 2 * trials:
+            out.append(f"{bid}: fase '{pid}' gasta {need} pontos de ascendência, mas só {trials} Trials ({2 * trials} pontos) liberam até o nível {lv}")
     return out
 
 
