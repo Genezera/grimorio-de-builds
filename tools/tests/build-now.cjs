@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'../..');
-const server=http.createServer((req,res)=>{const file=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://local').pathname));if(!file.startsWith(root+path.sep))return res.writeHead(403).end();fs.readFile(file,(err,data)=>{if(err)return res.writeHead(404).end();res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css'})[path.extname(file)]||'application/octet-stream');res.end(data);});});
+const server=http.createServer((req,res)=>{const rel=decodeURIComponent(new URL(req.url,'http://local').pathname),file=path.resolve(root,'.'+rel+(rel.endsWith('/')?'index.html':/\.[a-z0-9]+$/i.test(rel)?'':'.html'));if(!file.startsWith(root+path.sep))return res.writeHead(403).end();fs.readFile(file,(err,data)=>{if(err)return res.writeHead(404).end();res.setHeader('Content-Type',({'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css'})[path.extname(file)]||'application/octet-stream');res.end(data);});});
 const openFab=async page=>{await page.evaluate(()=>{const c=document.querySelector('.console');scrollTo(0,c?c.getBoundingClientRect().bottom+scrollY+40:0);dispatchEvent(new Event('scroll'));});await page.waitForFunction(()=>!document.getElementById('sbFab').classList.contains('sb-fab-away'));await page.locator('#sbFab').click();};
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
