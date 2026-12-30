@@ -43,7 +43,7 @@ def layer(cards, lang):
         m = META.get(b["meta"], (b["meta"], b["meta"]))[1 if en else 0]
         rate = (f'<div class="build-rate" aria-label="{L("Notas da build", "Build ratings")}">'
                 f'<span title="{L("Facilidade de seguir (calculada do guia)", "Ease of following (computed from the guide)")}">{L("Fácil", "Easy")} <b>{stars(s["ease"])}</b></span>'
-                f'<span title="{L("Dano (percentil do poe.ninja)" if b["damageSrc"] == "poe.ninja" else "Dano (estimativa)", "Damage (poe.ninja percentile)" if b["damageSrc"] == "poe.ninja" else "Damage (estimate)")}">{L("Dano", "Damage")} <b>{stars(s["damage"])}</b></span>'
+                f'<span title="{L("Dano (percentil do poe.ninja)" if b["damageSrc"] == "poe.ninja" else "Dano (estimativa)", "Damage (poe.ninja percentile)" if b["damageSrc"] == "poe.ninja" else "Damage (estimate)")}">{L("Dano", "Damage") if b["damageSrc"] == "poe.ninja" else L("Dano (estimativa)", "Damage (estimate)")} <b>{stars(s["damage"])}</b></span>'
                 f'<span title="{L("Clear (estimativa do guia)", "Clear (guide estimate)")}">Clear <b>{stars(s["clear"])}</b></span>'
                 f'<span title="{L("Boss (estimativa + dano)", "Boss (estimate + damage)")}">Boss <b>{stars(s["boss"])}</b></span>'
                 f'<em class="meta-{b["meta"].replace(" ", "-")}">{escape(m)}</em></div>')

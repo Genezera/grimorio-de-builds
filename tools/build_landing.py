@@ -24,7 +24,11 @@ for key, bid, picks in (("ta", "tactician", [("gemIcon", "Explosive Grenade"), (
                         ("lg", "legionnaire", [("gemIcon", "Falling Thunder"), ("gemIcon", "Charged Staff"), ("gemIcon", "Herald of Thunder"), ("uniqIcon", "Redflare Conduit")]),
                         ("gw", "whirling", [("gemIcon", "Permafrost Bolts"), ("gemIcon", "Glacial Bolt"), ("gemIcon", "Whirling Slash"), ("uniqIcon", "Rampart Raptor")]),
                         ("tw", "twister", [("gemIcon", "Twister"), ("gemIcon", "Whirling Slash"), ("gemIcon", "Barrage"), ("uniqIcon", "Sacred Flame")]),
-                        ("hs", "hyperspeed", [("gemIcon", "Tempest Flurry"), ("gemIcon", "Staggering Palm"), ("gemIcon", "Falling Thunder"), ("uniqIcon", "Mageblood")])):
+                        ("hs", "hyperspeed", [("gemIcon", "Tempest Flurry"), ("gemIcon", "Staggering Palm"), ("gemIcon", "Falling Thunder"), ("uniqIcon", "Mageblood")]),
+                        ("ev", "eviscerate", [("gemIcon", "Eviscerate"), ("gemIcon", "Engage"), ("gemIcon", "Whispers of the Damned"), ("uniqIcon", "Greentusk")]),
+                        ("sq", "squire", [("gemIcon", "Summon Squire"), ("gemIcon", "Holyflame Link"), ("gemIcon", "War Banner"), ("uniqIcon", "The Hallowed Monarch")]),
+                        ("wv", "viper", [("gemIcon", "Whirling Blades"), ("gemIcon", "Viper Strike"), ("gemIcon", "Shroud"), ("uniqIcon", "Viper's Pledge")]),
+                        ("rg", "radiant", [("gemIcon", "Radiance"), ("gemIcon", "Viper Strike"), ("gemIcon", "Ember Fusillade"), ("uniqIcon", "Radiant Grief")])):
     A = kit(bid)
     for suf, (table, name) in zip(("main", "a", "b", "c"), picks):
         IC[f"{key}_{suf}"] = ico(A, table, name)
