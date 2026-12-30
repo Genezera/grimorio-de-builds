@@ -1,14 +1,38 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "errors": 0,
  "warnings": 14,
- "info": 128,
+ "info": 133,
  "issues": [
   {
    "level": "W",
    "build": "-",
    "code": "detail-old",
    "msg": "DPS, EHP e uso por skill são de Forbidden Rites (2026-11-16); a liga atual é Conquerors of Wraeclast"
+  },
+  {
+   "level": "I",
+   "build": "ev",
+   "code": "meta",
+   "msg": "sem dados do poe.ninja para a skill principal"
+  },
+  {
+   "level": "I",
+   "build": "sq",
+   "code": "meta",
+   "msg": "sem dados do poe.ninja para a skill principal"
+  },
+  {
+   "level": "I",
+   "build": "rg",
+   "code": "meta",
+   "msg": "sem dados do poe.ninja para a skill principal"
+  },
+  {
+   "level": "I",
+   "build": "wv",
+   "code": "meta",
+   "msg": "sem dados do poe.ninja para a skill principal"
   },
   {
    "level": "W",
@@ -855,6 +879,12 @@
    "build": "twister",
    "code": "support-orphan",
    "msg": "Vorana's Siege: explicado em SUPWHY mas nunca usado"
+  },
+  {
+   "level": "I",
+   "build": "radiant",
+   "code": "jewels-none",
+   "msg": "o guia de origem não define joias: a aba Árvore mostra o aviso"
   }
  ]
 }

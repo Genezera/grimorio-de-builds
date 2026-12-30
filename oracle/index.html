@@ -11,7 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔮</text></svg>">
 <script>document.documentElement.dataset.build='oracle'</script>
 <meta name="theme-color" content="#06060c">
-<link rel="stylesheet" href="../shared/fonts.css?v=4703efc8"><link rel="stylesheet" href="../shared/loader.css?v=f81f8ed4"><script src="../shared/loader.js?v=49404332"></script>
+<link rel="stylesheet" href="../shared/fonts.css?v=4703efc8"><link rel="stylesheet" href="../shared/loader.css?v=f81f8ed4"><script src="../shared/loader.js?v=ebf6d5c9"></script>
 <title>Oracle of Totems</title>
 <meta name="description" content="Guia interativo Oracle Spell Totem (Druid) — Path of Exile 2">
 <style>
@@ -1285,6 +1285,54 @@ html[data-build="hyperspeed"]{
   --scene-tint:rgba(10,12,34,.5);
 }
 
+html[data-build="eviscerate"]{
+  --display:"Cinzel","Trajan Pro",Georgia,serif; --ui:"Oxanium","Arial Narrow",sans-serif; --body:"Exo 2",system-ui,sans-serif;
+  --ground:#0a0607; --ground2:#10090b; --stone:#1a0f12; --stone2:#25161a; --stone3:#321e23;
+  --edge:#4a2a30; --edge2:#754149;
+  --gild:#c9a08a; --gild-hi:#f3d9c9; --gild-lo:#6b4a3c; --gild-g:rgba(201,160,138,.13);
+  --accent:#ff5a5f; --accent-hi:#ffb3b5; --accent-g:rgba(255,90,95,.16);
+  --accent2:#e0b35a; --accent2-hi:#f7dfa6; --accent2-g:rgba(224,179,90,.16);
+  --wisp:#ffb3b5; --wisp-g:rgba(255,179,181,.14);
+  --text:#f5e6e2; --mute:#c4aaa4; --faint:#977d78;
+  --scene-tint:rgba(40,8,12,.5);
+}
+
+html[data-build="squire"]{
+  --display:"Cinzel","Trajan Pro",Georgia,serif; --ui:"Oxanium","Arial Narrow",sans-serif; --body:"Exo 2",system-ui,sans-serif;
+  --ground:#07090c; --ground2:#0b0f14; --stone:#10161e; --stone2:#17202b; --stone3:#202c3a;
+  --edge:#2c3b4d; --edge2:#4a6180;
+  --gild:#d6bd7a; --gild-hi:#f8e9bd; --gild-lo:#6b5b32; --gild-g:rgba(214,189,122,.13);
+  --accent:#7fb8ff; --accent-hi:#c4deff; --accent-g:rgba(127,184,255,.16);
+  --accent2:#f2a65a; --accent2-hi:#ffd8ab; --accent2-g:rgba(242,166,90,.16);
+  --wisp:#c4deff; --wisp-g:rgba(196,222,255,.14);
+  --text:#e8eef5; --mute:#a5b3c4; --faint:#77879a;
+  --scene-tint:rgba(10,22,42,.5);
+}
+
+html[data-build="radiant"]{
+  --display:"Cinzel","Trajan Pro",Georgia,serif; --ui:"Oxanium","Arial Narrow",sans-serif; --body:"Exo 2",system-ui,sans-serif;
+  --ground:#0b0805; --ground2:#120d07; --stone:#1b140b; --stone2:#271d10; --stone3:#352816;
+  --edge:#4d3a1f; --edge2:#7a5c31;
+  --gild:#d3a25a; --gild-hi:#ffe3ad; --gild-lo:#6b4e26; --gild-g:rgba(211,162,90,.13);
+  --accent:#ffb02e; --accent-hi:#ffdc9c; --accent-g:rgba(255,176,46,.16);
+  --accent2:#ff6a3d; --accent2-hi:#ffc0a8; --accent2-g:rgba(255,106,61,.16);
+  --wisp:#ffdc9c; --wisp-g:rgba(255,220,156,.14);
+  --text:#f7ecdb; --mute:#c6b195; --faint:#948067;
+  --scene-tint:rgba(44,26,4,.5);
+}
+
+html[data-build="viper"]{
+  --display:"Cinzel","Trajan Pro",Georgia,serif; --ui:"Oxanium","Arial Narrow",sans-serif; --body:"Exo 2",system-ui,sans-serif;
+  --ground:#060a09; --ground2:#0a100e; --stone:#0f1815; --stone2:#16221e; --stone3:#1e2e28;
+  --edge:#2a4038; --edge2:#466a5d;
+  --gild:#9fbfae; --gild-hi:#e0f5ea; --gild-lo:#49645a; --gild-g:rgba(159,191,174,.13);
+  --accent:#4fe0a0; --accent-hi:#b0f5d3; --accent-g:rgba(79,224,160,.16);
+  --accent2:#b48cff; --accent2-hi:#ddccff; --accent2-g:rgba(180,140,255,.16);
+  --wisp:#b0f5d3; --wisp-g:rgba(176,245,211,.14);
+  --text:#e4f1ea; --mute:#a3b8ae; --faint:#748a80;
+  --scene-tint:rgba(4,30,20,.5);
+}
+
 /* Build companion: readable rows instead of a compressed equipment doll. */
 html[data-build] #side{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-width:0;background:linear-gradient(160deg,var(--stone3),var(--ground) 65%);box-shadow:inset 1px 0 var(--edge);isolation:isolate;overflow:hidden}
 #side *{box-sizing:border-box;min-width:0}
@@ -2500,10 +2548,10 @@ function wisps() {
 <script src="../shared/craft-detail.js?v=15f89d3d"></script>
 <script src="../shared/craft.js?v=25b7d0cb"></script>
 <script src="../shared/weights.js?v=9f9c6d27"></script>
-<script src="../shared/guide.js?v=6a6d833d"></script>
-<script src="../shared/poe2.js?v=6893e438"></script>
+<script src="../shared/guide.js?v=e7e96c5c"></script>
+<script src="../shared/poe2.js?v=a62860c7"></script>
 <script src="../shared/build-now.js?v=bc690dda"></script>
-<script src="../shared/fx.js?v=18644787"></script>
+<script src="../shared/fx.js?v=dc7d87a1"></script>
 <script src="../shared/skin.js?v=2c631d0c"></script>
 <script>
 /* ------------------------------------------------ boot */

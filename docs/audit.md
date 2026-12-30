@@ -1,6 +1,6 @@
-# Auditoria das builds — 2026-12-29
+# Auditoria das builds — 2026-12-30
 
-**0 erros · 14 avisos · 128 informações**
+**0 erros · 14 avisos · 133 informações**
 
 ## Avisos
 
@@ -21,6 +21,10 @@
 
 ## Informações
 
+- `ev` **meta** — sem dados do poe.ninja para a skill principal
+- `sq` **meta** — sem dados do poe.ninja para a skill principal
+- `rg` **meta** — sem dados do poe.ninja para a skill principal
+- `wv` **meta** — sem dados do poe.ninja para a skill principal
 - `tactician` **contract-gear-opts** — sem ranking de opções por slot (GEAR opts): a aba Itens usa as linhas fixas travadas por nível
 - `tactician` **tree-respec** — t15: a árvore tem 20 nós a menos que a fase anterior (respec)
 - `infernalist` **contract-gear-opts** — sem ranking de opções por slot (GEAR opts): a aba Itens usa as linhas fixas travadas por nível
@@ -149,3 +153,4 @@
 - `twister` **support-orphan** — Uhtred's Augury: explicado em SUPWHY mas nunca usado
 - `twister` **support-orphan** — Vitality II: explicado em SUPWHY mas nunca usado
 - `twister` **support-orphan** — Vorana's Siege: explicado em SUPWHY mas nunca usado
+- `radiant` **jewels-none** — o guia de origem não define joias: a aba Árvore mostra o aviso
