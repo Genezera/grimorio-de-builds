@@ -43,7 +43,7 @@ renderTab = function(id) {
 function guideGroup(id) { return GUIDE_GROUPS.findIndex(g=>g[1].includes(id)); }
 /* URL limpa: a barra de endereço mostra só a pasta (…/silverfist/ ou …/silverfist/en), sem index.html nem #aba. A aba fica no history.state e no localStorage;
    um link com #aba (vindo de fora ou do botão Link) é lido uma vez e limpo. */
-const guideUrl = () => location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '') + location.search;
+const guideUrl = () => (location.protocol === 'file:' ? location.pathname : location.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '')) + location.search;   // aberto do disco, o navegador não deixa trocar o caminho
 function guideGo(id, push = true) {
   if (!VIEWS[id]) return;
   if (push && !(history.state && history.state.tab === id && !location.hash)) history.pushState({ tab: id }, '', guideUrl());
